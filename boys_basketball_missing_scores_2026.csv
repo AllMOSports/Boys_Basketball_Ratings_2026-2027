@@ -34,7 +34,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-11-24,no score,Couch,,Naylor,,True
 2026-11-24,no score,Timberland,,North Point,,True
 2026-11-24,no score,Hazelwood East,,Northwest (Cedar Hill),,True
-2026-11-24,no score,New Covenant Academy,,Parkview,,True
 2026-11-24,no score,Parkway West,,Parkway Central,,True
 2026-11-24,no score,Parkway North,,Parkway South,,True
 2026-11-24,no score,New Heights Christian,,RUSH Sr. Home School,,False
@@ -50,3 +49,8 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-11-26,no score,West County,,Bunker,,True
 2026-11-26,no score,Sumner,,"Mascoutah(Mascoutah, IL)",,False
 2026-11-26,no score,Confluence Prep Academy Charter,,Owensville,,True
+2026-11-27,no score,Sumner,,"Alton High(Alton, IL)",,False
+2026-11-27,no score,Vashon,,"East Central(Tulsa, OK)",,False
+2026-11-27,no score,Summersville,,Greenville,,True
+2026-11-27,no score,Ritenour,,"O'Fallon(O'Fallon , IL)",,False
+2026-11-27,no score,McCluer,,"Quincy Notre Dame(Quincy, IL)",,False
