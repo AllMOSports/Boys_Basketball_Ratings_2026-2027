@@ -42,6 +42,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-11-20,Rich Hill,True,44,Hermitage,True,70,False,False
 2026-11-20,Ft. Zumwalt East,True,35,Holt,True,49,False,False
 2026-11-20,Brunswick,True,66,Kirksville,True,38,False,False
+2026-11-20,John Burroughs,True,56,Ladue Horton Watkins,True,73,False,False
 2026-11-20,Montrose,True,48,Lakeland,True,56,False,False
 2026-11-20,Lift for Life Academy Charter,True,44,"Lancaster(Dallas , TX)",False,58,False,False
 2026-11-20,Milan,True,37,Lathrop,True,58,False,False
@@ -53,7 +54,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-11-20,DeSoto,True,37,Northwest (Cedar Hill),True,34,False,False
 2026-11-20,Northwestern (Mendon) with Bosworth,True,63,Orrick,True,59,False,False
 2026-11-20,Rolla,True,47,Owensville,True,53,False,False
-2026-11-20,Marion County,True,37,Paris,True,,False,False
+2026-11-20,Marion County,True,10,Paris,True,75,False,False
 2026-11-20,Clearwater,True,71,Puxico,True,88,False,False
 2026-11-20,Vienna,True,55,Richland,True,57,False,False
 2026-11-20,Humansville,True,53,School of the Ozarks,True,49,False,False
@@ -73,7 +74,6 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-11-20,Herculaneum,True,39,Windsor (Imperial),True,63,False,False
 2026-11-20,Delta,True,112,Zalma,True,63,False,False
 2026-11-20,Versailles,True,,Fatima,True,,False,False
-2026-11-20,John Burroughs,True,,Ladue Horton Watkins,True,,False,False
 2026-11-20,Ballard,True,,Osceola,True,,False,False
 2026-11-20,Santa Fe,True,,Otterville,True,,False,False
 2026-11-20,Southland,True,,"Ridgefield Christian(Jonesboro, AR)",False,,False,False
@@ -160,6 +160,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-11-24,Newburg,True,55,Cuba,True,53,False,False
 2026-11-24,Steelville,True,45,Dixon,True,67,False,False
 2026-11-24,Diamond,True,27,East Newton,True,59,False,False
+2026-11-24,Normandy Collaborative,True,29,"East St. Louis Senior(East St Louis , IL)",False,83,False,False
 2026-11-24,Vianney,True,80,Francis Howell Central,True,68,False,False
 2026-11-24,Pacific,True,49,Ft. Zumwalt West,True,61,False,False
 2026-11-24,Trinity Academy,False,18,Galena,True,53,False,False
@@ -183,6 +184,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-11-24,Montgomery County,True,51,Linn,True,53,False,False
 2026-11-24,Sturgeon,True,99,Madison,True,24,False,False
 2026-11-24,Bradleyville,True,50,Mansfield,True,80,False,False
+2026-11-24,Paris,True,54,Mark Twain,True,40,False,False
 2026-11-24,Winston with North Daviess,True,30,Maysville,True,80,False,False
 2026-11-24,"Gravette(Gravette, AR)",False,69,McDonald County,True,44,False,False
 2026-11-24,Ewing Marion Kauffman,True,64,Mid-Buchanan,True,62,False,False
@@ -195,6 +197,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-11-24,Polo,True,49,Orrick,True,50,False,False
 2026-11-24,Weaubleau,True,77,Osceola,True,50,False,False
 2026-11-24,New Covenant Academy,True,36,Parkview,True,89,False,False
+2026-11-24,Parkway West,True,56,Parkway Central,True,39,False,False
 2026-11-24,Smithton,True,57,Prairie Home,True,48,False,False
 2026-11-24,Gilman City with Tri-County,True,24,Princeton,True,96,False,False
 2026-11-24,Oak Park,True,69,Raytown,True,51,False,False
@@ -226,7 +229,6 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-11-24,John Burroughs,True,,Bishop DuBourg,True,,False,False
 2026-11-24,Joplin,True,,Central (Springfield),True,,False,False
 2026-11-24,Winnetonka,True,,Chillicothe,True,,False,False
-2026-11-24,Normandy Collaborative,True,,"East St. Louis Senior(East St Louis , IL)",False,,False,False
 2026-11-24,Versailles,True,,Eldon,True,,False,False
 2026-11-24,Francis Howell North,True,,Ft. Zumwalt East,True,,False,False
 2026-11-24,Pattonsburg,True,,Gallatin,True,,False,False
@@ -237,13 +239,11 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-11-24,Canton,True,,Knox County,True,,False,False
 2026-11-24,Holt,True,,Liberty (Wentzville),True,,False,False
 2026-11-24,"Viola(Viola, AR)",False,,Lutie,True,,False,False
-2026-11-24,Paris,True,,Mark Twain,True,,False,False
 2026-11-24,STEAM Academy,True,,"Maryville Christian(Maryville, IL)",False,,False,False
 2026-11-24,Stanberry,True,,Mound City,True,,False,False
 2026-11-24,Couch,True,,Naylor,True,,False,False
 2026-11-24,Timberland,True,,North Point,True,,False,False
 2026-11-24,Hazelwood East,True,,Northwest (Cedar Hill),True,,False,False
-2026-11-24,Parkway West,True,,Parkway Central,True,,False,False
 2026-11-24,Parkway North,True,,Parkway South,True,,False,False
 2026-11-24,New Heights Christian,True,,RUSH Sr. Home School,False,,False,False
 2026-11-24,St. Charles,True,,St. Charles West,True,,False,False
@@ -251,33 +251,30 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-11-25,Fordland,True,51,Blue Eye,True,69,False,False
 2026-11-25,Jennings,True,69,"Collinsville(Collinsville, IL)",False,64,False,False
 2026-11-25,Pleasant Hope,True,69,Hurley,True,63,False,False
+2026-11-25,Confluence Prep Academy Charter,True,79,Owensville,True,49,False,False
 2026-11-25,Liberal,True,44,Purdy,True,53,False,False
 2026-11-25,Wheaton,True,56,Verona,True,28,False,False
 2026-11-25,Ritenour,True,,"Alton(Alton, IL)",False,,False,False
 2026-11-25,Vashon,True,,"Arcadia(Arcadia, CA)",False,,False,False
 2026-11-25,West County,True,,Bunker,True,,False,False
 2026-11-25,Sumner,True,,"Mascoutah(Mascoutah, IL)",False,,False,False
-2026-11-25,Confluence Prep Academy Charter,True,,Owensville,True,,False,False
-2026-11-26,Ritenour,True,,"Alton(Alton, IL)",False,,False,False
-2026-11-26,Vashon,True,,"Arcadia(Arcadia, CA)",False,,False,False
-2026-11-26,West County,True,,Bunker,True,,False,False
-2026-11-26,Sumner,True,,"Mascoutah(Mascoutah, IL)",False,,False,False
-2026-11-26,Confluence Prep Academy Charter,True,,Owensville,True,,False,False
 2026-11-27,South Iron,True,73,Arcadia Valley,True,42,False,False
 2026-11-27,St. Francis Borgia,True,80,Bayless,True,54,False,False
 2026-11-27,West County,True,45,Bunker,True,54,False,False
+2026-11-27,Winona,True,44,Campbell,True,56,False,False
 2026-11-27,Cuba,True,32,Central (New Madrid County),True,64,False,False
 2026-11-27,Lutheran North,True,68,Charleston,True,54,False,False
 2026-11-27,Eminence,True,87,Clarkton,True,74,False,False
+2026-11-27,Lesterville,True,16,Clearwater,True,66,False,False
 2026-11-27,Van Buren,True,57,Holcomb,True,59,False,False
 2026-11-27,Jennings,True,64,"Mascoutah(Mascoutah, IL)",False,69,False,False
 2026-11-27,Doniphan,True,73,"Pocahontas(Pocahontas, AR)",False,107,False,False
+2026-11-27,McCluer,True,65,"Quincy Notre Dame(Quincy, IL)",False,72,False,False
 2026-11-27,Scott City,True,62,"West Memphis(West Memphis, AR)",False,56,False,False
 2026-11-27,Sumner,True,,"Alton High(Alton, IL)",False,,False,False
 2026-11-27,Vashon,True,,"East Central(Tulsa, OK)",False,,False,False
 2026-11-27,Summersville,True,,Greenville,True,,False,False
 2026-11-27,Ritenour,True,,"O'Fallon(O'Fallon , IL)",False,,False,False
-2026-11-27,McCluer,True,,"Quincy Notre Dame(Quincy, IL)",False,,False,False
 2026-11-28,East Carter,True,77,Alton,True,63,False,False
 2026-11-28,Mansfield,True,55,Bernie,True,57,False,False
 2026-11-28,South Iron,True,53,Bunker,True,41,False,False
@@ -285,20 +282,21 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-11-28,Van Buren,True,67,Campbell,True,68,False,False
 2026-11-28,Neelyville,True,71,Charleston,True,93,False,False
 2026-11-28,Ellington,True,60,Clearwater,True,65,False,False
+2026-11-28,Lutheran North,True,62,Cuba,True,36,False,False
 2026-11-28,Washington,True,42,Ft. Zumwalt West,True,44,False,False
+2026-11-28,Jennings,True,87,"O'Fallon(O'Fallon, IL)",False,88,False,False
 2026-11-28,Laquey,True,85,Plato,True,51,False,False
 2026-11-28,Stoutland,True,49,Richland,True,52,False,False
 2026-11-28,Woodland,True,61,South Pemiscot,True,72,False,False
+2026-11-28,Confluence Prep Academy Charter,True,78,St. Francis Borgia,True,87,False,False
+2026-11-28,Pacific,True,41,Union,True,60,False,False
+2026-11-28,St. Mary's South Side,True,58,"West Memphis(West Memphis, AR)",False,62,False,False
 2026-11-28,Sumner,True,,"Collinsville(Collinsville, IL)",False,,False,False
-2026-11-28,Lutheran North,True,,Cuba,True,,False,False
 2026-11-28,Russellville,True,,Greenville,True,,False,False
 2026-11-28,Ritenour,True,,"Mascoutah(Mascoutah, IL)",False,,False,False
 2026-11-28,Vashon,True,,"Metamora Township(Metamora, IL)",False,,False,False
 2026-11-28,Sumner,True,,"O'Fallon(O'Fallon, IL)",False,,False,False
-2026-11-28,Jennings,True,,"O'Fallon(O'Fallon, IL)",False,,False,False
 2026-11-28,Gateway,True,,"Qunciy Notre Dame(Qunicy, IL)",False,,False,False
-2026-11-28,Confluence Prep Academy Charter,True,,St. Francis Borgia,True,,False,False
-2026-11-28,Pacific,True,,Union,True,,False,False
 2026-11-28,Central (New Madrid County),True,,"Union City(Union City, TN)",False,,False,False
 2026-11-30,Oran,True,,Advance,True,,False,False
 2026-11-30,Mehlville,True,,Affton,True,,False,False
@@ -309,6 +307,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-11-30,Clarkton,True,,Bloomfield,True,,False,False
 2026-11-30,Capital City,True,,Boonville,True,,False,False
 2026-11-30,Bunker,True,,Bourbon,True,,False,False
+2026-11-30,Neelyville,True,,Campbell,True,,False,False
 2026-11-30,Sheldon,True,,Chilhowee,True,,False,False
 2026-11-30,Lutheran St. Charles,True,,Clayton,True,,False,False
 2026-11-30,Miller,True,,Clever,True,,False,False
@@ -342,13 +341,17 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-11-30,Battle,True,,McCluer,True,,False,False
 2026-11-30,Tina-Avalon with Hale,True,,Meadville,True,,False,False
 2026-11-30,Ballard,True,,Montrose,True,,False,False
+2026-11-30,Stewartsville with Osborn,True,,North Nodaway,True,,False,False
 2026-11-30,KIPP KC Legacy,True,,Northeast (Kansas City),True,,False,False
 2026-11-30,St. Joseph Christian,True,,Northeast Nodaway,True,,False,False
 2026-11-30,Gateway Science Charter,True,,Oakville,True,,False,False
 2026-11-30,Sturgeon,True,,Paris,True,,False,False
+2026-11-30,Risco,True,,Portageville,True,,False,False
+2026-11-30,Cuba,True,,Potosi,True,,False,False
 2026-11-30,Collegiate School of Med-Bio Science with Central Visual and Performing Arts,True,,Riverview Gardens,True,,False,False
 2026-11-30,Raymore-Peculiar,True,,Ruskin,True,,False,False
 2026-11-30,Warrenton,True,,Salem,True,,False,False
+2026-11-30,New Heights Christian,True,,Sarcoxie,True,,False,False
 2026-11-30,Calvary Lutheran,True,,South Callaway,True,,False,False
 2026-11-30,"KIPP(Blytheville, AR)",False,,Southland,True,,False,False
 2026-11-30,Jefferson (Festus),True,,St. Clair,True,,False,False
@@ -415,6 +418,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-01,Community,True,,Marion County,True,,False,False
 2026-12-01,Palmyra,True,,Mark Twain,True,,False,False
 2026-12-01,Milan,True,,Mercer,True,,False,False
+2026-12-01,Montgomery County,True,,Mexico,True,,False,False
 2026-12-01,Kirksville,True,,Monroe City,True,,False,False
 2026-12-01,Cainsville with Ridgeway,True,,"Moulton-Udell(Moulton, IA)",False,,False,False
 2026-12-01,East Carter,True,,Naylor,True,,False,False
@@ -455,6 +459,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-01,Metro,True,,St. Mary's South Side,True,,False,False
 2026-12-01,Odessa,True,,St. Paul Lutheran (Concordia),True,,False,False
 2026-12-01,Academie Lafayette,True,,St. Vincent de Paul,False,,False,False
+2026-12-01,Walnut Grove,True,,Stockton,True,,False,False
 2026-12-01,Liberty (Wentzville),True,,Timberland,True,,False,False
 2026-12-01,Washington,True,,Union,True,,False,False
 2026-12-01,Poplar Bluff,True,,Waynesville,True,,False,False
@@ -515,7 +520,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-03,"Cahokia(Cahokia, IL)",False,,McKinley Classical Leadership,True,,False,False
 2026-12-03,Bunceton,True,,New Bloomfield,True,,False,False
 2026-12-03,Concordia,True,,Norborne,True,,False,False
-2026-12-03,University Academy Charter,True,,"Olathe North(Olathe North , MO)",False,,False,False
+2026-12-03,University Academy Charter,True,,"Olathe North(Olathe North , KS)",False,,False,False
 2026-12-03,Helias Catholic,True,,Parkview,True,,False,False
 2026-12-03,Smith-Cotton,True,,Paseo Academy,True,,False,False
 2026-12-03,Wellington-Napoleon,True,,Pilot Grove,True,,False,False
@@ -766,6 +771,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-08,Community,True,,Madison,True,,False,False
 2026-12-08,Normandy Collaborative,True,,"Madison(Madison, IL)",False,,False,False
 2026-12-08,Twin Rivers,True,,Malden,True,,False,False
+2026-12-08,Gloria Deo Academy,True,,Mansfield,True,,False,False
 2026-12-08,Duchesne,True,,Maplewood-Richmond Hts.,True,,False,False
 2026-12-08,Putnam County,True,,Marceline,True,,False,False
 2026-12-08,Billings,True,,Marionville,True,,False,False
@@ -804,6 +810,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-08,St. James,True,,Rolla,True,,False,False
 2026-12-08,Waynesville,True,,Salem,True,,False,False
 2026-12-08,Ste. Genevieve,True,,Saxony Lutheran,True,,False,False
+2026-12-08,KIPP KC Legacy,True,,"Schlage(Kansas City, KS)",False,,False,False
 2026-12-08,Brookfield,True,,Schuyler County,True,,False,False
 2026-12-08,Novinger,True,,Scotland County,True,,False,False
 2026-12-08,Oak Ridge,True,,Scott City,True,,False,False
@@ -1604,6 +1611,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-19,Humansville,True,,Crest Ridge,True,,False,False
 2026-12-19,Rock Port,True,,East Buchanan,True,,False,False
 2026-12-19,Bishop LeBlond,True,,"Falls City, Sacred Heart(Fall City , NE)",False,,False,False
+2026-12-19,St. Francis Borgia,True,,Ft. Zumwalt West,True,,False,False
 2026-12-19,Green City,True,,Gallatin,True,,False,False
 2026-12-19,Southwest (Livingston County) with Breckenridge,True,,Gilman City with Tri-County,True,,False,False
 2026-12-19,MICDS,True,,Helias Catholic,True,,False,False
@@ -1703,6 +1711,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-22,North Andrew,True,,Maysville,True,,False,False
 2026-12-22,Blue Springs,True,,"McAlester(McAlester, OK)",False,,False,False
 2026-12-22,St. Pius X (Kansas City),True,,Mid-Buchanan,True,,False,False
+2026-12-22,KIPP KC Legacy,True,,"Midland North(Omaha, NE)",False,,False,False
 2026-12-22,Centralia,True,,Moberly,True,,False,False
 2026-12-22,Jefferson (Conception) with South Nodaway,True,,Mound City,True,,False,False
 2026-12-22,Carl Junction,True,,Neosho,True,,False,False
@@ -3492,7 +3501,6 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2027-01-29,California,True,,Southern Boone,True,,False,False
 2027-01-29,Delta (Deering),True,,Southland,True,,False,False
 2027-01-29,Galena,True,,Spokane,True,,False,False
-2027-01-29,KIPP KC Legacy,True,,"St. Mary's(Overland Park , KS)",False,,False,False
 2027-01-29,Harrisonville,True,,St. Michael the Archangel,True,,False,False
 2027-01-29,Westwood Baptist Sr.,False,,St. Paul Lutheran (Farmington),True,,False,False
 2027-01-29,Riverview Gardens,True,,St. Pius X (Festus),True,,False,False

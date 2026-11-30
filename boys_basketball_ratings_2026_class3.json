@@ -1,6 +1,6 @@
 {
-  "last_updated": "November 29, 2026 at 08:50 AM",
-  "league_average": 55.56,
+  "last_updated": "November 30, 2026 at 08:50 AM",
+  "league_average": 55.53,
   "classification": 3,
   "teams": [
     {
@@ -9,9 +9,9 @@
       "classification": 3,
       "district": 16,
       "ovr_rating": -7.88,
-      "off_rating": -2.94,
+      "off_rating": -2.92,
       "off_rank": 2,
-      "def_rating": -4.94,
+      "def_rating": -4.96,
       "def_rank": 2,
       "games": 3,
       "current_weight": 0.375
@@ -21,13 +21,13 @@
       "school": "Cuba",
       "classification": 3,
       "district": 8,
-      "ovr_rating": -10.72,
-      "off_rating": -8.23,
-      "off_rank": 5,
-      "def_rating": -2.49,
+      "ovr_rating": -10.61,
+      "off_rating": -8.11,
+      "off_rank": 4,
+      "def_rating": -2.5,
       "def_rank": 1,
-      "games": 3,
-      "current_weight": 0.375
+      "games": 4,
+      "current_weight": 0.5
     },
     {
       "ovr_rank": 3,
@@ -35,9 +35,9 @@
       "classification": 3,
       "district": 7,
       "ovr_rating": -13.22,
-      "off_rating": -8.17,
-      "off_rank": 4,
-      "def_rating": -5.05,
+      "off_rating": -8.14,
+      "off_rank": 5,
+      "def_rating": -5.07,
       "def_rank": 3,
       "games": 4,
       "current_weight": 0.5
@@ -48,10 +48,10 @@
       "classification": 3,
       "district": 10,
       "ovr_rating": -15.2,
-      "off_rating": -1.9,
+      "off_rating": -1.88,
       "off_rank": 1,
-      "def_rating": -13.3,
-      "def_rank": 4,
+      "def_rating": -13.32,
+      "def_rank": 5,
       "games": 3,
       "current_weight": 0.375
     },
@@ -60,13 +60,13 @@
       "school": "Clearwater",
       "classification": 3,
       "district": 3,
-      "ovr_rating": -19.1,
-      "off_rating": -5.71,
+      "ovr_rating": -17.07,
+      "off_rating": -5.69,
       "off_rank": 3,
-      "def_rating": -13.39,
-      "def_rank": 5,
-      "games": 3,
-      "current_weight": 0.375
+      "def_rating": -11.38,
+      "def_rank": 4,
+      "games": 4,
+      "current_weight": 0.5
     }
   ]
 }
