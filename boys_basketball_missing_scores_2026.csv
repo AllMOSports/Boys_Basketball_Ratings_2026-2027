@@ -2,25 +2,18 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-11-19,one team's score only,Francis Howell,69,North Point,,True
 2026-11-19,no score,Lutie,,Missouri Warriors Basketball HSA,,False
 2026-11-19,no score,Naylor,,"Piggott(Piggott, AR)",,False
-2026-11-20,no score,Ballard,,Osceola,,True
 2026-11-20,no score,Santa Fe,,Otterville,,True
-2026-11-20,no score,Southland,,"Ridgefield Christian(Jonesboro, AR)",,False
 2026-11-23,no score,Ritenour,,"Collinsville(Colinsville, IL)",,False
 2026-11-23,no score,Grundy County with Newtown-Harris,,Linn County,,True
 2026-11-23,no score,Macon County with Bucklin,,Marceline,,True
 2026-11-23,no score,Cainsville with Ridgeway,,Princeton,,True
-2026-11-23,no score,Northeast Vernon County,,Rich Hill,,True
-2026-11-24,no score,John Burroughs,,Bishop DuBourg,,True
-2026-11-24,no score,Winnetonka,,Chillicothe,,True
 2026-11-24,no score,Versailles,,Eldon,,True
-2026-11-24,no score,Francis Howell North,,Ft. Zumwalt East,,True
 2026-11-24,no score,Macon County with Bucklin,,Keytesville,,True
 2026-11-24,no score,Perryville,,Kingston,,True
 2026-11-24,no score,"Viola(Viola, AR)",,Lutie,,False
 2026-11-24,no score,STEAM Academy,,"Maryville Christian(Maryville, IL)",,False
 2026-11-24,no score,Stanberry,,Mound City,,True
 2026-11-24,no score,Couch,,Naylor,,True
-2026-11-24,no score,Timberland,,North Point,,True
 2026-11-24,no score,Hazelwood East,,Northwest (Cedar Hill),,True
 2026-11-24,no score,Parkway North,,Parkway South,,True
 2026-11-24,no score,New Heights Christian,,RUSH Sr. Home School,,False
@@ -35,10 +28,16 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-11-28,no score,Ritenour,,"Mascoutah(Mascoutah, IL)",,False
 2026-11-28,no score,Sumner,,"O'Fallon(O'Fallon, IL)",,False
 2026-11-28,no score,Gateway,,"Qunciy Notre Dame(Qunicy, IL)",,False
-2026-11-28,no score,Central (New Madrid County),,"Union City(Union City, TN)",,False
 2026-11-29,no score,Sumner,,"Collinsville(Collinsville, IL)",,False
 2026-11-29,no score,Russellville,,Greenville,,True
 2026-11-29,no score,Ritenour,,"Mascoutah(Mascoutah, IL)",,False
 2026-11-29,no score,Sumner,,"O'Fallon(O'Fallon, IL)",,False
 2026-11-29,no score,Gateway,,"Qunciy Notre Dame(Qunicy, IL)",,False
-2026-11-29,no score,Central (New Madrid County),,"Union City(Union City, TN)",,False
+2026-11-30,no score,Oran,,Advance,,True
+2026-11-30,no score,Mehlville,,Affton,,True
+2026-11-30,no score,Grundy County with Newtown-Harris,,Brashear,,True
+2026-11-30,no score,Lutheran St. Charles,,Clayton,,True
+2026-11-30,no score,Humansville,,Everton,,True
+2026-11-30,no score,Brentwood,,Gateway,,True
+2026-11-30,no score,Summersville,,Lutie,,True
+2026-11-30,no score,New Heights Christian,,Sarcoxie,,True
