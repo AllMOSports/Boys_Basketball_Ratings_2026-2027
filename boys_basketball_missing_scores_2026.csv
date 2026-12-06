@@ -26,24 +26,63 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-11-30,no score,Lutheran St. Charles,,Clayton,,True
 2026-11-30,no score,Summersville,,Lutie,,True
 2026-12-01,no score,Roosevelt,,Brentwood,,True
-2026-12-01,no score,Normandy Collaborative,,"Cahokia(Cahokia , IL)",,False
 2026-12-01,no score,McKinley Classical Leadership,,"Carbondale(Carbondale, IL)",,False
 2026-12-01,no score,Mid-Buchanan,,Lathrop,,True
 2026-12-01,no score,Cainsville with Ridgeway,,"Moulton-Udell(Moulton, IA)",,False
 2026-12-01,no score,DeLaSalle Charter (KC),,Paseo Academy,,True
-2026-12-01,no score,"Olathe North(Olathe, KS)",,Summit Christian Academy,,False
 2026-12-02,no score,Oakville,,Hancock,,True
 2026-12-02,no score,"Sumner(Kansas City, KS)",,Lincoln College Prep,,False
 2026-12-02,no score,Vianney,,Lutheran St. Charles,,True
 2026-12-02,no score,KIPP St. Louis Sr.,,Veritas Christian Academy,,True
 2026-12-02,no score,St. Joseph Christian,,West Nodaway with Nodaway-Holt,,True
 2026-12-03,no score,KIPP St. Louis Sr.,,Bishop DuBourg,,True
-2026-12-03,no score,RUSH Sr. Home School,,Clever,,False
 2026-12-03,no score,New Franklin,,Glasgow,,True
 2026-12-03,no score,Grundy County with Newtown-Harris,,Green City,,True
-2026-12-03,no score,Windsor (Imperial),,Hazelwood West,,True
 2026-12-03,no score,Windsor,,Hazelwood West,,True
 2026-12-03,no score,"Cahokia(Cahokia, IL)",,McKinley Classical Leadership,,False
 2026-12-03,no score,Bunceton,,New Bloomfield,,True
 2026-12-03,no score,University Academy Charter,,"Olathe North(Olathe North , KS)",,False
-2026-12-03,no score,Versailles,,Southern Boone,,True
+2026-12-04,no score,Scott County Central,,Advance,,True
+2026-12-04,no score,Hancock,,Affton,,True
+2026-12-04,no score,Delta,,Arcadia Valley,,True
+2026-12-04,no score,Barstow,,Archie,,True
+2026-12-04,no score,MICDS,,Bayless,,True
+2026-12-04,no score,Oran,,Bell City,,True
+2026-12-04,no score,Polo,,Braymer,,True
+2026-12-04,no score,Vianney,,Clayton,,True
+2026-12-04,no score,Newburg,,Crocker,,True
+2026-12-04,no score,St. Clair,,Crystal City,,True
+2026-12-04,no score,SLUH,,De Smet Jesuit,,True
+2026-12-04,no score,"Kipp Blytheville Collegiate(Blytheville, AR)",,Delta (Deering),,False
+2026-12-04,no score,Academie Lafayette,,East (Kansas City),,True
+2026-12-04,no score,Ft. Zumwalt East,,Elsberry,,True
+2026-12-04,no score,Metro,,Fox,,True
+2026-12-04,no score,Winfield,,Hannibal,,True
+2026-12-04,no score,Lutheran St. Charles,,Hazelwood Central,,True
+2026-12-04,no score,Midway,,"Jayhawk-Linn(Mound City, KS)",,False
+2026-12-04,no score,Chaffee,,Kelly,,True
+2026-12-04,no score,Oakville,,Lindbergh,,True
+2026-12-04,no score,Gateway,,"Lovejoy(Brooklyn, IL)",,False
+2026-12-04,no score,Duchesne,,"Marquette Catholic(Alton, IL)",,False
+2026-12-04,no score,Troy Buchanan,,McCluer,,True
+2026-12-04,no score,"Mounds Meridian(Polaski, IL)",,McKinley Classical Leadership,,False
+2026-12-04,no score,Gateway Science Charter,,Mehlville,,True
+2026-12-04,no score,Tuscumbia,,Missouri Military Academy,,True
+2026-12-04,no score,"Illini West(Carthage, IL)",,Monroe City,,False
+2026-12-04,no score,Puxico,,Naylor,,True
+2026-12-04,no score,Hillsboro,,North County,,True
+2026-12-04,no score,Van Buren,,Norwood,,True
+2026-12-04,no score,Rock Bridge,,"Olathe North(Olathe, KS)",,False
+2026-12-04,no score,Linn,,Owensville,,True
+2026-12-04,no score,Parkway South,,Parkway West,,True
+2026-12-04,no score,Park Hill South,,Raymore-Peculiar,,True
+2026-12-04,no score,St. Elizabeth,,Russellville,,True
+2026-12-04,no score,East (Kansas City),,"Schlagle(Kansas City, KS)",,False
+2026-12-04,no score,Southland,,Senath-Hornersville,,True
+2026-12-04,no score,St. Pius X (Kansas City),,"St. James(Lenexa, KS)",,False
+2026-12-04,no score,Northwest (Cedar Hill),,St. Pius X (Festus),,True
+2026-12-04,no score,Sullivan,,Steelville,,True
+2026-12-04,no score,Veritas Christian Academy,,"Valmeyer(Valmeyer, IL)",,False
+2026-12-04,no score,School of the Ozarks,,Verona,,True
+2026-12-04,no score,Belle,,Vienna,,True
+2026-12-04,no score,Faith Christian Academy,,West Nodaway with Nodaway-Holt,,True
