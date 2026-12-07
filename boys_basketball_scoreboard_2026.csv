@@ -271,6 +271,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-11-30,Ste. Genevieve,31,Central (Cape Girardeau),63
 2026-11-30,Sheldon,25,Chilhowee,64
 2026-11-30,Kearney,48,Chillicothe,28
+2026-11-30,Lutheran St. Charles,35,Clayton,84
 2026-11-30,Miller,24,Clever,58
 2026-11-30,Weaubleau,60,Cole Camp,39
 2026-11-30,Chamois,46,Columbia Independent,71
@@ -483,6 +484,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-02,Bismarck,61,Kingston,42
 2026-12-02,Butler,47,Knob Noster,42
 2026-12-02,Lincoln,37,Leeton,38
+2026-12-02,Vianney,62,Lutheran St. Charles,32
 2026-12-02,Meadville,59,Macon County with Bucklin,62
 2026-12-02,Metro,33,Maplewood-Richmond Hts.,82
 2026-12-02,Troy Buchanan,58,Marquette,68
@@ -545,11 +547,13 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-03,Alton,82,Eminence,71
 2026-12-03,Montgomery County,50,Fatima,65
 2026-12-03,Rockwood Summit,57,Fredericktown,59
+2026-12-03,New Franklin,62,Glasgow,65
 2026-12-03,Thomas Jefferson Independent Day,62,Greenfield,58
 2026-12-03,Humansville,71,Halfway,42
 2026-12-03,Summit Christian Academy,55,Harrisonville,45
 2026-12-03,Kirkwood,67,Hazelwood East,57
 2026-12-03,Windsor (Imperial),52,Hazelwood West,78
+2026-12-03,Windsor,58,Hazelwood West,76
 2026-12-03,Mexico,60,Hermann,54
 2026-12-03,Tina-Avalon with Hale,42,Higbee,46
 2026-12-03,Lafayette (Wildwood),76,Hillcrest,73
@@ -598,16 +602,19 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-03,Principia,71,Westminster Christian Academy,50
 2026-12-03,Springfield Catholic,67,Willard,58
 2026-12-04,Sherwood,33,Appleton City,52
+2026-12-04,Barstow,77,Archie,47
 2026-12-04,Dadeville,62,Ash Grove,47
 2026-12-04,Miller,61,Aurora,73
 2026-12-04,Spokane,49,Ava,62
 2026-12-04,Springfield Catholic,54,Bakersfield,55
 2026-12-04,Chilhowee,60,Ballard,50
+2026-12-04,MICDS,71,Bayless,46
 2026-12-04,Tarkio with Fairfax,58,Benton,60
 2026-12-04,Neelyville,49,Bernie,65
 2026-12-04,Marquand-Zion,91,Bismarck,26
 2026-12-04,Portageville,42,Bloomfield,52
 2026-12-04,Madison,28,Brashear,68
+2026-12-04,Polo,62,Braymer,64
 2026-12-04,West County,43,Bunker,57
 2026-12-04,Cole Camp,58,Butler,56
 2026-12-04,California,64,Camdenton,68
@@ -618,16 +625,21 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-04,Herculaneum,65,Central (Park Hills),59
 2026-12-04,Christian Brothers College,62,Chaminade College Prep,86
 2026-12-04,Risco,61,Clarkton,75
+2026-12-04,Vianney,74,Clayton,76
 2026-12-04,Paris,27,Columbia Independent,59
 2026-12-04,Cabool,59,Conway,46
+2026-12-04,Newburg,75,Crocker,100
+2026-12-04,St. Clair,80,Crystal City,32
 2026-12-04,Warrenton,50,Cuba,60
 2026-12-04,Hurley,34,Dora,75
 2026-12-04,Woodland,48,East Prairie,64
 2026-12-04,Southwest (Washburn),73,El Dorado Springs,72
 2026-12-04,Lakeland,62,Everton,24
 2026-12-04,Niangua,51,Fair Play,53
+2026-12-04,Hazelwood West,59,Farmington,57
 2026-12-04,New Haven,46,Fatima,55
 2026-12-04,Chadwick,63,Forsyth,44
+2026-12-04,Metro,32,Fox,74
 2026-12-04,Hickman,60,Francis Howell Central,73
 2026-12-04,Jackson,81,Fredericktown,53
 2026-12-04,Capital City,59,Ft. Zumwalt South,74
@@ -677,8 +689,10 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-04,Center,47,Raytown South,57
 2026-12-04,Winnetonka,60,Richmond,39
 2026-12-04,Windsor (Imperial),62,Rockwood Summit,57
+2026-12-04,St. Elizabeth,56,Russellville,46
 2026-12-04,Norborne,33,Santa Fe,59
 2026-12-04,Caruthersville,29,Scott City,71
+2026-12-04,Southland,37,Senath-Hornersville,92
 2026-12-04,North Callaway,57,Silex,76
 2026-12-04,Climax Springs,65,Smithton,55
 2026-12-04,Sturgeon,50,South Callaway,67
@@ -692,6 +706,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-04,Logan-Rogersville,54,Summit Christian Academy,57
 2026-12-04,Ruskin,60,Truman,56
 2026-12-04,Leopold,58,Twin Rivers,44
+2026-12-04,Lutheran North,41,University City,40
 2026-12-04,St. Paul Lutheran (Farmington),69,Valley,64
 2026-12-04,Excelsior Springs,48,Van Horn,62
 2026-12-04,Kennett,41,Waynesville,59
@@ -704,10 +719,12 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-05,West Plains,62,Belton,71
 2026-12-05,Thomas Jefferson Independent Day,41,Billings,69
 2026-12-05,Springfield Catholic,46,Bolivar,76
+2026-12-05,Mexico,68,Bowling Green,70
 2026-12-05,Higbee,25,Brunswick,57
 2026-12-05,Southwest (Washburn),42,Cassville,68
 2026-12-05,Mt. Vernon,35,Clever,56
 2026-12-05,Stoutland,93,Crocker,121
+2026-12-05,Marion C. Early,51,Dadeville,61
 2026-12-05,McAuley Catholic,38,El Dorado Springs,47
 2026-12-05,Versailles,65,Eugene,55
 2026-12-05,Niangua,65,Everton,52
@@ -717,16 +734,24 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-05,Miller,67,Galena,32
 2026-12-05,Golden City,32,Greenfield,58
 2026-12-05,Wheatland,73,Halfway,39
+2026-12-05,New Franklin,64,Harrisburg,69
 2026-12-05,Lee's Summit West,76,Hillcrest,50
+2026-12-05,Pattonsburg,61,Jefferson (Conception) with South Nodaway,69
+2026-12-05,John Burroughs,81,Jennings,71
 2026-12-05,Lafayette (Wildwood),60,Kickapoo,68
 2026-12-05,Webster Groves,70,Lee's Summit,76
+2026-12-05,Lift for Life Academy Charter,62,Lutheran North,55
 2026-12-05,Sparta,39,Mountain Grove,41
+2026-12-05,Central (Springfield),37,Parkview,67
 2026-12-05,Canton,56,Putnam County,53
+2026-12-05,Bradleyville,49,Reeds Spring,51
 2026-12-05,Wheaton,61,Rich Hill,52
 2026-12-05,Iberia,70,Richland,61
 2026-12-05,Scotland County,64,Schuyler County,67
 2026-12-05,Ste. Genevieve,44,Seckman,51
 2026-12-05,Strafford,66,Seymour,63
+2026-12-05,Northeast (Cairo),53,Slater,31
 2026-12-05,McCluer North,69,Smith-Cotton,39
+2026-12-05,Osage,83,Southern Boone,66
 2026-12-05,North Harrison,78,Trenton,76
 2026-12-05,Glasgow,44,Westran,51

@@ -18,12 +18,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-11-28,no score,Ritenour,,"Mascoutah(Mascoutah, IL)",,False
 2026-11-28,no score,Sumner,,"O'Fallon(O'Fallon, IL)",,False
 2026-11-28,no score,Gateway,,"Qunciy Notre Dame(Qunicy, IL)",,False
-2026-11-29,no score,Sumner,,"Collinsville(Collinsville, IL)",,False
-2026-11-29,no score,Russellville,,Greenville,,True
-2026-11-29,no score,Ritenour,,"Mascoutah(Mascoutah, IL)",,False
-2026-11-29,no score,Sumner,,"O'Fallon(O'Fallon, IL)",,False
-2026-11-29,no score,Gateway,,"Qunciy Notre Dame(Qunicy, IL)",,False
-2026-11-30,no score,Lutheran St. Charles,,Clayton,,True
 2026-11-30,no score,Summersville,,Lutie,,True
 2026-12-01,no score,Roosevelt,,Brentwood,,True
 2026-12-01,no score,McKinley Classical Leadership,,"Carbondale(Carbondale, IL)",,False
@@ -32,31 +26,21 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-01,no score,DeLaSalle Charter (KC),,Paseo Academy,,True
 2026-12-02,no score,Oakville,,Hancock,,True
 2026-12-02,no score,"Sumner(Kansas City, KS)",,Lincoln College Prep,,False
-2026-12-02,no score,Vianney,,Lutheran St. Charles,,True
 2026-12-02,no score,KIPP St. Louis Sr.,,Veritas Christian Academy,,True
 2026-12-02,no score,St. Joseph Christian,,West Nodaway with Nodaway-Holt,,True
 2026-12-03,no score,KIPP St. Louis Sr.,,Bishop DuBourg,,True
-2026-12-03,no score,New Franklin,,Glasgow,,True
 2026-12-03,no score,Grundy County with Newtown-Harris,,Green City,,True
-2026-12-03,no score,Windsor,,Hazelwood West,,True
 2026-12-03,no score,"Cahokia(Cahokia, IL)",,McKinley Classical Leadership,,False
 2026-12-03,no score,Bunceton,,New Bloomfield,,True
 2026-12-03,no score,University Academy Charter,,"Olathe North(Olathe North , KS)",,False
 2026-12-04,no score,Scott County Central,,Advance,,True
 2026-12-04,no score,Hancock,,Affton,,True
 2026-12-04,no score,Delta,,Arcadia Valley,,True
-2026-12-04,no score,Barstow,,Archie,,True
-2026-12-04,no score,MICDS,,Bayless,,True
 2026-12-04,no score,Oran,,Bell City,,True
-2026-12-04,no score,Polo,,Braymer,,True
-2026-12-04,no score,Vianney,,Clayton,,True
-2026-12-04,no score,Newburg,,Crocker,,True
-2026-12-04,no score,St. Clair,,Crystal City,,True
 2026-12-04,no score,SLUH,,De Smet Jesuit,,True
 2026-12-04,no score,"Kipp Blytheville Collegiate(Blytheville, AR)",,Delta (Deering),,False
 2026-12-04,no score,Academie Lafayette,,East (Kansas City),,True
 2026-12-04,no score,Ft. Zumwalt East,,Elsberry,,True
-2026-12-04,no score,Metro,,Fox,,True
 2026-12-04,no score,Winfield,,Hannibal,,True
 2026-12-04,no score,Lutheran St. Charles,,Hazelwood Central,,True
 2026-12-04,no score,Midway,,"Jayhawk-Linn(Mound City, KS)",,False
@@ -76,13 +60,28 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-04,no score,Linn,,Owensville,,True
 2026-12-04,no score,Parkway South,,Parkway West,,True
 2026-12-04,no score,Park Hill South,,Raymore-Peculiar,,True
-2026-12-04,no score,St. Elizabeth,,Russellville,,True
 2026-12-04,no score,East (Kansas City),,"Schlagle(Kansas City, KS)",,False
-2026-12-04,no score,Southland,,Senath-Hornersville,,True
-2026-12-04,no score,St. Pius X (Kansas City),,"St. James(Lenexa, KS)",,False
 2026-12-04,no score,Northwest (Cedar Hill),,St. Pius X (Festus),,True
 2026-12-04,no score,Sullivan,,Steelville,,True
 2026-12-04,no score,Veritas Christian Academy,,"Valmeyer(Valmeyer, IL)",,False
 2026-12-04,no score,School of the Ozarks,,Verona,,True
 2026-12-04,no score,Belle,,Vienna,,True
 2026-12-04,no score,Faith Christian Academy,,West Nodaway with Nodaway-Holt,,True
+2026-12-05,no score,Green City,,Atlanta,,True
+2026-12-05,no score,Hollister,,Ava,,True
+2026-12-05,no score,De Smet Jesuit,,"Belleville West(Belleville, IL)",,False
+2026-12-05,no score,Lebanon,,Chadwick,,True
+2026-12-05,no score,Licking,,Dixon,,True
+2026-12-05,no score,Crane,,East Newton,,True
+2026-12-05,no score,Branson,,Forsyth,,True
+2026-12-05,no score,Maysville,,Gallatin,,True
+2026-12-05,no score,La Plata,,Grundy County with Newtown-Harris,,True
+2026-12-05,no score,Willard,,"Harrison(Harrison, AR)",,False
+2026-12-05,no score,Macks Creek,,Humansville,,True
+2026-12-05,no score,"Saint Thomas Aquainis(Overland Park, KS)",,KIPP KC Legacy,,False
+2026-12-05,no score,Charleston,,"McCracken County(Paducah , KY)",,False
+2026-12-05,no score,South Holt with Craig,,Mound City,,True
+2026-12-05,no score,New Heights Christian,,Pierce City,,True
+2026-12-05,no score,Bishop LeBlond,,Rock Port,,True
+2026-12-05,no score,Central (Cape Girardeau),,Sikeston,,True
+2026-12-05,no score,New Covenant Academy,,Walnut Grove,,True

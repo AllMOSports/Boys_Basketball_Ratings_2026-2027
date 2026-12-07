@@ -1,94 +1,94 @@
 School,OFF Rating,DEF Rating,OVR Rating,OFF Rank,DEF Rank,OVR Rank
 Vashon,27.24,18.01,45.25,2,2,1
-St. Mary's South Side,31.6,0.07,31.67,1,55,2
-Bolivar,11.68,18.72,30.4,18,1,3
-Westminster Christian Academy,12.9,15.43,28.32,15,6,4
-Orchard Farm,15.65,12.17,27.82,7,12,5
-Blair Oaks,13.72,11.92,25.64,12,13,6
-Lift for Life Academy Charter,18.82,6.34,25.16,3,29,7
-Dexter,7.41,16.4,23.82,27,5,8
-Center,10.84,12.98,23.82,19,9,9
-Southern Boone,9.68,12.99,22.67,20,8,10
-St. James,5.55,16.97,22.52,33,4,11
-St. Michael the Archangel,12.35,9.23,21.59,17,20,12
-Clever,3.4,17.11,20.51,49,3,13
-Pembroke Hill,15.53,4.91,20.43,9,39,14
-Harrisonville,8.88,11.29,20.16,23,14,15
-Lutheran South,12.96,6.9,19.86,14,25,16
-St. Francis Borgia,13.38,5.98,19.36,13,30,17
-Maryville,8.2,10.46,18.66,26,17,18
-St. Charles West,5.5,12.65,18.15,34,11,19
-Salem,12.59,4.87,17.46,16,40,20
-Moberly,17.88,-0.55,17.32,4,61,21
+Westminster Christian Academy,19.79,16.2,35.99,5,4,2
+Bolivar,11.44,18.63,30.07,17,1,3
+St. Mary's South Side,30.05,-1.65,28.4,1,66,4
+Orchard Farm,15.52,12.13,27.65,9,11,5
+Blair Oaks,13.59,12.11,25.71,14,12,6
+Lift for Life Academy Charter,20.59,4.58,25.17,4,40,7
+Center,10.79,13.0,23.79,19,9,8
+Dexter,7.16,15.99,23.15,28,5,9
+Osage,20.66,1.23,21.88,3,51,10
+St. Michael the Archangel,12.33,9.26,21.58,15,20,11
+St. Francis Borgia,14.25,6.6,20.84,12,27,12
+Pembroke Hill,15.52,4.92,20.44,10,39,13
+Clever,3.26,17.14,20.4,50,3,14
+Harrisonville,8.84,11.32,20.16,23,13,15
+Southern Boone,10.36,9.7,20.06,20,19,16
+St. James,5.09,14.78,19.87,39,6,17
+Lutheran South,12.08,6.9,18.97,16,25,18
+Maryville,8.19,10.63,18.82,26,15,19
+St. Charles West,5.48,12.64,18.12,36,10,20
+Moberly,18.3,-0.47,17.83,6,60,21
 Notre Dame (Cape Girardeau),8.63,8.46,17.09,24,22,22
-Osage,17.1,-0.95,16.15,6,63,23
-Savannah,5.44,9.83,15.26,36,19,24
-Kirksville,4.94,10.22,15.16,41,18,25
-Potosi,15.61,-2.14,13.47,8,69,26
-Oak Grove,4.57,8.47,13.04,45,21,27
-John Burroughs,6.4,6.39,12.8,30,28,28
-Chillicothe,-1.46,14.05,12.6,65,7,29
-Ewing Marion Kauffman,1.59,10.52,12.11,60,16,30
-Fredericktown,5.39,6.67,12.07,37,27,31
-Hallsville,6.51,5.43,11.94,29,34,32
-Father Tolton,3.93,7.38,11.32,47,23,33
-Mountain Grove,8.37,2.94,11.31,25,47,34
-Priory,5.5,5.34,10.84,35,36,35
-East Newton,2.99,7.2,10.19,51,24,36
-Boonville,4.28,5.78,10.07,46,33,37
-St. Pius X (Kansas City),4.64,5.21,9.85,44,37,38
-Confluence Prep Academy Charter,15.2,-5.42,9.78,10,81,39
-Mexico,6.22,3.47,9.69,31,44,40
-Nevada,-4.23,12.91,8.68,74,10,41
-Ste. Genevieve,2.66,5.9,8.56,54,31,42
-Strafford,1.46,6.83,8.3,61,26,43
-Jennings,17.64,-9.52,8.11,5,88,44
-Centralia,2.95,5.07,8.02,52,38,45
-Mt. Vernon,2.03,5.4,7.43,56,35,46
-St. Charles,1.67,3.9,5.57,59,42,47
-Clinton,9.31,-3.85,5.46,21,75,48
-Bayless,5.94,-0.71,5.23,32,62,49
-California,4.76,0.35,5.11,43,53,50
-Doniphan,5.09,-0.11,4.98,39,56,51
+Kirksville,5.69,10.27,15.95,33,17,23
+Savannah,5.44,9.97,15.41,37,18,24
+Salem,11.05,4.23,15.28,18,42,25
+John Burroughs,7.52,5.74,13.26,27,31,26
+Oak Grove,4.59,8.61,13.2,43,21,27
+Chillicothe,-1.41,14.18,12.77,66,7,28
+Hallsville,6.75,5.69,12.43,29,32,29
+Potosi,14.66,-2.45,12.21,11,69,30
+Ewing Marion Kauffman,1.57,10.55,12.11,59,16,31
+Father Tolton,3.93,7.38,11.32,48,23,32
+Fredericktown,5.53,5.6,11.12,34,33,33
+Mountain Grove,8.24,2.82,11.06,25,47,34
+Confluence Prep Academy Charter,15.73,-4.68,11.05,8,80,35
+Priory,5.49,5.35,10.84,35,35,36
+Boonville,4.36,5.89,10.24,46,30,37
+East Newton,2.91,7.11,10.02,52,24,38
+St. Pius X (Kansas City),4.61,5.25,9.86,42,37,39
+Nevada,-3.96,13.06,9.11,74,8,40
+Ste. Genevieve,2.51,6.27,8.78,54,29,41
+Mexico,6.46,1.95,8.41,31,48,42
+Strafford,1.28,6.76,8.04,60,26,43
+Centralia,2.95,5.07,8.02,51,38,44
+Mt. Vernon,2.0,5.35,7.35,55,36,45
+Jennings,16.64,-10.49,6.16,7,88,46
+Clinton,9.44,-3.59,5.85,21,74,47
+Lutheran St. Charles,-0.49,6.28,5.79,63,28,48
+St. Charles,1.61,3.89,5.49,58,43,49
+California,4.74,0.4,5.14,41,55,50
+Doniphan,5.07,-0.09,4.98,40,57,51
 Pleasant Hill,9.05,-4.44,4.6,22,77,52
-Monett,0.91,3.06,3.97,62,45,53
-Maplewood-Richmond Hts.,14.77,-10.98,3.79,11,89,54
-Eldon,5.06,-1.85,3.21,40,67,55
-Lutheran St. Charles,3.29,-0.32,2.97,50,59,56
-Central (Kansas City),3.89,-1.12,2.77,48,66,57
-North County,5.16,-2.59,2.57,38,71,58
-Bowling Green,2.13,0.18,2.32,55,54,59
-Fulton,4.92,-2.94,1.98,42,73,60
-Ava,1.79,-0.14,1.65,58,58,61
-Macon,-9.64,10.61,0.98,85,15,62
-Aurora,6.55,-6.36,0.19,28,83,63
-Cassville,-3.51,3.57,0.06,73,43,64
-St. Clair,-2.15,0.59,-1.56,67,51,65
-Richmond,2.68,-4.6,-1.92,53,79,66
-Perryville,-1.03,-0.98,-2.02,64,64,67
-Buffalo,-8.36,5.86,-2.5,82,32,68
-Cameron,-3.21,0.44,-2.77,71,52,69
-Kennett,-7.28,2.96,-4.32,79,46,70
-Hollister,1.85,-7.08,-5.23,57,85,71
-Odessa,-3.43,-1.93,-5.36,72,68,72
-Excelsior Springs,-7.24,1.77,-5.47,78,48,73
-Owensville,-10.82,4.4,-6.42,87,41,74
-DeSoto,-8.38,1.38,-7.0,83,50,75
-Sullivan,-2.3,-5.14,-7.44,68,80,76
-Herculaneum,-6.61,-0.99,-7.6,75,65,77
-Reeds Spring,-7.36,-0.43,-7.79,80,60,78
-Knob Noster,-2.34,-5.51,-7.85,69,82,79
-Winfield,-8.02,-0.12,-8.14,81,57,80
-KIPP KC Legacy,-1.46,-6.68,-8.14,66,84,81
-Southeast,-6.98,-2.37,-9.35,76,70,82
-Normandy Collaborative,-7.16,-4.04,-11.2,77,76,83
-Affton,-2.67,-8.84,-11.51,70,87,84
-Collegiate School of Med-Bio Science with Central Visual and Performing Arts,-9.04,-3.34,-12.38,84,74,85
-Central (Park Hills),0.61,-17.35,-16.75,63,92,86
-Paseo Academy,-9.86,-8.33,-18.19,86,86,87
-Wright City,-16.02,-2.78,-18.81,88,72,88
-STEAM Academy,-23.23,1.43,-21.8,91,49,89
-Seneca,-18.12,-4.58,-22.7,89,78,90
+Monett,0.85,3.07,3.92,61,45,53
+Eldon,4.52,-1.19,3.33,45,62,54
+Maplewood-Richmond Hts.,13.92,-11.0,2.91,13,89,55
+Bowling Green,4.0,-1.2,2.8,47,63,56
+Central (Kansas City),3.87,-1.11,2.77,49,61,57
+North County,5.14,-2.47,2.66,38,70,58
+Fulton,4.54,-2.86,1.68,44,71,59
+Macon,-9.64,11.19,1.54,85,14,60
+Bayless,5.71,-4.21,1.5,32,76,61
+Ava,1.71,-0.22,1.48,57,58,62
+Aurora,6.47,-6.33,0.14,30,83,63
+Cassville,-3.61,3.58,-0.03,73,44,64
+St. Clair,-1.38,0.06,-1.32,65,56,65
+Richmond,2.65,-4.52,-1.86,53,78,66
+Buffalo,-6.4,4.24,-2.16,75,41,67
+Perryville,-1.36,-1.22,-2.58,64,64,68
+Cameron,-3.36,0.64,-2.72,71,54,69
+Kennett,-7.29,2.97,-4.32,80,46,70
+Owensville,-10.13,5.35,-4.78,87,34,71
+Odessa,-3.45,-1.9,-5.36,72,67,72
+Excelsior Springs,-7.23,1.85,-5.38,79,49,73
+Hollister,1.71,-7.17,-5.46,56,85,74
+Reeds Spring,-7.06,0.69,-6.37,77,53,75
+DeSoto,-8.42,1.74,-6.68,83,50,76
+Knob Noster,-1.75,-5.13,-6.87,68,81,77
+Sullivan,-2.63,-5.4,-8.03,69,82,78
+KIPP KC Legacy,-1.47,-6.67,-8.14,67,84,79
+Winfield,-8.08,-0.37,-8.45,82,59,80
+Herculaneum,-7.49,-1.25,-8.74,81,65,81
+Southeast,-6.99,-2.36,-9.35,76,68,82
+Normandy Collaborative,-7.16,-4.04,-11.2,78,75,83
+Affton,-2.88,-8.92,-11.79,70,87,84
+Collegiate School of Med-Bio Science with Central Visual and Performing Arts,-9.05,-3.33,-12.38,84,73,85
+Paseo Academy,-9.79,-8.26,-18.05,86,86,86
+Central (Park Hills),-0.45,-18.18,-18.63,62,92,87
+Wright City,-15.96,-2.87,-18.83,88,72,88
+STEAM Academy,-23.32,1.17,-22.15,91,52,89
+Seneca,-18.12,-4.58,-22.7,89,79,90
 Roosevelt,-23.14,-16.32,-39.46,90,91,91
-Gateway Science Charter,-30.23,-15.82,-46.04,92,90,92
-Guadalupe Centers Charter,-30.82,-24.04,-54.87,93,93,93
+Gateway Science Charter,-30.49,-15.94,-46.43,92,90,92
+Guadalupe Centers Charter,-30.9,-23.98,-54.88,93,93,93
