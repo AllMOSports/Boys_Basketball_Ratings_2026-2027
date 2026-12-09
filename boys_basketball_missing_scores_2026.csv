@@ -3,9 +3,7 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-11-19,no score,Lutie,,Missouri Warriors Basketball HSA,,False
 2026-11-20,no score,Santa Fe,,Otterville,,True
 2026-11-23,no score,Ritenour,,"Collinsville(Colinsville, IL)",,False
-2026-11-23,no score,Macon County with Bucklin,,Marceline,,True
 2026-11-23,no score,Cainsville with Ridgeway,,Princeton,,True
-2026-11-24,no score,Versailles,,Eldon,,True
 2026-11-24,no score,"Viola(Viola, AR)",,Lutie,,False
 2026-11-24,no score,Mercer,,Worth County,,True
 2026-11-25,no score,Ritenour,,"Alton(Alton, IL)",,False
@@ -24,32 +22,22 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-02,no score,Oakville,,Hancock,,True
 2026-12-02,no score,St. Joseph Christian,,West Nodaway with Nodaway-Holt,,True
 2026-12-03,no score,KIPP St. Louis Sr.,,Bishop DuBourg,,True
-2026-12-03,no score,Grundy County with Newtown-Harris,,Green City,,True
-2026-12-03,no score,University Academy Charter,,"Olathe North(Olathe North , KS)",,False
 2026-12-04,no score,Hancock,,Affton,,True
 2026-12-04,no score,Delta,,Arcadia Valley,,True
-2026-12-04,no score,SLUH,,De Smet Jesuit,,True
-2026-12-04,no score,"Kipp Blytheville Collegiate(Blytheville, AR)",,Delta (Deering),,False
-2026-12-04,no score,Ft. Zumwalt East,,Elsberry,,True
 2026-12-04,no score,Lutheran St. Charles,,Hazelwood Central,,True
+2026-12-04,no score,Rich Hill,,Jasper,,True
 2026-12-04,no score,Gateway,,"Lovejoy(Brooklyn, IL)",,False
 2026-12-04,no score,Duchesne,,"Marquette Catholic(Alton, IL)",,False
-2026-12-04,no score,Troy Buchanan,,McCluer,,True
-2026-12-04,no score,Tuscumbia,,Missouri Military Academy,,True
-2026-12-04,no score,"Illini West(Carthage, IL)",,Monroe City,,False
-2026-12-04,no score,Hillsboro,,North County,,True
-2026-12-04,no score,Van Buren,,Norwood,,True
 2026-12-04,no score,Rock Bridge,,"Olathe North(Olathe, KS)",,False
 2026-12-04,no score,Parkway South,,Parkway West,,True
-2026-12-04,no score,Park Hill South,,Raymore-Peculiar,,True
 2026-12-04,no score,East (Kansas City),,"Schlagle(Kansas City, KS)",,False
 2026-12-04,no score,Northwest (Cedar Hill),,St. Pius X (Festus),,True
-2026-12-05,no score,Hollister,,Ava,,True
-2026-12-05,no score,De Smet Jesuit,,"Belleville West(Belleville, IL)",,False
-2026-12-05,no score,Lebanon,,Chadwick,,True
-2026-12-05,no score,La Plata,,Grundy County with Newtown-Harris,,True
-2026-12-05,no score,Macks Creek,,Humansville,,True
 2026-12-05,no score,Charleston,,"McCracken County(Paducah , KY)",,False
-2026-12-05,no score,South Holt with Craig,,Mound City,,True
-2026-12-05,no score,Central (Cape Girardeau),,Sikeston,,True
 2026-12-06,no score,Chaminade College Prep,,"Chicago Elite Classic(Chicago , IL)",,False
+2026-12-07,no score,New Heights Christian,,"Columbus(Columbus, KS)",,False
+2026-12-07,no score,Charleston,,Dexter,,True
+2026-12-07,no score,Veritas Christian Academy,,Liberty Christian Sr.,,False
+2026-12-07,no score,Cardinal Ritter,,Mehlville,,True
+2026-12-07,no score,"Waterloo(Waterloo, IL)",,Priory,,False
+2026-12-07,no score,Lutheran St. Charles,,St. Charles West,,True
+2026-12-07,no score,Belle,,Sullivan,,True
