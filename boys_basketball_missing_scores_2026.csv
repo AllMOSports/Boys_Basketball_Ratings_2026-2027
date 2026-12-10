@@ -20,24 +20,35 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-01,no score,Mid-Buchanan,,Lathrop,,True
 2026-12-01,no score,Cainsville with Ridgeway,,"Moulton-Udell(Moulton, IA)",,False
 2026-12-02,no score,Oakville,,Hancock,,True
-2026-12-02,no score,St. Joseph Christian,,West Nodaway with Nodaway-Holt,,True
 2026-12-03,no score,KIPP St. Louis Sr.,,Bishop DuBourg,,True
 2026-12-04,no score,Hancock,,Affton,,True
-2026-12-04,no score,Delta,,Arcadia Valley,,True
-2026-12-04,no score,Lutheran St. Charles,,Hazelwood Central,,True
-2026-12-04,no score,Rich Hill,,Jasper,,True
 2026-12-04,no score,Gateway,,"Lovejoy(Brooklyn, IL)",,False
 2026-12-04,no score,Duchesne,,"Marquette Catholic(Alton, IL)",,False
 2026-12-04,no score,Rock Bridge,,"Olathe North(Olathe, KS)",,False
 2026-12-04,no score,Parkway South,,Parkway West,,True
 2026-12-04,no score,East (Kansas City),,"Schlagle(Kansas City, KS)",,False
 2026-12-04,no score,Northwest (Cedar Hill),,St. Pius X (Festus),,True
-2026-12-05,no score,Charleston,,"McCracken County(Paducah , KY)",,False
 2026-12-06,no score,Chaminade College Prep,,"Chicago Elite Classic(Chicago , IL)",,False
 2026-12-07,no score,New Heights Christian,,"Columbus(Columbus, KS)",,False
-2026-12-07,no score,Charleston,,Dexter,,True
 2026-12-07,no score,Veritas Christian Academy,,Liberty Christian Sr.,,False
 2026-12-07,no score,Cardinal Ritter,,Mehlville,,True
 2026-12-07,no score,"Waterloo(Waterloo, IL)",,Priory,,False
 2026-12-07,no score,Lutheran St. Charles,,St. Charles West,,True
-2026-12-07,no score,Belle,,Sullivan,,True
+2026-12-08,no score,Advance,,Bell City,,True
+2026-12-08,no score,Affton,,Bishop DuBourg,,True
+2026-12-08,no score,Clearwater,,Bunker,,True
+2026-12-08,no score,West Platte,,East Buchanan,,True
+2026-12-08,no score,Eureka,,Francis Howell,,True
+2026-12-08,no score,North MO Knights HSA,,Grundy County with Newtown-Harris,,False
+2026-12-08,no score,Brunswick,,Keytesville,,True
+2026-12-08,no score,Brashear,,Linn County,,True
+2026-12-08,no score,Springfield Catholic,,Logan-Rogersville,,True
+2026-12-08,no score,Riverview Gardens,,"LoveJoy(LoveJoy, IL)",,False
+2026-12-08,no score,Duchesne,,Maplewood-Richmond Hts.,,True
+2026-12-08,no score,Monett,,Marshfield,,True
+2026-12-08,no score,Liberty Christian Sr.,,Missouri Military Academy,,False
+2026-12-08,no score,Cainsville with Ridgeway,,Osborn,,False
+2026-12-08,no score,Plattsburg,,Penney,,True
+2026-12-08,no score,Hume,,Rich Hill,,True
+2026-12-08,no score,Gilman City with Tri-County,,Union Star,,True
+2026-12-08,no score,Valley Park,,Winfield,,True
