@@ -473,7 +473,6 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-01,Bishop DuBourg,21,Valley Park,77,False,False
 2026-12-01,Poplar Bluff,52,Waynesville,56,False,False
 2026-12-01,Dora,38,Willow Springs,64,False,False
-2026-12-01,Roosevelt,,Brentwood,,False,False
 2026-12-01,Mid-Buchanan,,Lathrop,,False,False
 2026-12-02,Gateway Science Charter,29,Affton,63,False,False
 2026-12-02,Marquand-Zion,66,Bourbon,47,False,False
@@ -662,6 +661,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-04,Southwest (Washburn),73,El Dorado Springs,72,False,False
 2026-12-04,Ft. Zumwalt East,50,Elsberry,54,False,False
 2026-12-04,Lakeland,62,Everton,25,False,False
+2026-12-04,Sarcoxie,81,Exeter,33,False,False
 2026-12-04,Niangua,51,Fair Play,53,False,False
 2026-12-04,Hazelwood West,59,Farmington,57,False,False
 2026-12-04,New Haven,46,Fatima,55,False,False
@@ -707,7 +707,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-04,McCluer,40,Marquette,83,False,False
 2026-12-04,Skyline,75,Marshall,58,False,False
 2026-12-04,Paseo Academy,17,McCluer North,104,False,False
-2026-12-04,Gateway Science Charter,0,Mehlville,122,False,False
+2026-12-04,Gateway Science Charter,0,Mehlville,1,False,False
 2026-12-04,North Platte,78,Milan,32,False,False
 2026-12-04,Tuscumbia,64,Missouri Military Academy,45,False,False
 2026-12-04,Puxico,53,Naylor,13,False,False
@@ -819,6 +819,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-05,Wheaton,61,Rich Hill,52,False,False
 2026-12-05,Iberia,70,Richland,61,False,False
 2026-12-05,Bishop LeBlond,53,Rock Port,62,False,False
+2026-12-05,School of the Ozarks,55,Sarcoxie,53,False,False
 2026-12-05,Scotland County,64,Schuyler County,67,False,False
 2026-12-05,Ste. Genevieve,44,Seckman,51,False,False
 2026-12-05,Strafford,66,Seymour,63,False,False
@@ -888,6 +889,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-08,Centralia,38,Boonville,53,False,False
 2026-12-08,Dora,34,Bradleyville,64,False,False
 2026-12-08,Exeter,57,Bronaugh,17,False,False
+2026-12-08,Clearwater,36,Bunker,82,False,False
 2026-12-08,Lincoln,39,Butler,53,False,False
 2026-12-08,Laquey,61,Cabool,74,False,False
 2026-12-08,Hickman,83,Camdenton,59,False,False
@@ -944,6 +946,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-08,Walnut Grove,59,Hurley,41,False,False
 2026-12-08,Poplar Bluff,32,Jackson,49,False,False
 2026-12-08,Savannah,57,Jefferson (Conception) with South Nodaway,34,False,False
+2026-12-08,Brunswick,60,Keytesville,13,False,False
 2026-12-08,Moberly,67,Kirksville,52,False,False
 2026-12-08,Pleasant Hill,74,Knob Noster,46,False,False
 2026-12-08,Bevier,48,La Plata,40,False,False
@@ -964,6 +967,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-08,Gloria Deo Academy,14,Mansfield,67,False,False
 2026-12-08,Putnam County,76,Marceline,43,False,False
 2026-12-08,Billings,80,Marionville,55,False,False
+2026-12-08,Monett,71,Marshfield,67,False,False
 2026-12-08,Milan,26,Maysville,77,False,False
 2026-12-08,Green City,56,Mercer,26,False,False
 2026-12-08,Miller Career Academy,96,Metro,26,False,False
@@ -986,6 +990,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-08,Lindbergh,48,Parkway South,49,False,False
 2026-12-08,St. Charles,43,Pattonville,75,False,False
 2026-12-08,Crossroads Prep Charter,30,Pembroke Hill,50,False,False
+2026-12-08,Plattsburg,53,Penney,56,False,False
 2026-12-08,Valle Catholic,55,Perryville,39,False,False
 2026-12-08,McAuley Catholic,40,Pierce City,38,False,False
 2026-12-08,Belton,58,Platte County,54,False,False
@@ -1018,6 +1023,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-08,Liberal,48,Thomas Jefferson Independent Day,60,False,False
 2026-12-08,Parkway Central,61,Timberland,86,False,False
 2026-12-08,Norborne,20,Tina-Avalon with Hale,65,False,False
+2026-12-08,Gilman City with Tri-County,54,Union Star,64,False,False
 2026-12-08,Galena,70,Verona,23,False,False
 2026-12-08,Dixon,84,Vienna,69,False,False
 2026-12-08,Green Ridge,57,Warsaw,26,False,False
@@ -1029,101 +1035,113 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-08,Scott County Central,79,Zalma,43,False,False
 2026-12-08,Advance,,Bell City,,False,False
 2026-12-08,Affton,,Bishop DuBourg,,False,False
-2026-12-08,Clearwater,,Bunker,,False,False
 2026-12-08,West Platte,,East Buchanan,,False,False
 2026-12-08,Eureka,,Francis Howell,,False,False
-2026-12-08,Brunswick,,Keytesville,,False,False
 2026-12-08,Brashear,,Linn County,,False,False
 2026-12-08,Springfield Catholic,,Logan-Rogersville,,False,False
 2026-12-08,Duchesne,,Maplewood-Richmond Hts.,,False,False
-2026-12-08,Monett,,Marshfield,,False,False
-2026-12-08,Plattsburg,,Penney,,False,False
 2026-12-08,Hume,,Rich Hill,,False,False
-2026-12-08,Gilman City with Tri-County,,Union Star,,False,False
 2026-12-08,Valley Park,,Winfield,,False,False
+2026-12-09,McKinley Classical Leadership,67,Bayless,81,False,False
+2026-12-09,Van Buren,75,Bismarck,38,False,False
+2026-12-09,Neelyville,70,Campbell,25,False,False
 2026-12-09,Charleston,77,Central (New Madrid County),56,False,False
+2026-12-09,Academie Lafayette,61,Crossroads Prep Charter,45,False,False
 2026-12-09,Lutheran (Kansas City),50,Drexel,51,False,False
+2026-12-09,St. Mary's South Side,65,Farmington,71,False,False
 2026-12-09,Christian Brothers College,65,Ft. Zumwalt South,54,False,False
+2026-12-09,Ft. Zumwalt East,33,Ft. Zumwalt West,89,False,False
 2026-12-09,Pilot Grove,52,Jamestown,36,False,False
+2026-12-09,Windsor,60,Kingsville,35,False,False
 2026-12-09,Parkway West,59,Lafayette (Wildwood),67,False,False
+2026-12-09,Plattsburg,45,Lathrop,42,False,False
 2026-12-09,West Platte,42,Lawson,49,False,False
 2026-12-09,Rockwood Summit,64,Liberty (Wentzville),66,False,False
+2026-12-09,Highland,63,Monroe City,67,False,False
 2026-12-09,Smithton,48,New Bloomfield,52,False,False
+2026-12-09,Fayette,37,New Franklin,70,False,False
 2026-12-09,Prairie Home,34,Northwest (Hughesville),76,False,False
+2026-12-09,Notre Dame (Cape Girardeau),60,Poplar Bluff,71,False,False
 2026-12-09,St. Francis Borgia,29,St. Charles West,61,False,False
+2026-12-09,Kingston,18,St. Clair,72,False,False
+2026-12-09,Sacred Heart,69,Sturgeon,70,False,False
 2026-12-09,Warrenton,32,Washington,78,False,False
 2026-12-09,Riverview Gardens,38,Whitfield,74,False,False
-2026-12-09,McKinley Classical Leadership,,Bayless,,False,False
-2026-12-09,Van Buren,,Bismarck,,False,False
-2026-12-09,Neelyville,,Campbell,,False,False
-2026-12-09,Academie Lafayette,,Crossroads Prep Charter,,False,False
 2026-12-09,Gateway Science Charter,,Duchesne,,False,False
-2026-12-09,St. Mary's South Side,,Farmington,,False,False
-2026-12-09,Ft. Zumwalt East,,Ft. Zumwalt West,,False,False
 2026-12-09,Lift for Life Academy Charter,,Helias Catholic,,False,False
-2026-12-09,Windsor,,Kingsville,,False,False
-2026-12-09,Highland,,Monroe City,,False,False
-2026-12-09,Fayette,,New Franklin,,False,False
-2026-12-09,Notre Dame (Cape Girardeau),,Poplar Bluff,,False,False
-2026-12-09,Kingston,,St. Clair,,False,False
-2026-12-09,Sacred Heart,,Sturgeon,,False,False
+2026-12-10,Guadalupe Centers Charter,23,Barstow,97,False,False
+2026-12-10,Liberty North,58,Benton,56,False,False
+2026-12-10,Moberly,42,Boonville,56,False,False
+2026-12-10,Hannibal,57,Bowling Green,48,False,False
+2026-12-10,Archie,50,Butler,30,False,False
+2026-12-10,Mansfield,72,Cabool,33,False,False
+2026-12-10,Christian Fellowship Sr.,44,Calvary Lutheran,30,False,False
+2026-12-10,Gainesville,37,Chadwick,52,False,False
+2026-12-10,Delta,60,Clarkton,77,False,False
+2026-12-10,Santa Fe,56,Concordia,44,False,False
+2026-12-10,Naylor,5,Cooter,86,False,False
+2026-12-10,Wellington-Napoleon,48,Crest Ridge,76,False,False
+2026-12-10,Herculaneum,29,Cuba,68,False,False
+2026-12-10,Purdy,37,Galena,54,False,False
+2026-12-10,Westran,44,Glasgow,30,False,False
+2026-12-10,Chilhowee,29,Green Ridge,60,False,False
+2026-12-10,Higbee,77,Hogan Prep Academy Charter,57,False,False
+2026-12-10,Sarcoxie,54,Hollister,77,False,False
+2026-12-10,Niangua,45,Hurley,61,False,False
+2026-12-10,Central (Cape Girardeau),43,Jackson,68,False,False
+2026-12-10,Nevada,35,Joplin,70,False,False
+2026-12-10,North Kansas City,58,Kickapoo,40,False,False
+2026-12-10,Bourbon,57,Kingston,41,False,False
+2026-12-10,Eminence,70,Koshkonong,63,False,False
+2026-12-10,DeLaSalle Charter (KC),36,Lafayette County,83,False,False
+2026-12-10,La Monte,35,Lakeland,51,False,False
+2026-12-10,Greenwood,69,Liberty,65,False,False
+2026-12-10,Palmyra,66,Louisiana,40,False,False
+2026-12-10,Affton,42,Lutheran South,74,False,False
+2026-12-10,Lockwood,35,McAuley Catholic,55,False,False
+2026-12-10,Silex,61,Montgomery County,31,False,False
+2026-12-10,Puxico,50,Neelyville,72,False,False
+2026-12-10,Richland (Essex),56,North Pemiscot,59,False,False
+2026-12-10,East (Kansas City),66,Northeast (Kansas City),100,False,False
+2026-12-10,Richmond,67,Northland Christian,54,False,False
+2026-12-10,Sweet Springs,43,Orrick,50,False,False
+2026-12-10,Scotland County,49,Putnam County,58,False,False
+2026-12-10,Exeter,43,School of the Ozarks,66,False,False
+2026-12-10,Bronaugh,21,Sheldon,57,False,False
+2026-12-10,Marquand-Zion,66,St. Paul Lutheran (Farmington),80,False,False
+2026-12-10,Gateway,55,STEAM Academy,63,False,False
+2026-12-10,North Nodaway,18,Stewartsville with Osborn,66,False,False
+2026-12-10,Greenfield,45,Stockton,49,False,False
+2026-12-10,Father Tolton,61,Summit Christian Academy,64,False,False
+2026-12-10,Seneca,50,Thomas Jefferson Independent Day,28,False,False
+2026-12-10,Cole Camp,30,Versailles,49,False,False
+2026-12-10,Ellington,80,Zalma,49,False,False
 2026-12-10,Mound City,,Albany,,False,False
-2026-12-10,Guadalupe Centers Charter,,Barstow,,False,False
-2026-12-10,Liberty North,,Benton,,False,False
 2026-12-10,Crystal City,,Bishop DuBourg,,False,False
-2026-12-10,Moberly,,Boonville,,False,False
-2026-12-10,Hannibal,,Bowling Green,,False,False
 2026-12-10,Aurora,,Buffalo,,False,False
-2026-12-10,Archie,,Butler,,False,False
-2026-12-10,Mansfield,,Cabool,,False,False
 2026-12-10,Union Star,,Cainsville with Ridgeway,,False,False
-2026-12-10,Christian Fellowship Sr.,,Calvary Lutheran,,False,False
 2026-12-10,Greenville,,Campbell,,False,False
 2026-12-10,Fulton,,Capital City,,False,False
 2026-12-10,Portageville,,Caruthersville,,False,False
-2026-12-10,Gainesville,,Chadwick,,False,False
+2026-12-10,Kirksville,,Centralia,,False,False
 2026-12-10,Canton,,Clark County,,False,False
-2026-12-10,Delta,,Clarkton,,False,False
-2026-12-10,Santa Fe,,Concordia,,False,False
-2026-12-10,Naylor,,Cooter,,False,False
 2026-12-10,California,,Crocker,,False,False
-2026-12-10,Herculaneum,,Cuba,,False,False
 2026-12-10,Fair Play,,Dadeville,,False,False
 2026-12-10,Risco,,Delta (Deering),,False,False
+2026-12-10,Sikeston,,Dexter,,False,False
 2026-12-10,North Platte,,East Buchanan,,False,False
-2026-12-10,Purdy,,Galena,,False,False
-2026-12-10,Westran,,Glasgow,,False,False
-2026-12-10,Chilhowee,,Green Ridge,,False,False
 2026-12-10,Green City,,Grundy County with Newtown-Harris,,False,False
-2026-12-10,Higbee,,Hogan Prep Academy Charter,,False,False
-2026-12-10,Sarcoxie,,Hollister,,False,False
-2026-12-10,Niangua,,Hurley,,False,False
-2026-12-10,Central (Cape Girardeau),,Jackson,,False,False
 2026-12-10,Jennings,,Jefferson City,,False,False
-2026-12-10,Nevada,,Joplin,,False,False
-2026-12-10,North Kansas City,,Kickapoo,,False,False
 2026-12-10,DeKalb,,King City,,False,False
-2026-12-10,Bourbon,,Kingston,,False,False
-2026-12-10,Eminence,,Koshkonong,,False,False
-2026-12-10,DeLaSalle Charter (KC),,Lafayette County,,False,False
-2026-12-10,La Monte,,Lakeland,,False,False
-2026-12-10,Greenwood,,Liberty,,False,False
 2026-12-10,St. Pius X (Kansas City),,Lincoln College Prep,,False,False
 2026-12-10,St. Paul Lutheran (Concordia),,Lone Jack,,False,False
-2026-12-10,Affton,,Lutheran South,,False,False
 2026-12-10,Hallsville,,Macon,,False,False
 2026-12-10,La Plata,,Macon County with Bucklin,,False,False
-2026-12-10,Lockwood,,McAuley Catholic,,False,False
 2026-12-10,Lutheran St. Charles,,McCluer,,False,False
 2026-12-10,Rock Bridge,,Mexico,,False,False
 2026-12-10,Wellsville-Middletown,,Missouri Military Academy,,False,False
-2026-12-10,Silex,,Montgomery County,,False,False
 2026-12-10,Appleton City,,Montrose,,False,False
-2026-12-10,Puxico,,Neelyville,,False,False
 2026-12-10,Salisbury,,North Callaway,,False,False
-2026-12-10,Richland (Essex),,North Pemiscot,,False,False
-2026-12-10,East (Kansas City),,Northeast (Kansas City),,False,False
-2026-12-10,Richmond,,Northland Christian,,False,False
 2026-12-10,Oakville,,Northwest (Cedar Hill),,False,False
 2026-12-10,Tina-Avalon with Hale,,Northwestern (Mendon) with Bosworth,,False,False
 2026-12-10,Odessa,,Oak Grove,,False,False
@@ -1135,26 +1153,16 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-10,Marquette,,Pattonville,,False,False
 2026-12-10,Monett,,Pierce City,,False,False
 2026-12-10,North Point,,Priory,,False,False
-2026-12-10,Scotland County,,Putnam County,,False,False
 2026-12-10,Faith Christian Academy,,Rock Port,,False,False
-2026-12-10,Exeter,,School of the Ozarks,,False,False
-2026-12-10,Bronaugh,,Sheldon,,False,False
 2026-12-10,Eldon,,South Callaway,,False,False
 2026-12-10,Maryville,,South Harrison,,False,False
-2026-12-10,Marquand-Zion,,St. Paul Lutheran (Farmington),,False,False
 2026-12-10,Northeast Nodaway,,Stanberry,,False,False
-2026-12-10,Gateway,,STEAM Academy,,False,False
-2026-12-10,North Nodaway,,Stewartsville with Osborn,,False,False
-2026-12-10,Greenfield,,Stockton,,False,False
 2026-12-10,Warsaw,,Stover,,False,False
-2026-12-10,Father Tolton,,Summit Christian Academy,,False,False
-2026-12-10,Seneca,,Thomas Jefferson Independent Day,,False,False
 2026-12-10,Helias Catholic,,Union,,False,False
 2026-12-10,Clearwater,,Valley,,False,False
 2026-12-10,Hancock,,Valley Park,,False,False
 2026-12-10,Marionville,,Verona,,False,False
-2026-12-10,Cole Camp,,Versailles,,False,False
-2026-12-10,Ellington,,Zalma,,False,False
+2026-12-10,Smithville,,Warrensburg,,False,False
 2026-12-11,Butler,,Appleton City,,False,False
 2026-12-11,Greenville,,Arcadia Valley,,False,False
 2026-12-11,Linn County,,Atlanta,,False,False
@@ -1176,6 +1184,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-11,Bolivar,,Clinton,,False,False
 2026-12-11,Brentwood,,Clopton,,False,False
 2026-12-11,Slater,,Community,,False,False
+2026-12-11,Sweet Springs,,Concordia,,False,False
 2026-12-11,Hayti,,Cooter,,False,False
 2026-12-11,Buffalo,,Diamond,,False,False
 2026-12-11,Windsor,,Drexel,,False,False
@@ -1191,6 +1200,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-11,Lafayette (Wildwood),,Francis Howell,,False,False
 2026-12-11,Rockwood Summit,,Francis Howell Central,,False,False
 2026-12-11,Troy Buchanan,,Ft. Zumwalt East,,False,False
+2026-12-11,St. Francis Borgia,,Ft. Zumwalt South,,False,False
 2026-12-11,Halfway,,Galena,,False,False
 2026-12-11,Albany,,Gilman City with Tri-County,,False,False
 2026-12-11,Schuyler County,,Green City,,False,False
@@ -1198,6 +1208,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-11,Brunswick,,Hardin-Central,,False,False
 2026-12-11,Portageville,,Holcomb,,False,False
 2026-12-11,Ft. Zumwalt North,,Holt,,False,False
+2026-12-11,Sikeston,,Jackson,,False,False
 2026-12-11,Prairie Home,,Jamestown,,False,False
 2026-12-11,Jennings,,John Burroughs,,False,False
 2026-12-11,Platte County,,Kearney,,False,False
@@ -1208,10 +1219,13 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-11,Holden,,Knob Noster,,False,False
 2026-12-11,Couch,,Koshkonong,,False,False
 2026-12-11,Bunceton,,La Monte,,False,False
+2026-12-11,Higbee,,Lafayette County,,False,False
 2026-12-11,Gloria Deo Academy,,Laquey,,False,False
 2026-12-11,Plattsburg,,Lawson,,False,False
+2026-12-11,Liberty North,,Lee's Summit North,,False,False
 2026-12-11,Logan-Rogersville,,Lee's Summit West,,False,False
 2026-12-11,New Heights Christian,,Liberal,,False,False
+2026-12-11,Rolla,,Liberty,,False,False
 2026-12-11,Mountain Grove,,Licking,,False,False
 2026-12-11,Adrian,,Lincoln,,False,False
 2026-12-11,Christian Fellowship Sr.,,Linn,,False,False
@@ -1233,6 +1247,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-11,Webb City,,Nevada,,False,False
 2026-12-11,Sturgeon,,New Bloomfield,,False,False
 2026-12-11,Madison,,New Franklin,,False,False
+2026-12-11,Belle,,New Haven,,False,False
 2026-12-11,Wright City,,New Haven,,False,False
 2026-12-11,Branson,,Nixa,,False,False
 2026-12-11,Southwest (Livingston County) with Breckenridge,,Norborne,,False,False
@@ -1245,6 +1260,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-11,Pilot Grove,,Northwest (Hughesville),,False,False
 2026-12-11,St. Vincent,,Oak Ridge,,False,False
 2026-12-11,Scott City,,Oran,,False,False
+2026-12-11,Republic,,Park Hill South,,False,False
 2026-12-11,Fox,,Parkway North,,False,False
 2026-12-11,Princeton,,Pattonsburg,,False,False
 2026-12-11,Fredericktown,,Perryville,,False,False
@@ -1269,6 +1285,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-11,Norwood,,Seymour,,False,False
 2026-12-11,Confluence Prep Academy Charter,,SLUH,,False,False
 2026-12-11,Blair Oaks,,Smith-Cotton,,False,False
+2026-12-11,Sacred Heart,,Smithton,,False,False
 2026-12-11,Crocker,,South Callaway,,False,False
 2026-12-11,Marceline,,South Harrison,,False,False
 2026-12-11,Caruthersville,,South Pemiscot,,False,False
@@ -1296,9 +1313,13 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-11,St. Charles,,Winfield,,False,False
 2026-12-11,Houston,,Winona,,False,False
 2026-12-11,Leopold,,Woodland,,False,False
+2026-12-12,Hallsville,,Boonville,,False,False
+2026-12-12,Mansfield,,Chadwick,,False,False
+2026-12-12,St. Paul Lutheran (Concordia),,Crest Ridge,,False,False
 2026-12-12,Capital City,,Fatima,,False,False
 2026-12-12,Jefferson City,,Fulton,,False,False
 2026-12-12,Bunker,,Hayti,,False,False
+2026-12-12,North County,,Hillsboro,,False,False
 2026-12-12,Staley,,Kickapoo,,False,False
 2026-12-12,Westminster Christian Academy,,Lee's Summit,,False,False
 2026-12-12,Crane,,McDonald County,,False,False
@@ -1321,6 +1342,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-14,Humansville,,Climax Springs,,False,False
 2026-12-14,Osceola,,Dadeville,,False,False
 2026-12-14,Central (Kansas City),,East (Kansas City),,False,False
+2026-12-14,Liberty (Mountain View),,Eminence,,False,False
 2026-12-14,Hartville,,Exeter,,False,False
 2026-12-14,Fair Play,,Halfway,,False,False
 2026-12-14,Kingston,,Hancock,,False,False
@@ -1656,6 +1678,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-18,Montrose,,Drexel,,False,False
 2026-12-18,St. Francis Borgia,,Duchesne,,False,False
 2026-12-18,North Platte,,East Buchanan,,False,False
+2026-12-18,Eminence,,East Carter,,False,False
 2026-12-18,Forsyth,,East Newton,,False,False
 2026-12-18,Veritas Christian Academy,,Elsberry,,False,False
 2026-12-18,St. Elizabeth,,Eugene,,False,False
@@ -1757,6 +1780,8 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-19,Mid-Buchanan,,Albany,,False,False
 2026-12-19,Steelville,,Aurora,,False,False
 2026-12-19,Exeter,,Bakersfield,,False,False
+2026-12-19,Pacific,,Bayless,,False,False
+2026-12-19,Walnut Grove,,Billings,,False,False
 2026-12-19,Norwood,,Blue Eye,,False,False
 2026-12-19,Moberly,,Boonville,,False,False
 2026-12-19,Tipton,,Cassville,,False,False
@@ -1775,6 +1800,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-19,Northwestern (Mendon) with Bosworth,,Kingsville,,False,False
 2026-12-19,Columbia Independent,,La Monte,,False,False
 2026-12-19,SLUH,,Ladue Horton Watkins,,False,False
+2026-12-19,Marion C. Early,,Lamar,,False,False
 2026-12-19,Sacred Heart,,Leeton,,False,False
 2026-12-19,Valle Catholic,,Leopold,,False,False
 2026-12-19,Central (Cape Girardeau),,Miller Career Academy,,False,False
@@ -1869,8 +1895,14 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-22,West Nodaway with Nodaway-Holt,,Tarkio with Fairfax,,False,False
 2026-12-22,Green City,,Wellsville-Middletown,,False,False
 2026-12-22,Winona,,Willow Springs,,False,False
+2026-12-26,Confluence Prep Academy Charter,,Bayless,,False,False
 2026-12-26,Collegiate School of Med-Bio Science with Central Visual and Performing Arts,,Bishop DuBourg,,False,False
+2026-12-26,Salem,,Dora,,False,False
+2026-12-26,Norwood,,Eminence,,False,False
+2026-12-26,Plato,,Liberty (Mountain View),,False,False
+2026-12-26,Ellington,,Licking,,False,False
 2026-12-26,Hancock,,Metro,,False,False
+2026-12-26,Skyline,,Mt. Vernon,,False,False
 2026-12-26,Greenwood,,Reeds Spring,,False,False
 2026-12-28,Gateway Science Charter,,Affton,,False,False
 2026-12-28,Rock Port,,Carrollton,,False,False
@@ -1880,6 +1912,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-28,Iberia,,Linn,,False,False
 2026-12-28,Collegiate School of Med-Bio Science with Central Visual and Performing Arts,,Metro,,False,False
 2026-12-28,Richmond,,Putnam County,,False,False
+2026-12-28,Soldan International Studies,,Roosevelt,,False,False
 2026-12-28,Riverview Gardens,,Seckman,,False,False
 2026-12-28,Holt,,Sikeston,,False,False
 2026-12-28,Hardin-Central,,Wellsville-Middletown,,False,False
@@ -2501,6 +2534,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2027-01-12,Joplin,,Nixa,,False,False
 2027-01-12,Hazelwood West,,Normandy Collaborative,,False,False
 2027-01-12,South Iron,,North County,,False,False
+2027-01-12,Pembroke Hill,,North Platte,,False,False
 2027-01-12,Schuyler County,,North Shelby,,False,False
 2027-01-12,Sturgeon,,Northeast (Cairo),,False,False
 2027-01-12,Seckman,,Northwest (Cedar Hill),,False,False
@@ -2671,6 +2705,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2027-01-15,Licking,,Iberia,,False,False
 2027-01-15,Prairie Home,,Jamestown,,False,False
 2027-01-15,Father Tolton,,Jefferson City,,False,False
+2027-01-15,Pembroke Hill,,Kearney,,False,False
 2027-01-15,Columbia Independent,,Keytesville,,False,False
 2027-01-15,Drexel,,Kingsville,,False,False
 2027-01-15,Maryville,,Kirksville,,False,False
@@ -2994,7 +3029,6 @@ date,team1,score1,team2,score2,forfeit,overtime
 2027-01-21,Naylor,,Gideon,,False,False
 2027-01-21,Lutie,,Hartville,,False,False
 2027-01-21,Sikeston,,Hayti,,False,False
-2027-01-21,Southeast,,Hogan Prep Academy Charter,,False,False
 2027-01-21,Carrollton,,Knob Noster,,False,False
 2027-01-21,Thayer,,Mansfield,,False,False
 2027-01-21,Bishop LeBlond,,Maryville,,False,False
@@ -3009,12 +3043,12 @@ date,team1,score1,team2,score2,forfeit,overtime
 2027-01-21,KIPP KC Legacy,,Savannah,,False,False
 2027-01-21,Oran,,Scott County Central,,False,False
 2027-01-21,Central (New Madrid County),,Senath-Hornersville,,False,False
+2027-01-21,Hogan Prep Academy Charter,,Southeast,,False,False
 2027-01-21,Golden City,,Southwest (Washburn),,False,False
 2027-01-21,Licking,,Stoutland,,False,False
 2027-01-21,Warrenton,,Sullivan,,False,False
 2027-01-21,Webster Groves,,University City,,False,False
 2027-01-21,Marionville,,Wheaton,,False,False
-2027-01-21,Sumner,,Whitfield,,False,False
 2027-01-21,Branson,,Willard,,False,False
 2027-01-22,Clinton,,Adrian,,False,False
 2027-01-22,Lakeland,,Appleton City,,False,False
@@ -3276,7 +3310,6 @@ date,team1,score1,team2,score2,forfeit,overtime
 2027-01-26,Crocker,,Macks Creek,,False,False
 2027-01-26,Atlanta,,Marion County,,False,False
 2027-01-26,Sarcoxie,,Marionville,,False,False
-2027-01-26,Sumner,,Metro,,False,False
 2027-01-26,Pierce City,,Miller,,False,False
 2027-01-26,Mt. Vernon,,Monett,,False,False
 2027-01-26,Highland,,Monroe City,,False,False
@@ -3296,7 +3329,6 @@ date,team1,score1,team2,score2,forfeit,overtime
 2027-01-26,Lee's Summit,,Raymore-Peculiar,,False,False
 2027-01-26,Winnetonka,,Raytown South,,False,False
 2027-01-26,Worth County,,Rock Port,,False,False
-2027-01-26,Vashon,,Roosevelt,,False,False
 2027-01-26,Duchesne,,Saxony Lutheran,,False,False
 2027-01-26,Verona,,School of the Ozarks,,False,False
 2027-01-26,Scotland County,,Schuyler County,,False,False
@@ -3321,6 +3353,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2027-01-26,Columbia Independent,,Tuscumbia,,False,False
 2027-01-26,East Prairie,,Twin Rivers,,False,False
 2027-01-26,Jefferson (Festus),,Valle Catholic,,False,False
+2027-01-26,Roosevelt,,Vashon,,False,False
 2027-01-26,MICDS,,Vianney,,False,False
 2027-01-26,Iberia,,Vienna,,False,False
 2027-01-26,Halfway,,Walnut Grove,,False,False
@@ -3743,6 +3776,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2027-02-03,Braymer,,Keytesville,,False,False
 2027-02-03,Principia,,Lift for Life Academy Charter,,False,False
 2027-02-03,STEAM Academy,,Lutheran St. Charles,,False,False
+2027-02-03,Wright City,,New Haven,,False,False
 2027-02-03,Excelsior Springs,,North Platte,,False,False
 2027-02-03,De Smet Jesuit,,SLUH,,False,False
 2027-02-03,South Holt with Craig,,Stewartsville with Osborn,,False,False
@@ -3990,6 +4024,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2027-02-06,South Iron,,Charleston,,False,False
 2027-02-06,Saxony Lutheran,,Clarkton,,False,False
 2027-02-06,Chamois,,Cuba,,False,False
+2027-02-06,Liberty (Mountain View),,Hayti,,False,False
 2027-02-06,Lift for Life Academy Charter,,Jackson,,False,False
 2027-02-06,Hannibal,,Jefferson City,,False,False
 2027-02-06,St. Pius X (Festus),,Leopold,,False,False
@@ -5114,6 +5149,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2027-02-24,Bowling Green,,Wright City,,False,False
 2027-02-25,Southern Boone,,Blair Oaks,,False,False
 2027-02-25,Camdenton,,California,,False,False
+2027-02-25,Macon,,Cameron,,False,False
 2027-02-25,Boonville,,Centralia,,False,False
 2027-02-25,Branson,,Clever,,False,False
 2027-02-25,Winfield,,Collegiate School of Med-Bio Science with Central Visual and Performing Arts,,False,False
