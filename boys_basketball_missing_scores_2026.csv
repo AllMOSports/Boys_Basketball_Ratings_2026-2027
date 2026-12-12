@@ -12,7 +12,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-11-28,no score,Ritenour,,"Mascoutah(Mascoutah, IL)",,False
 2026-11-28,no score,Gateway,,"Qunciy Notre Dame(Qunicy, IL)",,False
 2026-11-30,no score,Summersville,,Lutie,,True
-2026-12-01,no score,Mid-Buchanan,,Lathrop,,True
 2026-12-01,no score,Cainsville with Ridgeway,,"Moulton-Udell(Moulton, IA)",,False
 2026-12-02,no score,Oakville,,Hancock,,True
 2026-12-03,no score,KIPP St. Louis Sr.,,Bishop DuBourg,,True
@@ -31,15 +30,22 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-08,no score,Affton,,Bishop DuBourg,,True
 2026-12-08,no score,West Platte,,East Buchanan,,True
 2026-12-08,no score,Eureka,,Francis Howell,,True
-2026-12-08,no score,North MO Knights HSA,,Grundy County with Newtown-Harris,,False
 2026-12-08,no score,Brashear,,Linn County,,True
 2026-12-08,no score,Springfield Catholic,,Logan-Rogersville,,True
 2026-12-08,no score,Riverview Gardens,,"LoveJoy(LoveJoy, IL)",,False
 2026-12-08,no score,Duchesne,,Maplewood-Richmond Hts.,,True
 2026-12-08,no score,Liberty Christian Sr.,,Missouri Military Academy,,False
 2026-12-08,no score,Cainsville with Ridgeway,,Osborn,,False
-2026-12-08,no score,Hume,,Rich Hill,,True
-2026-12-08,no score,Valley Park,,Winfield,,True
-2026-12-09,no score,Gateway Science Charter,,Duchesne,,True
-2026-12-09,no score,Lift for Life Academy Charter,,Helias Catholic,,True
-2026-12-09,no score,Raymore-Peculiar,,"Olathe South(Overland Park, KS)",,False
+2026-12-10,no score,Crystal City,,Bishop DuBourg,,True
+2026-12-10,no score,Aurora,,Buffalo,,True
+2026-12-10,no score,Union Star,,Cainsville with Ridgeway,,True
+2026-12-10,no score,St. Vincent de Paul,,Frontier School of Excellence Charter,,False
+2026-12-10,no score,Tuscumbia,,Lighthouse Sr.,,False
+2026-12-10,no score,St. Pius X (Kansas City),,Lincoln College Prep,,True
+2026-12-10,no score,"Blue Valley Southwest(Overland Park, KS)",,McDonald County,,False
+2026-12-10,no score,Wellsville-Middletown,,Missouri Military Academy,,True
+2026-12-10,no score,Oakville,,Northwest (Cedar Hill),,True
+2026-12-10,no score,Clayton,,Parkway South,,True
+2026-12-10,no score,Monett,,Pierce City,,True
+2026-12-10,no score,North Point,,Priory,,True
+2026-12-10,no score,Clearwater,,Valley,,True
