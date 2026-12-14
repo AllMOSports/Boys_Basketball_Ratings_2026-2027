@@ -10,13 +10,11 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-11-27,no score,Ritenour,,"O'Fallon(O'Fallon , IL)",,False
 2026-11-28,no score,Russellville,,Greenville,,True
 2026-11-28,no score,Ritenour,,"Mascoutah(Mascoutah, IL)",,False
-2026-11-28,no score,Gateway,,"Qunciy Notre Dame(Qunicy, IL)",,False
 2026-11-30,no score,Summersville,,Lutie,,True
 2026-12-01,no score,Cainsville with Ridgeway,,"Moulton-Udell(Moulton, IA)",,False
 2026-12-02,no score,Oakville,,Hancock,,True
 2026-12-03,no score,KIPP St. Louis Sr.,,Bishop DuBourg,,True
 2026-12-04,no score,Hancock,,Affton,,True
-2026-12-04,no score,Gateway,,"Lovejoy(Brooklyn, IL)",,False
 2026-12-04,no score,Duchesne,,"Marquette Catholic(Alton, IL)",,False
 2026-12-04,no score,Rock Bridge,,"Olathe North(Olathe, KS)",,False
 2026-12-04,no score,Parkway South,,Parkway West,,True
@@ -34,6 +32,7 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-08,no score,Duchesne,,Maplewood-Richmond Hts.,,True
 2026-12-08,no score,Liberty Christian Sr.,,Missouri Military Academy,,False
 2026-12-08,no score,Cainsville with Ridgeway,,Osborn,,False
+2026-12-09,no score,Central (Kansas City),,Southeast,,True
 2026-12-10,no score,Crystal City,,Bishop DuBourg,,True
 2026-12-10,no score,Aurora,,Buffalo,,True
 2026-12-10,no score,Union Star,,Cainsville with Ridgeway,,True
@@ -43,49 +42,44 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-10,no score,Oakville,,Northwest (Cedar Hill),,True
 2026-12-10,no score,Clayton,,Parkway South,,True
 2026-12-10,no score,Monett,,Pierce City,,True
-2026-12-10,no score,Clearwater,,Valley,,True
 2026-12-11,no score,Linn County,,Atlanta,,True
-2026-12-11,no score,Kickapoo,,"Blue Valley Northwest(Overland Park, KS)",,False
 2026-12-11,no score,Gallatin,,Brookfield,,True
-2026-12-11,no score,Malden,,Campbell,,True
 2026-12-11,no score,South Holt with Craig,,"Christ Prep(Lenexa, KS)",,False
-2026-12-11,no score,Buffalo,,Diamond,,True
 2026-12-11,no score,Battle,,"East Central Tulsa(Tulsa, OK)",,False
 2026-12-11,no score,Duchesne,,Elsberry,,True
 2026-12-11,no score,Parkway Central,,Eureka,,True
 2026-12-11,no score,Dadeville,,Everton,,True
 2026-12-11,no score,Lafayette (Wildwood),,Francis Howell,,True
-2026-12-11,no score,Neosho,,"Heber Springs(Heber Springs, AR)",,False
 2026-12-11,no score,DeLaSalle Charter (KC),,Hogan Prep Academy Charter,,True
-2026-12-11,no score,Vianney,,"Holy Cross(New York, NY)",,False
 2026-12-11,no score,Chaminade College Prep,,"Hoop Hall West- Crossroads(Santa Monica, CA)",,False
-2026-12-11,no score,Couch,,Koshkonong,,True
-2026-12-11,no score,Logan-Rogersville,,Lee's Summit West,,True
 2026-12-11,no score,Van Horn,,Lincoln College Prep,,True
 2026-12-11,no score,Normandy Collaborative,,"Lovejoy(Lovejoy, IL)",,False
 2026-12-11,no score,Pattonville,,Marquette,,True
-2026-12-11,no score,Ewing Marion Kauffman,,Marshall,,True
 2026-12-11,no score,Whitfield,,"Mater Dei(Breese, IL)",,False
 2026-12-11,no score,Maplewood-Richmond Hts.,,McKinley Classical Leadership,,True
-2026-12-11,no score,Hazelwood Central,,Miller Career Academy,,True
 2026-12-11,no score,Veritas Christian Academy,,Missouri Military Academy,,True
 2026-12-11,no score,Wright City,,New Haven,,True
-2026-12-11,no score,Columbia Independent,,North Shelby,,True
 2026-12-11,no score,Truman,,Northeast (Kansas City),,True
-2026-12-11,no score,Hume,,Northeast Vernon County,,True
-2026-12-11,no score,Archie,,Pleasant Hill,,True
 2026-12-11,no score,School of the Ozarks,,Pleasant Hope,,True
 2026-12-11,no score,Grandview,,Raytown,,True
 2026-12-11,no score,Metro,,Riverview Gardens,,True
-2026-12-11,no score,Raymore-Peculiar,,"Rockhurst(Overland Park, KS)",,False
 2026-12-11,no score,Confluence Prep Academy Charter,,SLUH,,True
 2026-12-11,no score,Blair Oaks,,Smith-Cotton,,True
 2026-12-11,no score,"Madison(Madison, IL)",,Soldan International Studies,,False
 2026-12-11,no score,Hickman,,"South Central(Tulsa, OK)",,False
-2026-12-11,no score,Marceline,,South Harrison,,True
 2026-12-11,no score,Caruthersville,,South Pemiscot,,True
-2026-12-11,no score,"NEACHE(Jonesboro, AR)",,Southland,,False
 2026-12-11,no score,Eldon,,Sullivan,,True
 2026-12-11,no score,Bishop DuBourg,,Sumner,,True
 2026-12-11,no score,Richland,,Tuscumbia,,True
 2026-12-11,no score,Winston with North Daviess,,Union Star,,True
+2026-12-12,no score,Ozark,,"Bentonville(Bentonville, AR)",,False
+2026-12-12,no score,Winona,,"Cotter(Cotter, AR)",,False
+2026-12-12,no score,North County,,Hillsboro,,True
+2026-12-12,no score,Chaminade College Prep,,"Hoop Hall West- Campbell Hall(Los Angeles, CA)",,False
+2026-12-12,no score,Webb City,,"Life Prep(Park City, KS)",,False
+2026-12-12,no score,Moberly,,Macon,,True
+2026-12-12,no score,Charleston,,"Marshall County(Benton, KY)",,False
+2026-12-12,no score,Palmyra,,Monroe City,,True
+2026-12-12,no score,Montgomery County,,St. James,,True
+2026-12-12,no score,West County,,Steelville,,True
+2026-12-12,no score,Faith Christian Academy,,Tarkio with Fairfax,,True
