@@ -364,8 +364,16 @@ def parse_score(text):
     return score if 0 <= score <= MAX_POINTS else None
 
 
-def is_forfeit(row1, row2):
-    return "forfeit" in (row1.get_text() + row2.get_text()).lower()
+def is_forfeit(row1, row2, s1=None, s2=None):
+    if "forfeit" in (row1.get_text() + row2.get_text()).lower():
+        return True
+    # MSHSAA posts most forfeits as a 1-0 score without saying "forfeit".
+    # Treat every 1-0 as a forfeit: it stays on the W-L record but is left
+    # out of the ratings.
+    if s1 is not None and s2 is not None:
+        if sorted((s1, s2)) == [0, 1]:
+            return True
+    return False
 
 
 def is_overtime(row1, row2):
@@ -434,7 +442,7 @@ def scrape_date(target_date, id_to_classname, known_teams, session):
             "team2": name2,
             "team2_classified": classified2,
             "score2": s2,
-            "forfeit": is_forfeit(row1, row2),
+            "forfeit": is_forfeit(row1, row2, s1, s2),
             "overtime": is_overtime(row1, row2),
             # Internal only: whether the scoreboard marks this game Final.
             "_final": "final" in rows[-1].get_text().lower(),
@@ -536,7 +544,8 @@ def load_manual_overrides(path=MANUAL_OVERRIDES_PATH):
     Loads the hand-maintained corrections/exclusions file.
 
     corrections: keyed by (date, the ALREADY-classified team's name) ->
-    corrected name for the OTHER (unclassified) side.
+    corrected name for the OTHER side (unclassified, or a Missouri team
+    MSHSAA matched by mistake).
 
     exclusions: exact (date, team1, team2) triples (as originally scraped)
     for specific bad/duplicate games to drop outright.
@@ -567,12 +576,39 @@ def load_manual_overrides(path=MANUAL_OVERRIDES_PATH):
     return corrections, exclusions
 
 
-def apply_manual_overrides(all_games, corrections, exclusions):
+def load_date_corrections(path=MANUAL_OVERRIDES_PATH):
+    """
+    date_corrections: games MSHSAA posted on the wrong day, as
+    {"date", "team1", "team2", "new_date"} (either team order matches).
+    """
+    try:
+        with open(path) as f:
+            data = json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+    out = {}
+    for c in data.get("date_corrections", []):
+        out[(c["date"], c["team1"], c["team2"])] = c["new_date"]
+        out[(c["date"], c["team2"], c["team1"])] = c["new_date"]
+    if out:
+        print(f"  [overrides] Loaded {len(out) // 2} date correction(s) from {path}")
+    return out
+
+
+def apply_manual_overrides(all_games, corrections, exclusions, known_teams=None,
+                           date_fixes=None):
     """
     1. Drop games where NEITHER side resolved to a classified team.
     2. Drop anything in the manual exclusion list.
-    3. Apply a manual correction to the unclassified side's name.
+    3. Apply a manual correction to the other side's name -- usually an
+       unclassified (out-of-state) name, but also a Missouri team MSHSAA
+       matched by mistake (e.g. "Harrisburg" when it was Harrisburg, IL);
+       that side is then treated as out-of-state unless the corrected
+       name is itself a classified team.
+    4. Move games posted on the wrong date (date_corrections).
     """
+    date_fixes = date_fixes or {}
+    moved = 0
     def _norm(name):
         if name is not None and (name == "" or re.fullmatch(r"\(\s*,\s*\)", name)):
             return None
@@ -607,12 +643,32 @@ def apply_manual_overrides(all_games, corrections, exclusions):
             if fix is not None and fix != g["team1"]:
                 g["team1"] = fix
                 corrected += 1
+        elif c1 and c2:
+            # Both sides matched a Missouri team, but one match is wrong.
+            # The correction is keyed by the team MSHSAA got right.
+            fix = corrections.get((g["date"], g["team1"]))
+            if fix is not None and fix != g["team2"]:
+                g["team2"] = fix
+                g["team2_classified"] = bool(known_teams) and fix in known_teams
+                corrected += 1
+            else:
+                fix = corrections.get((g["date"], g["team2"]))
+                if fix is not None and fix != g["team1"]:
+                    g["team1"] = fix
+                    g["team1_classified"] = bool(known_teams) and fix in known_teams
+                    corrected += 1
+
+        new_date = date_fixes.get((g["date"], g["team1"], g["team2"]))
+        if new_date:
+            g["date"] = new_date
+            moved += 1
 
         kept.append(g)
 
     print(f"  [overrides] Dropped {dropped_both_unclassified} game(s) with no classified "
           f"side, {dropped_excluded} manually-excluded game(s); "
-          f"applied {corrected} name correction(s). {len(kept)} games remain.")
+          f"applied {corrected} name correction(s), moved {moved} game(s) to the right date. "
+          f"{len(kept)} games remain.")
     return kept
 
 
@@ -1486,7 +1542,8 @@ if __name__ == "__main__":
     # team1/team2 swapped, and each raw copy needs its own chance to match.
     print("\nApplying manual name corrections/exclusions...")
     corrections, exclusions = load_manual_overrides()
-    raw_games = apply_manual_overrides(raw_games, corrections, exclusions)
+    raw_games = apply_manual_overrides(raw_games, corrections, exclusions, known_teams,
+                                       load_date_corrections())
 
     print("\nApplying manual score fills...")
     raw_games = apply_schedule_score_corrections(
