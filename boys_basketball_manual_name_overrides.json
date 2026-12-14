@@ -1,5 +1,36 @@
 {
   "corrections": [],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "date": "2026-11-30",
+      "team1": "Rock Port",
+      "team2": "Benton"
+    },
+    {
+      "date": "2026-11-30",
+      "team1": "Benton",
+      "team2": "Rock Port"
+    },
+    {
+      "date": "2026-12-01",
+      "team1": "Benton",
+      "team2": "Mound City"
+    },
+    {
+      "date": "2026-12-01",
+      "team1": "Mound City",
+      "team2": "Benton"
+    },
+    {
+      "date": "2026-12-04",
+      "team1": "Tarkio with Fairfax",
+      "team2": "Benton"
+    },
+    {
+      "date": "2026-12-04",
+      "team1": "Benton",
+      "team2": "Tarkio with Fairfax"
+    }
+  ],
   "score_corrections": []
 }
