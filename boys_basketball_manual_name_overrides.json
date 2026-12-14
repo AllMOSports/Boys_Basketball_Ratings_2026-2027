@@ -1,5 +1,16 @@
 {
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-12-05",
+      "known_team": "Notre Dame (Cape Girardeau)",
+      "corrected_opponent": "Harrisburg (IL.)"
+    },
+    {
+      "date": "2026-11-24",
+      "known_team": "Lift for Life Academy Charter",
+      "corrected_opponent": "Washington (IL.)"
+    }
+  ],
   "exclusions": [
     {
       "date": "2026-11-30",
@@ -30,7 +41,85 @@
       "date": "2026-12-04",
       "team1": "Benton",
       "team2": "Tarkio with Fairfax"
+    },
+    {
+      "date": "2026-12-05",
+      "team1": "Smith-Cotton",
+      "team2": "Paseo Academy"
+    },
+    {
+      "date": "2026-12-05",
+      "team1": "Paseo Academy",
+      "team2": "Smith-Cotton"
+    },
+    {
+      "date": "2026-12-03",
+      "team1": "Windsor",
+      "team2": "Hazelwood West"
+    },
+    {
+      "date": "2026-12-03",
+      "team1": "Hazelwood West",
+      "team2": "Windsor"
+    },
+    {
+      "date": "2026-12-07",
+      "team1": "Windsor",
+      "team2": "Harrisonville"
+    },
+    {
+      "date": "2026-12-07",
+      "team1": "Harrisonville",
+      "team2": "Windsor"
+    },
+    {
+      "date": "2026-12-11",
+      "team1": "Raymore-Peculiar",
+      "team2": "Rockhurst(Overland Park, KS)"
+    },
+    {
+      "date": "2026-12-11",
+      "team1": "Rockhurst(Overland Park, KS)",
+      "team2": "Raymore-Peculiar"
+    },
+    {
+      "date": "2026-12-12",
+      "team1": "Academie Lafayette",
+      "team2": "Nodaway Valley(Burlington Junction, MO)"
+    },
+    {
+      "date": "2026-12-12",
+      "team1": "Nodaway Valley(Burlington Junction, MO)",
+      "team2": "Academie Lafayette"
+    },
+    {
+      "date": "2026-12-01",
+      "team1": "California",
+      "team2": "Camdenton"
+    },
+    {
+      "date": "2026-12-01",
+      "team1": "Camdenton",
+      "team2": "California"
+    },
+    {
+      "date": "2026-12-04",
+      "team1": "Madison",
+      "team2": "Brashear"
+    },
+    {
+      "date": "2026-12-04",
+      "team1": "Brashear",
+      "team2": "Madison"
     }
   ],
-  "score_corrections": []
+  "score_corrections": [],
+  "date_corrections": [
+    {
+      "date": "2026-12-01",
+      "team1": "Marshall",
+      "team2": "Camdenton",
+      "new_date": "2026-12-02"
+    }
+  ]
 }
