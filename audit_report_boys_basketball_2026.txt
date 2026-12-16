@@ -1,18 +1,7 @@
 Boys Basketball data check - Wed, Dec 16
-Ratings updated December 16, 2026 at 08:50 AM
+Ratings updated December 16, 2026 at 05:51 PM
 
-== WAY OFF THE PROJECTION (2 new, 5 reported before)
-2026-12-10  Father Tolton 61-64 Summit Christian Academy
-    ratings expected Summit Christian Academy by 26; Summit Christian Academy won by only 3
-    remove: {"date": "2026-12-10", "team1": "Father Tolton", "team2": "Summit Christian Academy"}
+Nothing new to check today.
 
-2026-12-15  Fordland 55-50 Dora
-    ratings expected Fordland by 21; Fordland won by only 5
-    remove: {"date": "2026-12-15", "team1": "Fordland", "team2": "Dora"}
-
-== MISSING SCORES (1 new, 25 reported before)
-2026-12-13  North County vs Hillsboro
-
-
-35 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+34 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in boys_basketball_manual_name_overrides.json.
