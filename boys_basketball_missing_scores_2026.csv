@@ -23,7 +23,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-08,no score,Liberty Christian Sr.,,Missouri Military Academy,,False
 2026-12-08,no score,Cainsville with Ridgeway,,Osborn,,False
 2026-12-10,no score,Crystal City,,Bishop DuBourg,,True
-2026-12-10,no score,Aurora,,Buffalo,,True
 2026-12-10,no score,Tuscumbia,,Lighthouse Sr.,,False
 2026-12-10,no score,Wellsville-Middletown,,Missouri Military Academy,,True
 2026-12-10,no score,Clayton,,Parkway South,,True
@@ -31,17 +30,14 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-11,no score,DeLaSalle Charter (KC),,Hogan Prep Academy Charter,,True
 2026-12-11,no score,Maplewood-Richmond Hts.,,McKinley Classical Leadership,,True
 2026-12-11,no score,Wright City,,New Haven,,True
-2026-12-11,no score,School of the Ozarks,,Pleasant Hope,,True
 2026-12-11,no score,Confluence Prep Academy Charter,,SLUH,,True
 2026-12-11,no score,Bishop DuBourg,,Sumner,,True
 2026-12-12,no score,Winona,,"Cotter(Cotter, AR)",,False
 2026-12-12,no score,Charleston,,"Marshall County(Benton, KY)",,False
 2026-12-13,no score,Winona,,"Cotter(Cotter, AR)",,False
 2026-12-13,no score,Charleston,,"Marshall County(Benton, KY)",,False
-2026-12-14,no score,Academie Lafayette,,"Bishop Ward(Kansas City, KS)",,False
 2026-12-14,no score,Arcadia Valley,,Bismarck,,True
 2026-12-14,no score,Caruthersville,,"Blytheville(Blytheville , AR)",,False
-2026-12-14,no score,Skyline,,Buffalo,,True
 2026-12-14,no score,Greenville,,Clarkton,,True
 2026-12-14,no score,Humansville,,Climax Springs,,True
 2026-12-14,no score,Hartville,,Exeter,,True
@@ -49,16 +45,37 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-14,no score,Fair Play,,Halfway,,True
 2026-12-14,no score,Kingston,,Hancock,,True
 2026-12-14,no score,Parkway West,,Lindbergh,,True
-2026-12-14,no score,Gateway Science Charter,,Lutheran St. Charles,,True
 2026-12-14,no score,Newburg,,Macks Creek,,True
 2026-12-14,no score,Parkway South,,McCluer,,True
 2026-12-14,no score,Brentwood,,McKinley Classical Leadership,,True
 2026-12-14,no score,Lutie,,Niangua,,True
-2026-12-14,no score,Marquand-Zion,,"Piggott(Piggott, AR)",,False
 2026-12-14,no score,Dexter,,Richland (Essex),,True
-2026-12-14,no score,Chamois,,Steelville,,True
 2026-12-14,no score,Concordia,,Tipton,,True
 2026-12-14,no score,Greenfield,,Verona,,True
-2026-12-14,no score,Confluence Prep Academy Charter,,Washington,,True
 2026-12-14,no score,Faith Christian Academy,,West Platte,,True
 2026-12-14,no score,Duchesne,,Winfield,,True
+2026-12-15,no score,Pembroke Hill,,"Blue Valley Southwest(Overland Park, KS)",,False
+2026-12-15,no score,DeSoto,,Central (Park Hills),,True
+2026-12-15,no score,Missouri Warriors Basketball HSA,,Chadwick,,False
+2026-12-15,no score,Meadow Heights,,Delta,,True
+2026-12-15,no score,Lesterville,,East Carter,,True
+2026-12-15,no score,Windsor (Imperial),,Festus,,True
+2026-12-15,no score,Caruthersville,,Fredericktown,,True
+2026-12-15,no score,St. Charles,,Ft. Zumwalt East,,True
+2026-12-15,no score,Logan-Rogersville,,Helias Catholic,,True
+2026-12-15,no score,Scotland County,,Highland,,True
+2026-12-15,no score,University City,,Jennings,,True
+2026-12-15,no score,Herculaneum,,Kingston,,True
+2026-12-15,no score,Bayless,,Maplewood-Richmond Hts.,,True
+2026-12-15,no score,North MO Knights HSA,,Marion County,,False
+2026-12-15,no score,South Harrison,,Maysville,,True
+2026-12-15,no score,Rich Hill,,Metro,,True
+2026-12-15,no score,Affton,,Northwest (Cedar Hill),,True
+2026-12-15,no score,Farmington,,Notre Dame (Cape Girardeau),,True
+2026-12-15,no score,Lathrop,,Orrick,,True
+2026-12-15,no score,Cainsville with Ridgeway,,Pattonsburg,,True
+2026-12-15,no score,South Holt with Craig,,Rock Port,,True
+2026-12-15,no score,Arcadia Valley,,South Iron,,True
+2026-12-15,no score,Cassville,,Springfield Catholic,,True
+2026-12-15,no score,"St. Thomas Aquinas(Overland Park , KS)",,St. Pius X (Kansas City),,False
+2026-12-15,no score,Norwood,,Summersville,,True

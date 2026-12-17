@@ -1,7 +1,39 @@
-Boys Basketball data check - Wed, Dec 16
-Ratings updated December 16, 2026 at 05:51 PM
+Boys Basketball data check - Thu, Dec 17
+Ratings updated December 17, 2026 at 08:51 AM
 
-Nothing new to check today.
+== MISSING SCORES (16 new, 20 reported before)
+2026-12-14  Arcadia Valley vs Bismarck
 
-34 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+2026-12-14  Greenville vs Clarkton
+
+2026-12-14  Humansville vs Climax Springs
+
+2026-12-14  Hartville vs Exeter
+
+2026-12-14  Fair Play vs Halfway
+
+2026-12-14  Kingston vs Hancock
+
+2026-12-14  Parkway West vs Lindbergh
+
+2026-12-14  Newburg vs Macks Creek
+
+2026-12-14  Parkway South vs McCluer
+
+2026-12-14  Brentwood vs McKinley Classical Leadership
+
+2026-12-14  Lutie vs Niangua
+
+2026-12-14  Dexter vs Richland (Essex)
+
+2026-12-14  Concordia vs Tipton
+
+2026-12-14  Greenfield vs Verona
+
+2026-12-14  Faith Christian Academy vs West Platte
+
+2026-12-14  Duchesne vs Winfield
+
+
+32 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in boys_basketball_manual_name_overrides.json.
