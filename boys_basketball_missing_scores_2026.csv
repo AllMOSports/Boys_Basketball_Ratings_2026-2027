@@ -8,7 +8,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-11-27,no score,Ritenour,,"O'Fallon(O'Fallon , IL)",,False
 2026-11-28,no score,Ritenour,,"Mascoutah(Mascoutah, IL)",,False
 2026-12-02,no score,Oakville,,Hancock,,True
-2026-12-03,no score,KIPP St. Louis Sr.,,Bishop DuBourg,,True
 2026-12-04,no score,Duchesne,,"Marquette Catholic(Alton, IL)",,False
 2026-12-04,no score,Northeast Vernon County,,Miami (Amoret),,True
 2026-12-04,no score,Rock Bridge,,"Olathe North(Olathe, KS)",,False
@@ -20,17 +19,14 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-08,no score,Duchesne,,Maplewood-Richmond Hts.,,True
 2026-12-08,no score,Liberty Christian Sr.,,Missouri Military Academy,,False
 2026-12-08,no score,Cainsville with Ridgeway,,Osborn,,False
-2026-12-10,no score,Tuscumbia,,Lighthouse Sr.,,False
 2026-12-10,no score,Wellsville-Middletown,,Missouri Military Academy,,True
 2026-12-10,no score,Clayton,,Parkway South,,True
-2026-12-11,no score,South Holt with Craig,,"Christ Prep(Lenexa, KS)",,False
 2026-12-11,no score,DeLaSalle Charter (KC),,Hogan Prep Academy Charter,,True
 2026-12-11,no score,Maplewood-Richmond Hts.,,McKinley Classical Leadership,,True
-2026-12-11,no score,Wright City,,New Haven,,True
 2026-12-12,no score,Winona,,"Cotter(Cotter, AR)",,False
-2026-12-12,no score,Charleston,,"Marshall County(Benton, KY)",,False
+2026-12-12,no score,Couch,,"Pocahantas(pocahantas, AR)",,False
 2026-12-13,no score,Winona,,"Cotter(Cotter, AR)",,False
-2026-12-13,no score,Charleston,,"Marshall County(Benton, KY)",,False
+2026-12-13,no score,Couch,,"Pocahantas(pocahantas, AR)",,False
 2026-12-14,no score,Arcadia Valley,,Bismarck,,True
 2026-12-14,no score,Caruthersville,,"Blytheville(Blytheville , AR)",,False
 2026-12-14,no score,Humansville,,Climax Springs,,True
@@ -44,29 +40,40 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-14,no score,Lutie,,Niangua,,True
 2026-12-14,no score,Dexter,,Richland (Essex),,True
 2026-12-14,no score,Greenfield,,Verona,,True
-2026-12-14,no score,Faith Christian Academy,,West Platte,,True
-2026-12-14,no score,Duchesne,,Winfield,,True
 2026-12-15,no score,Pembroke Hill,,"Blue Valley Southwest(Overland Park, KS)",,False
 2026-12-15,no score,DeSoto,,Central (Park Hills),,True
 2026-12-15,no score,Missouri Warriors Basketball HSA,,Chadwick,,False
 2026-12-15,no score,Meadow Heights,,Delta,,True
 2026-12-15,no score,Lesterville,,East Carter,,True
-2026-12-15,no score,Windsor (Imperial),,Festus,,True
 2026-12-15,no score,St. Charles,,Ft. Zumwalt East,,True
 2026-12-15,no score,Logan-Rogersville,,Helias Catholic,,True
 2026-12-15,no score,University City,,Jennings,,True
 2026-12-15,no score,Bayless,,Maplewood-Richmond Hts.,,True
 2026-12-15,no score,North MO Knights HSA,,Marion County,,False
-2026-12-15,no score,South Harrison,,Maysville,,True
 2026-12-15,no score,Rich Hill,,Metro,,True
 2026-12-15,no score,Lathrop,,Orrick,,True
 2026-12-15,no score,"QND(Quincy , IL)",,Palmyra,,False
 2026-12-15,no score,Cainsville with Ridgeway,,Pattonsburg,,True
 2026-12-15,no score,Arcadia Valley,,South Iron,,True
 2026-12-15,no score,Cassville,,Springfield Catholic,,True
-2026-12-16,no score,Southland,,"Bay(Bay, AR)",,False
 2026-12-16,no score,Lincoln College Prep,,"bishop miege(Shawnee Mssion , KS)",,False
 2026-12-16,no score,Jefferson City,,Blair Oaks,,True
 2026-12-16,no score,Gateway,,Cardinal Ritter,,True
 2026-12-16,no score,Nevada,,Hume,,True
-2026-12-16,no score,University City,,Jennings,,True
+2026-12-17,no score,Barstow,,"Blue Valley Northwest(Overland Park, KS)",,False
+2026-12-17,no score,Pleasant Hill,,Butler,,True
+2026-12-17,no score,Winona,,Couch,,True
+2026-12-17,no score,Linn,,Eldon,,True
+2026-12-17,no score,Central (Cape Girardeau),,Farmington,,True
+2026-12-17,no score,Oakville,,Ft. Zumwalt North,,True
+2026-12-17,no score,Marceline,,Gallatin,,True
+2026-12-17,no score,McCluer,,"Granite City HS(Granite City , IL)",,False
+2026-12-17,no score,Bronaugh,,Hume,,True
+2026-12-17,no score,Heartland (Bethel) Sr.,,Knox County,,False
+2026-12-17,no score,La Plata,,Marceline,,True
+2026-12-17,no score,Ft. Zumwalt East,,Parkway South,,True
+2026-12-17,no score,Hurley,,Pleasant Hope,,True
+2026-12-17,no score,Gilman City with Tri-County,,Polo,,True
+2026-12-17,no score,Bishop DuBourg,,Priory,,True
+2026-12-17,no score,St. Paul Lutheran (Concordia),,Stover,,True
+2026-12-17,no score,"Mt. Ayr(Mt. Ayr , IA)",,Worth County,,False

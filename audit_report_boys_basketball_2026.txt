@@ -1,39 +1,22 @@
-Boys Basketball data check - Fri, Dec 18
-Ratings updated December 18, 2026 at 08:51 AM
+Boys Basketball data check - Sat, Dec 19
+Ratings updated December 19, 2026 at 02:50 AM
 
-== ODD SCORES (1 new, 3 reported before)
-2026-12-17  Gloria Deo Academy 5-79 Greenwood
-    check the score on MSHSAA
+== WAY OFF THE PROJECTION (2 new, 7 reported before)
+2026-12-18  Mid-Buchanan 43-38 Lawson
+    ratings expected Mid-Buchanan by 25; Mid-Buchanan won by only 5
+    remove: {"date": "2026-12-18", "team1": "Mid-Buchanan", "team2": "Lawson"}
 
-== MISSING SCORES (14 new, 28 reported before)
-2026-12-15  DeSoto vs Central (Park Hills)
+2026-12-18  McCluer North 55-50 Lift for Life Academy Charter
+    ratings expected McCluer North by 20; McCluer North won by only 5
+    remove: {"date": "2026-12-18", "team1": "McCluer North", "team2": "Lift for Life Academy Charter"}
 
-2026-12-15  Meadow Heights vs Delta
+== MISSING SCORES (3 new, 36 reported before)
+2026-12-16  Jefferson City vs Blair Oaks
 
-2026-12-15  Lesterville vs East Carter
+2026-12-16  Gateway vs Cardinal Ritter
 
-2026-12-15  Windsor (Imperial) vs Festus
-
-2026-12-15  St. Charles vs Ft. Zumwalt East
-
-2026-12-15  Logan-Rogersville vs Helias Catholic
-
-2026-12-15  University City vs Jennings
-
-2026-12-15  Bayless vs Maplewood-Richmond Hts.
-
-2026-12-15  South Harrison vs Maysville
-
-2026-12-15  Rich Hill vs Metro
-
-2026-12-15  Lathrop vs Orrick
-
-2026-12-15  Cainsville with Ridgeway vs Pattonsburg
-
-2026-12-15  Arcadia Valley vs South Iron
-
-2026-12-15  Cassville vs Springfield Catholic
+2026-12-16  Nevada vs Hume
 
 
-40 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+49 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in boys_basketball_manual_name_overrides.json.
