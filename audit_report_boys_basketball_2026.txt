@@ -1,22 +1,27 @@
-Boys Basketball data check - Sat, Dec 19
-Ratings updated December 19, 2026 at 02:50 AM
+Boys Basketball data check - Sun, Dec 20
+Ratings updated December 20, 2026 at 02:50 AM
 
-== WAY OFF THE PROJECTION (2 new, 7 reported before)
-2026-12-18  Mid-Buchanan 43-38 Lawson
-    ratings expected Mid-Buchanan by 25; Mid-Buchanan won by only 5
-    remove: {"date": "2026-12-18", "team1": "Mid-Buchanan", "team2": "Lawson"}
+== MISSING SCORES (10 new, 39 reported before)
+2026-12-17  Pleasant Hill vs Butler
 
-2026-12-18  McCluer North 55-50 Lift for Life Academy Charter
-    ratings expected McCluer North by 20; McCluer North won by only 5
-    remove: {"date": "2026-12-18", "team1": "McCluer North", "team2": "Lift for Life Academy Charter"}
+2026-12-17  Winona vs Couch
 
-== MISSING SCORES (3 new, 36 reported before)
-2026-12-16  Jefferson City vs Blair Oaks
+2026-12-17  Linn vs Eldon
 
-2026-12-16  Gateway vs Cardinal Ritter
+2026-12-17  Central (Cape Girardeau) vs Farmington
 
-2026-12-16  Nevada vs Hume
+2026-12-17  Oakville vs Ft. Zumwalt North
+
+2026-12-17  Bronaugh vs Hume
+
+2026-12-17  La Plata vs Marceline
+
+2026-12-17  Ft. Zumwalt East vs Parkway South
+
+2026-12-17  Gilman City with Tri-County vs Polo
+
+2026-12-17  St. Paul Lutheran (Concordia) vs Stover
 
 
-49 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+54 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in boys_basketball_manual_name_overrides.json.
