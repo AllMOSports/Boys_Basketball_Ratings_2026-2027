@@ -7832,9 +7832,9 @@
   {
     "date": "2026-12-07",
     "team1": "Cardinal Ritter",
-    "score1": null,
+    "score1": 64,
     "team2": "Mehlville",
-    "score2": null,
+    "score2": 50,
     "forfeit": false,
     "overtime": false
   },
@@ -9281,9 +9281,9 @@
   {
     "date": "2026-12-08",
     "team1": "Springfield Catholic",
-    "score1": null,
+    "score1": 36,
     "team2": "Logan-Rogersville",
-    "score2": null,
+    "score2": 73,
     "forfeit": false,
     "overtime": false
   },
@@ -13970,9 +13970,9 @@
   {
     "date": "2026-12-15",
     "team1": "Logan-Rogersville",
-    "score1": null,
+    "score1": 61,
     "team2": "Helias Catholic",
-    "score2": null,
+    "score2": 73,
     "forfeit": false,
     "overtime": false
   },
@@ -14230,19 +14230,10 @@
   },
   {
     "date": "2026-12-16",
-    "team1": "Jefferson City",
-    "score1": null,
-    "team2": "Blair Oaks",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-16",
     "team1": "Gateway",
-    "score1": null,
+    "score1": 20,
     "team2": "Cardinal Ritter",
-    "score2": null,
+    "score2": 81,
     "forfeit": false,
     "overtime": false
   },
@@ -14267,9 +14258,9 @@
   {
     "date": "2026-12-17",
     "team1": "Collegiate School of Med-Bio Science with Central Visual and Performing Arts",
-    "score1": 13,
+    "score1": 33,
     "team2": "Affton",
-    "score2": 55,
+    "score2": 67,
     "forfeit": false,
     "overtime": false
   },
@@ -15112,6 +15103,15 @@
   },
   {
     "date": "2026-12-18",
+    "team1": "Saxony Lutheran",
+    "score1": 62,
+    "team2": "Arcadia Valley",
+    "score2": 58,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-18",
     "team1": "Sparta",
     "score1": 54,
     "team2": "Ava",
@@ -15427,6 +15427,15 @@
   },
   {
     "date": "2026-12-18",
+    "team1": "Valle Catholic",
+    "score1": 69,
+    "team2": "Fredericktown",
+    "score2": 79,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-18",
     "team1": "Oakville",
     "score1": 56,
     "team2": "Ft. Zumwalt North",
@@ -15553,6 +15562,15 @@
   },
   {
     "date": "2026-12-18",
+    "team1": "Parkview",
+    "score1": 54,
+    "team2": "Kickapoo",
+    "score2": 57,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-18",
     "team1": "St. Joseph Christian",
     "score1": 40,
     "team2": "King City",
@@ -15625,6 +15643,15 @@
   },
   {
     "date": "2026-12-18",
+    "team1": "Conway",
+    "score1": 51,
+    "team2": "Lincoln College Prep",
+    "score2": 48,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-18",
     "team1": "Windsor",
     "score1": 65,
     "team2": "Lone Jack",
@@ -15656,6 +15683,15 @@
     "score1": 64,
     "team2": "Mansfield",
     "score2": 61,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-18",
+    "team1": "Polo",
+    "score1": 56,
+    "team2": "Meadville",
+    "score2": 40,
     "forfeit": false,
     "overtime": false
   },
@@ -15922,6 +15958,15 @@
   },
   {
     "date": "2026-12-18",
+    "team1": "Ft. Zumwalt West",
+    "score1": 31,
+    "team2": "St. Charles",
+    "score2": 30,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-18",
     "team1": "Lutheran South",
     "score1": 81,
     "team2": "St. Pius X (Festus)",
@@ -15962,6 +16007,15 @@
     "score1": 60,
     "team2": "Stoutland",
     "score2": 68,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-18",
+    "team1": "Mound City",
+    "score1": 45,
+    "team2": "Tarkio with Fairfax",
+    "score2": 64,
     "forfeit": false,
     "overtime": false
   },
@@ -16048,15 +16102,6 @@
   },
   {
     "date": "2026-12-18",
-    "team1": "Saxony Lutheran",
-    "score1": null,
-    "team2": "Arcadia Valley",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-18",
     "team1": "Advance",
     "score1": null,
     "team2": "Bloomfield",
@@ -16112,9 +16157,9 @@
   {
     "date": "2026-12-18",
     "team1": "University City",
-    "score1": null,
+    "score1": 49,
     "team2": "Chaminade College Prep",
-    "score2": null,
+    "score2": 87,
     "forfeit": false,
     "overtime": false
   },
@@ -16130,9 +16175,9 @@
   {
     "date": "2026-12-18",
     "team1": "Vianney",
-    "score1": null,
+    "score1": 60,
     "team2": "De Smet Jesuit",
-    "score2": null,
+    "score2": 73,
     "forfeit": false,
     "overtime": false
   },
@@ -16148,18 +16193,18 @@
   {
     "date": "2026-12-18",
     "team1": "Lafayette (Wildwood)",
-    "score1": null,
+    "score1": 55,
     "team2": "Eureka",
-    "score2": null,
+    "score2": 40,
     "forfeit": false,
     "overtime": false
   },
   {
     "date": "2026-12-18",
     "team1": "Helias Catholic",
-    "score1": null,
+    "score1": 75,
     "team2": "Father Tolton",
-    "score2": null,
+    "score2": 68,
     "forfeit": false,
     "overtime": false
   },
@@ -16183,15 +16228,6 @@
   },
   {
     "date": "2026-12-18",
-    "team1": "Valle Catholic",
-    "score1": null,
-    "team2": "Fredericktown",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-18",
     "team1": "Gloria Deo Academy",
     "score1": null,
     "team2": "Galena",
@@ -16204,15 +16240,6 @@
     "team1": "Windsor (Imperial)",
     "score1": null,
     "team2": "Hillsboro",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-18",
-    "team1": "Parkview",
-    "score1": null,
-    "team2": "Kickapoo",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -16264,27 +16291,9 @@
   },
   {
     "date": "2026-12-18",
-    "team1": "Polo",
-    "score1": null,
-    "team2": "Meadville",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-18",
     "team1": "Cainsville with Ridgeway",
     "score1": null,
     "team2": "North Nodaway",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-18",
-    "team1": "Raymore-Peculiar",
-    "score1": null,
-    "team2": "Park Hill",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -16310,9 +16319,9 @@
   {
     "date": "2026-12-18",
     "team1": "Notre Dame (Cape Girardeau)",
-    "score1": null,
+    "score1": 66,
     "team2": "Sikeston",
-    "score2": null,
+    "score2": 89,
     "forfeit": false,
     "overtime": false
   },
@@ -16327,28 +16336,10 @@
   },
   {
     "date": "2026-12-18",
-    "team1": "Ft. Zumwalt West",
-    "score1": null,
-    "team2": "St. Charles",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-18",
-    "team1": "Mound City",
-    "score1": null,
-    "team2": "Tarkio with Fairfax",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-18",
     "team1": "St. Dominic",
-    "score1": null,
+    "score1": 77,
     "team2": "Timberland",
-    "score2": null,
+    "score2": 49,
     "forfeit": false,
     "overtime": false
   },
@@ -16520,6 +16511,15 @@
     "score1": 61,
     "team2": "Fair Play",
     "score2": 50,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-19",
+    "team1": "St. Francis Borgia",
+    "score1": 75,
+    "team2": "Ft. Zumwalt West",
+    "score2": 60,
     "forfeit": false,
     "overtime": false
   },
@@ -16727,15 +16727,6 @@
     "score1": 56,
     "team2": "South Callaway",
     "score2": 61,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-19",
-    "team1": "Ft. Zumwalt West",
-    "score1": 60,
-    "team2": "St. Francis Borgia",
-    "score2": 75,
     "forfeit": false,
     "overtime": false
   },
@@ -17032,6 +17023,15 @@
     "team1": "Crocker",
     "score1": null,
     "team2": "Fatima",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Walnut Grove",
+    "score1": null,
+    "team2": "Greenfield",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -19561,6 +19561,15 @@
     "team1": "Braymer",
     "score1": null,
     "team2": "Gilman City with Tri-County",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2027-01-05",
+    "team1": "Meadville",
+    "score1": null,
+    "team2": "Glasgow",
     "score2": null,
     "forfeit": false,
     "overtime": false

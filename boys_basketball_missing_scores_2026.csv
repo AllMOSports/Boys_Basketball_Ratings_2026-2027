@@ -13,8 +13,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-04,no score,Rock Bridge,,"Olathe North(Olathe, KS)",,False
 2026-12-04,no score,Parkway South,,Parkway West,,True
 2026-12-04,no score,Northwest (Cedar Hill),,St. Pius X (Festus),,True
-2026-12-07,no score,Cardinal Ritter,,Mehlville,,True
-2026-12-08,no score,Springfield Catholic,,Logan-Rogersville,,True
 2026-12-08,no score,Riverview Gardens,,"LoveJoy(LoveJoy, IL)",,False
 2026-12-08,no score,Duchesne,,Maplewood-Richmond Hts.,,True
 2026-12-08,no score,Liberty Christian Sr.,,Missouri Military Academy,,False
@@ -44,7 +42,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-15,no score,Meadow Heights,,Delta,,True
 2026-12-15,no score,Lesterville,,East Carter,,True
 2026-12-15,no score,St. Charles,,Ft. Zumwalt East,,True
-2026-12-15,no score,Logan-Rogersville,,Helias Catholic,,True
 2026-12-15,no score,University City,,Jennings,,True
 2026-12-15,no score,Bayless,,Maplewood-Richmond Hts.,,True
 2026-12-15,no score,North MO Knights HSA,,Marion County,,False
@@ -54,9 +51,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-15,no score,Cainsville with Ridgeway,,Pattonsburg,,True
 2026-12-15,no score,Arcadia Valley,,South Iron,,True
 2026-12-15,no score,Cassville,,Springfield Catholic,,True
-2026-12-16,no score,Lincoln College Prep,,"bishop miege(Shawnee Mssion , KS)",,False
-2026-12-16,no score,Jefferson City,,Blair Oaks,,True
-2026-12-16,no score,Gateway,,Cardinal Ritter,,True
 2026-12-16,no score,Nevada,,Hume,,True
 2026-12-17,no score,Barstow,,"Blue Valley Northwest(Overland Park, KS)",,False
 2026-12-17,no score,Winona,,Couch,,True
@@ -68,26 +62,19 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-17,no score,Ft. Zumwalt East,,Parkway South,,True
 2026-12-17,no score,Gilman City with Tri-County,,Polo,,True
 2026-12-17,no score,St. Paul Lutheran (Concordia),,Stover,,True
-2026-12-18,no score,Saxony Lutheran,,Arcadia Valley,,True
 2026-12-18,no score,Advance,,Bloomfield,,True
 2026-12-18,no score,Atlanta,,Brashear,,True
 2026-12-18,no score,Hogan Prep Academy Charter,,Cassville,,True
 2026-12-18,no score,St. Paul Lutheran (Farmington),,Central (Park Hills),,True
 2026-12-18,no score,Maryville,,Central (St. Joseph),,True
 2026-12-18,no score,Crane,,Chadwick,,True
-2026-12-18,no score,University City,,Chaminade College Prep,,True
 2026-12-18,no score,Centralia,,Chillicothe,,True
-2026-12-18,no score,Vianney,,De Smet Jesuit,,True
 2026-12-18,no score,Woodland,,Dexter,,True
-2026-12-18,no score,Lafayette (Wildwood),,Eureka,,True
-2026-12-18,no score,Helias Catholic,,Father Tolton,,True
 2026-12-18,no score,Marceline,,Fayette,,True
 2026-12-18,no score,Holt,,Francis Howell North,,True
-2026-12-18,no score,Valle Catholic,,Fredericktown,,True
 2026-12-18,no score,Gloria Deo Academy,,Galena,,True
 2026-12-18,no score,Missouri Warriors Basketball HSA,,Halfway,,False
 2026-12-18,no score,Windsor (Imperial),,Hillsboro,,True
-2026-12-18,no score,Parkview,,Kickapoo,,True
 2026-12-18,no score,Marshall,,Kirksville,,True
 2026-12-18,no score,Winston with North Daviess,,"Lamoni(Lamoni, IA)",,False
 2026-12-18,no score,Penney,,Lathrop,,True
@@ -95,19 +82,12 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-18,no score,Lutheran North,,Lutheran St. Charles,,True
 2026-12-18,no score,Hancock,,McKinley Classical Leadership,,True
 2026-12-18,no score,Bismarck,,Meadow Heights,,True
-2026-12-18,no score,Polo,,Meadville,,True
 2026-12-18,no score,Cainsville with Ridgeway,,North Nodaway,,True
 2026-12-18,no score,"Unity(Mendon, IL)",,Palmyra,,False
-2026-12-18,no score,Raymore-Peculiar,,Park Hill,,True
 2026-12-18,no score,Kelly,,Perryville,,True
-2026-12-18,no score,"Metro(Metro, MO)",,Raymore-Peculiar,,False
 2026-12-18,no score,North MO Knights HSA,,Scotland County,,False
 2026-12-18,no score,Osceola,,Sherwood,,True
-2026-12-18,no score,Notre Dame (Cape Girardeau),,Sikeston,,True
 2026-12-18,no score,Milan,,South Harrison,,True
-2026-12-18,no score,Ft. Zumwalt West,,St. Charles,,True
-2026-12-18,no score,Mound City,,Tarkio with Fairfax,,True
-2026-12-18,no score,St. Dominic,,Timberland,,True
 2026-12-18,no score,Crystal City,,Valley,,True
 2026-12-18,no score,Maplewood-Richmond Hts.,,Valley Park,,True
 2026-12-18,no score,St. Charles West,,Winfield,,True
