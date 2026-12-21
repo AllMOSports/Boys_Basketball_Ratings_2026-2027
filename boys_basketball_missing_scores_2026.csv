@@ -25,8 +25,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-11,no score,Maplewood-Richmond Hts.,,McKinley Classical Leadership,,True
 2026-12-12,no score,Winona,,"Cotter(Cotter, AR)",,False
 2026-12-12,no score,Couch,,"Pocahantas(pocahantas, AR)",,False
-2026-12-13,no score,Winona,,"Cotter(Cotter, AR)",,False
-2026-12-13,no score,Couch,,"Pocahantas(pocahantas, AR)",,False
 2026-12-14,no score,Arcadia Valley,,Bismarck,,True
 2026-12-14,no score,Caruthersville,,"Blytheville(Blytheville , AR)",,False
 2026-12-14,no score,Humansville,,Climax Springs,,True
@@ -61,9 +59,7 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-16,no score,Gateway,,Cardinal Ritter,,True
 2026-12-16,no score,Nevada,,Hume,,True
 2026-12-17,no score,Barstow,,"Blue Valley Northwest(Overland Park, KS)",,False
-2026-12-17,no score,Pleasant Hill,,Butler,,True
 2026-12-17,no score,Winona,,Couch,,True
-2026-12-17,no score,Linn,,Eldon,,True
 2026-12-17,no score,Central (Cape Girardeau),,Farmington,,True
 2026-12-17,no score,Oakville,,Ft. Zumwalt North,,True
 2026-12-17,no score,McCluer,,"Granite City HS(Granite City , IL)",,False
@@ -88,11 +84,8 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-18,no score,Marceline,,Fayette,,True
 2026-12-18,no score,Holt,,Francis Howell North,,True
 2026-12-18,no score,Valle Catholic,,Fredericktown,,True
-2026-12-18,no score,Odessa,,Fulton,,True
 2026-12-18,no score,Gloria Deo Academy,,Galena,,True
 2026-12-18,no score,Missouri Warriors Basketball HSA,,Halfway,,False
-2026-12-18,no score,University Academy Charter,,Harrisonville,,True
-2026-12-18,no score,Northland Christian,,"Heritage Christian(Olathe, KS)",,False
 2026-12-18,no score,Windsor (Imperial),,Hillsboro,,True
 2026-12-18,no score,Parkview,,Kickapoo,,True
 2026-12-18,no score,Marshall,,Kirksville,,True
@@ -104,12 +97,9 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-18,no score,Bismarck,,Meadow Heights,,True
 2026-12-18,no score,Polo,,Meadville,,True
 2026-12-18,no score,Cainsville with Ridgeway,,North Nodaway,,True
-2026-12-18,no score,Rock Port,,Osborn,,False
 2026-12-18,no score,"Unity(Mendon, IL)",,Palmyra,,False
 2026-12-18,no score,Raymore-Peculiar,,Park Hill,,True
 2026-12-18,no score,Kelly,,Perryville,,True
-2026-12-18,no score,Houston,,Plato,,True
-2026-12-18,no score,Capital City,,Poplar Bluff,,True
 2026-12-18,no score,"Metro(Metro, MO)",,Raymore-Peculiar,,False
 2026-12-18,no score,North MO Knights HSA,,Scotland County,,False
 2026-12-18,no score,Osceola,,Sherwood,,True
@@ -122,3 +112,25 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-18,no score,Maplewood-Richmond Hts.,,Valley Park,,True
 2026-12-18,no score,St. Charles West,,Winfield,,True
 2026-12-18,no score,Warrenton,,Wright City,,True
+2026-12-19,no score,Hannibal,,"2026 Rumble On The River @ John Wood CC(Liberty, IL)",,False
+2026-12-19,no score,Grandview,,"Booker T Washington(Blue Valley, KS)",,False
+2026-12-19,no score,Park Hill South,,"Carl Albert(Carl Albert, OK)",,False
+2026-12-19,no score,Academie Lafayette,,"Christ Prep(Shawnee, KS)",,False
+2026-12-19,no score,"Danville(Danville, IA)",,Clark County,,False
+2026-12-19,no score,St. Paul Lutheran (Concordia),,Cole Camp,,True
+2026-12-19,no score,El Dorado Springs,,Dadeville,,True
+2026-12-19,no score,Bishop LeBlond,,"Falls City, Sacred Heart(Fall City , NE)",,False
+2026-12-19,no score,Green City,,Gallatin,,True
+2026-12-19,no score,Southwest (Livingston County) with Breckenridge,,Gilman City with Tri-County,,True
+2026-12-19,no score,Pierce City,,Greenfield,,True
+2026-12-19,no score,Ewing Marion Kauffman,,"KC Metro(Kansas City, KS)",,False
+2026-12-19,no score,Northwestern (Mendon) with Bosworth,,Kingsville,,True
+2026-12-19,no score,Couch,,"Mammoyh Spring(Mammoth Spring, AR)",,False
+2026-12-19,no score,Central (Cape Girardeau),,Miller Career Academy,,True
+2026-12-19,no score,Confluence Prep Academy Charter,,"Nashville(Nashville, IL)",,False
+2026-12-19,no score,Faith Christian Academy,,North Platte,,True
+2026-12-19,no score,Poplar Bluff,,Northwest (Cedar Hill),,True
+2026-12-19,no score,Pembroke Hill,,"Shawnee Mission East(Prairie Village, KS)",,False
+2026-12-19,no score,Marshall,,Smith-Cotton,,True
+2026-12-19,no score,Staley,,"Southmore, Oklahoma(Southmore, OK)",,False
+2026-12-19,no score,Confluence Prep Academy Charter,,Washington,,True

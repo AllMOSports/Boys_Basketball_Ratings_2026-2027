@@ -1,27 +1,64 @@
-Boys Basketball data check - Sun, Dec 20
-Ratings updated December 20, 2026 at 02:50 AM
+Boys Basketball data check - Mon, Dec 21
+Ratings updated December 21, 2026 at 02:50 AM
 
-== MISSING SCORES (10 new, 39 reported before)
-2026-12-17  Pleasant Hill vs Butler
+== TWO GAMES ONE DAY (1 new, 1 reported before)
+Rock Port has 2 games on 2026-12-18:
+    2026-12-18  Rock Port 47-9 Osborn
+    2026-12-18  Rock Port 59-62 Stewartsville with Osborn
 
-2026-12-17  Winona vs Couch
+== MISSING SCORES (38 new, 47 reported before)
+2026-12-18  Saxony Lutheran vs Arcadia Valley
 
-2026-12-17  Linn vs Eldon
+2026-12-18  Advance vs Bloomfield
 
-2026-12-17  Central (Cape Girardeau) vs Farmington
+2026-12-18  Atlanta vs Brashear
 
-2026-12-17  Oakville vs Ft. Zumwalt North
+2026-12-18  Hogan Prep Academy Charter vs Cassville
 
-2026-12-17  Bronaugh vs Hume
+2026-12-18  St. Paul Lutheran (Farmington) vs Central (Park Hills)
 
-2026-12-17  La Plata vs Marceline
+2026-12-18  Maryville vs Central (St. Joseph)
 
-2026-12-17  Ft. Zumwalt East vs Parkway South
+2026-12-18  Crane vs Chadwick
 
-2026-12-17  Gilman City with Tri-County vs Polo
+2026-12-18  University City vs Chaminade College Prep
 
-2026-12-17  St. Paul Lutheran (Concordia) vs Stover
+2026-12-18  Centralia vs Chillicothe
+
+2026-12-18  Vianney vs De Smet Jesuit
+
+2026-12-18  Woodland vs Dexter
+
+2026-12-18  Lafayette (Wildwood) vs Eureka
+
+2026-12-18  Helias Catholic vs Father Tolton
+
+2026-12-18  Marceline vs Fayette
+
+2026-12-18  Holt vs Francis Howell North
+
+2026-12-18  Valle Catholic vs Fredericktown
+
+2026-12-18  Gloria Deo Academy vs Galena
+
+2026-12-18  Windsor (Imperial) vs Hillsboro
+
+2026-12-18  Parkview vs Kickapoo
+
+2026-12-18  Marshall vs Kirksville
+
+2026-12-18  Penney vs Lathrop
+
+2026-12-18  Lutheran North vs Lutheran St. Charles
+
+2026-12-18  Hancock vs McKinley Classical Leadership
+
+2026-12-18  Bismarck vs Meadow Heights
+
+2026-12-18  Polo vs Meadville
+
+...and 13 more (see boys_basketball_missing_scores_2026.csv)
 
 
-54 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+62 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in boys_basketball_manual_name_overrides.json.
