@@ -113,7 +113,92 @@
       "team2": "Madison"
     }
   ],
-  "score_corrections": [],
+  "score_corrections": [
+    {
+      "date": "2026-12-15",
+      "team1": "Helias Catholic",
+      "score1": 73,
+      "team2": "Logan-Rogersville",
+      "score2": 61
+    },
+    {
+      "date": "2026-12-18",
+      "team1": "Helias Catholic",
+      "score1": 75,
+      "team2": "Father Tolton",
+      "score2": 68
+    },
+    {
+      "date": "2026-12-18",
+      "team1": "Vianney",
+      "score1": 60,
+      "team2": "De Smet Jesuit",
+      "score2": 73
+    },
+    {
+      "date": "2026-12-18",
+      "team1": "Lafayette (Wildwood)",
+      "score1": 55,
+      "team2": "Eureka",
+      "score2": 40
+    },
+    {
+      "date": "2026-12-18",
+      "team1": "St. Dominic",
+      "score1": 77,
+      "team2": "Timberland",
+      "score2": 49
+    },
+    {
+      "date": "2026-12-18",
+      "team1": "Chaminade College Prep",
+      "score1": 87,
+      "team2": "University City",
+      "score2": 49
+    },
+    {
+      "date": "2026-12-18",
+      "team1": "Kickapoo",
+      "score1": 57,
+      "team2": "Parkview",
+      "score2": 54
+    },
+    {
+      "date": "2026-12-18",
+      "team1": "Sikeston",
+      "score1": 89,
+      "team2": "Notre Dame (Cape Girardeau)",
+      "score2": 66
+    },
+    {
+      "date": "2026-12-07",
+      "team1": "Cardinal Ritter",
+      "score1": 64,
+      "team2": "Mehlville",
+      "score2": 50
+    },
+    {
+      "date": "2026-12-16",
+      "team1": "Cardinal Ritter",
+      "score1": 81,
+      "team2": "Gateway",
+      "score2": 20
+    },
+    {
+      "date": "2026-12-16",
+      "team1": "Jefferson City",
+      "score1": 54,
+      "team2": "Blair Oaks",
+      "score2": 50
+    },
+    {
+      "date": "2026-12-08",
+      "team1": "Logan-Rogersville",
+      "score1": 73,
+      "team2": "Springfield Catholic",
+      "score2": 36
+    }
+  ],
   "date_corrections": [
     {
       "date": "2026-12-01",
