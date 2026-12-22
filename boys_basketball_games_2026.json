@@ -8299,6 +8299,15 @@
   },
   {
     "date": "2026-12-08",
+    "team1": "Ritenour",
+    "score1": 38,
+    "team2": "Ft. Zumwalt South",
+    "score2": 73,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-08",
     "team1": "Osage",
     "score1": 69,
     "team2": "Fulton",
@@ -12946,7 +12955,7 @@
     "team1": "Ft. Zumwalt West",
     "score1": 45,
     "team2": "Ft. Zumwalt South",
-    "score2": 52,
+    "score2": 73,
     "forfeit": false,
     "overtime": false
   },
@@ -14059,6 +14068,15 @@
   },
   {
     "date": "2026-12-16",
+    "team1": "Midway",
+    "score1": 51,
+    "team2": "Crest Ridge",
+    "score2": 20,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-16",
     "team1": "Portageville",
     "score1": 53,
     "team2": "Doniphan",
@@ -14923,6 +14941,15 @@
   },
   {
     "date": "2026-12-17",
+    "team1": "St. Paul Lutheran (Concordia)",
+    "score1": 60,
+    "team2": "Stover",
+    "score2": 29,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-17",
     "team1": "Pilot Grove",
     "score1": 46,
     "team2": "Sturgeon",
@@ -15061,15 +15088,6 @@
     "team1": "Gilman City with Tri-County",
     "score1": null,
     "team2": "Polo",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-17",
-    "team1": "St. Paul Lutheran (Concordia)",
-    "score1": null,
-    "team2": "Stover",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -15224,6 +15242,15 @@
     "score1": 47,
     "team2": "Chaffee",
     "score2": 78,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-18",
+    "team1": "University City",
+    "score1": 49,
+    "team2": "Chaminade College Prep",
+    "score2": 87,
     "forfeit": false,
     "overtime": false
   },
@@ -15463,6 +15490,15 @@
   },
   {
     "date": "2026-12-18",
+    "team1": "Gloria Deo Academy",
+    "score1": 38,
+    "team2": "Galena",
+    "score2": 72,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-18",
     "team1": "West Plains",
     "score1": 54,
     "team2": "Glendale",
@@ -15539,6 +15575,15 @@
     "score1": 64,
     "team2": "Herculaneum",
     "score2": 34,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-18",
+    "team1": "Windsor (Imperial)",
+    "score1": 57,
+    "team2": "Hillsboro",
+    "score2": 48,
     "forfeit": false,
     "overtime": false
   },
@@ -15706,6 +15751,15 @@
   },
   {
     "date": "2026-12-18",
+    "team1": "Rich Hill",
+    "score1": 62,
+    "team2": "Midway",
+    "score2": 52,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-18",
     "team1": "Sarcoxie",
     "score1": 49,
     "team2": "Miller",
@@ -15769,6 +15823,15 @@
   },
   {
     "date": "2026-12-18",
+    "team1": "Cainsville with Ridgeway",
+    "score1": 27,
+    "team2": "North Nodaway",
+    "score2": 64,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-18",
     "team1": "DeKalb",
     "score1": 32,
     "team2": "Northeast Nodaway",
@@ -15809,6 +15872,15 @@
     "score1": 60,
     "team2": "Oak Ridge",
     "score2": 49,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-18",
+    "team1": "Kelly",
+    "score1": 69,
+    "team2": "Perryville",
+    "score2": 29,
     "forfeit": false,
     "overtime": false
   },
@@ -15931,6 +16003,15 @@
   },
   {
     "date": "2026-12-18",
+    "team1": "Notre Dame (Cape Girardeau)",
+    "score1": 66,
+    "team2": "Sikeston",
+    "score2": 89,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-18",
     "team1": "West Nodaway with Nodaway-Holt",
     "score1": 74,
     "team2": "South Holt with Craig",
@@ -16039,6 +16120,15 @@
   },
   {
     "date": "2026-12-18",
+    "team1": "Maplewood-Richmond Hts.",
+    "score1": 44,
+    "team2": "Valley Park",
+    "score2": 61,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-18",
     "team1": "Russellville",
     "score1": 51,
     "team2": "Versailles",
@@ -16088,6 +16178,15 @@
     "score1": 64,
     "team2": "Willard",
     "score2": 62,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-18",
+    "team1": "St. Charles West",
+    "score1": 48,
+    "team2": "Winfield",
+    "score2": 16,
     "forfeit": false,
     "overtime": false
   },
@@ -16156,15 +16255,6 @@
   },
   {
     "date": "2026-12-18",
-    "team1": "University City",
-    "score1": 49,
-    "team2": "Chaminade College Prep",
-    "score2": 87,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-18",
     "team1": "Centralia",
     "score1": null,
     "team2": "Chillicothe",
@@ -16228,24 +16318,6 @@
   },
   {
     "date": "2026-12-18",
-    "team1": "Gloria Deo Academy",
-    "score1": null,
-    "team2": "Galena",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-18",
-    "team1": "Windsor (Imperial)",
-    "score1": null,
-    "team2": "Hillsboro",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-18",
     "team1": "Marshall",
     "score1": null,
     "team2": "Kirksville",
@@ -16291,37 +16363,10 @@
   },
   {
     "date": "2026-12-18",
-    "team1": "Cainsville with Ridgeway",
-    "score1": null,
-    "team2": "North Nodaway",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-18",
-    "team1": "Kelly",
-    "score1": null,
-    "team2": "Perryville",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-18",
     "team1": "Osceola",
     "score1": null,
     "team2": "Sherwood",
     "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-18",
-    "team1": "Notre Dame (Cape Girardeau)",
-    "score1": 66,
-    "team2": "Sikeston",
-    "score2": 89,
     "forfeit": false,
     "overtime": false
   },
@@ -16348,24 +16393,6 @@
     "team1": "Crystal City",
     "score1": null,
     "team2": "Valley",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-18",
-    "team1": "Maplewood-Richmond Hts.",
-    "score1": null,
-    "team2": "Valley Park",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-18",
-    "team1": "St. Charles West",
-    "score1": null,
-    "team2": "Winfield",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -16489,6 +16516,15 @@
   },
   {
     "date": "2026-12-19",
+    "team1": "St. Paul Lutheran (Concordia)",
+    "score1": 49,
+    "team2": "Cole Camp",
+    "score2": 35,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-19",
     "team1": "Humansville",
     "score1": 58,
     "team2": "Crest Ridge",
@@ -16498,10 +16534,19 @@
   },
   {
     "date": "2026-12-19",
+    "team1": "El Dorado Springs",
+    "score1": 52,
+    "team2": "Dadeville",
+    "score2": 48,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-19",
     "team1": "Rock Port",
-    "score1": 44,
+    "score1": 51,
     "team2": "East Buchanan",
-    "score2": 45,
+    "score2": 57,
     "forfeit": false,
     "overtime": false
   },
@@ -16520,6 +16565,15 @@
     "score1": 75,
     "team2": "Ft. Zumwalt West",
     "score2": 60,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-19",
+    "team1": "Pierce City",
+    "score1": 63,
+    "team2": "Greenfield",
+    "score2": 35,
     "forfeit": false,
     "overtime": false
   },
@@ -16602,7 +16656,7 @@
     "team2": "Lamar",
     "score2": 62,
     "forfeit": false,
-    "overtime": false
+    "overtime": true
   },
   {
     "date": "2026-12-19",
@@ -16648,6 +16702,15 @@
     "score2": 67,
     "forfeit": false,
     "overtime": true
+  },
+  {
+    "date": "2026-12-19",
+    "team1": "Verona",
+    "score1": 52,
+    "team2": "Niangua",
+    "score2": 39,
+    "forfeit": false,
+    "overtime": false
   },
   {
     "date": "2026-12-19",
@@ -16714,6 +16777,15 @@
   },
   {
     "date": "2026-12-19",
+    "team1": "Marshall",
+    "score1": 48,
+    "team2": "Smith-Cotton",
+    "score2": 61,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-19",
     "team1": "Tuscumbia",
     "score1": 37,
     "team2": "Smithton",
@@ -16750,24 +16822,6 @@
   },
   {
     "date": "2026-12-19",
-    "team1": "St. Paul Lutheran (Concordia)",
-    "score1": null,
-    "team2": "Cole Camp",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-19",
-    "team1": "El Dorado Springs",
-    "score1": null,
-    "team2": "Dadeville",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-19",
     "team1": "Green City",
     "score1": null,
     "team2": "Gallatin",
@@ -16780,15 +16834,6 @@
     "team1": "Southwest (Livingston County) with Breckenridge",
     "score1": null,
     "team2": "Gilman City with Tri-County",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-19",
-    "team1": "Pierce City",
-    "score1": null,
-    "team2": "Greenfield",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -16831,15 +16876,69 @@
   },
   {
     "date": "2026-12-19",
-    "team1": "Marshall",
+    "team1": "Confluence Prep Academy Charter",
     "score1": null,
-    "team2": "Smith-Cotton",
+    "team2": "Washington",
     "score2": null,
     "forfeit": false,
     "overtime": false
   },
   {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
+    "team1": "Green City",
+    "score1": null,
+    "team2": "Gallatin",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-20",
+    "team1": "Southwest (Livingston County) with Breckenridge",
+    "score1": null,
+    "team2": "Gilman City with Tri-County",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-20",
+    "team1": "Northwestern (Mendon) with Bosworth",
+    "score1": null,
+    "team2": "Kingsville",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-20",
+    "team1": "Central (Cape Girardeau)",
+    "score1": null,
+    "team2": "Miller Career Academy",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-20",
+    "team1": "Faith Christian Academy",
+    "score1": null,
+    "team2": "North Platte",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-20",
+    "team1": "Poplar Bluff",
+    "score1": null,
+    "team2": "Northwest (Cedar Hill)",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-20",
     "team1": "Confluence Prep Academy Charter",
     "score1": null,
     "team2": "Washington",
@@ -16850,99 +16949,324 @@
   {
     "date": "2026-12-21",
     "team1": "Exeter",
-    "score1": null,
+    "score1": 46,
     "team2": "Ash Grove",
-    "score2": null,
+    "score2": 69,
     "forfeit": false,
     "overtime": false
   },
   {
     "date": "2026-12-21",
     "team1": "Hollister",
-    "score1": null,
+    "score1": 41,
     "team2": "Bakersfield",
-    "score2": null,
+    "score2": 51,
     "forfeit": false,
     "overtime": false
   },
   {
     "date": "2026-12-21",
     "team1": "Hermann",
-    "score1": null,
+    "score1": 66,
     "team2": "Belle",
-    "score2": null,
+    "score2": 50,
     "forfeit": false,
     "overtime": false
   },
   {
     "date": "2026-12-21",
     "team1": "Smithville",
-    "score1": null,
+    "score1": 57,
     "team2": "Benton",
-    "score2": null,
+    "score2": 74,
     "forfeit": false,
     "overtime": false
   },
   {
     "date": "2026-12-21",
     "team1": "Pierce City",
-    "score1": null,
+    "score1": 34,
     "team2": "Billings",
-    "score2": null,
+    "score2": 48,
     "forfeit": false,
     "overtime": false
   },
   {
     "date": "2026-12-21",
     "team1": "Truman",
-    "score1": null,
+    "score1": 40,
     "team2": "Blue Springs South",
-    "score2": null,
+    "score2": 72,
     "forfeit": false,
     "overtime": false
   },
   {
     "date": "2026-12-21",
     "team1": "Republic",
-    "score1": null,
+    "score1": 53,
     "team2": "Bolivar",
-    "score2": null,
+    "score2": 55,
     "forfeit": false,
     "overtime": false
   },
   {
     "date": "2026-12-21",
     "team1": "Milan",
-    "score1": null,
+    "score1": 39,
     "team2": "Braymer",
-    "score2": null,
+    "score2": 60,
     "forfeit": false,
     "overtime": false
   },
   {
     "date": "2026-12-21",
     "team1": "Mercer",
-    "score1": null,
+    "score1": 29,
     "team2": "Brookfield",
-    "score2": null,
+    "score2": 59,
     "forfeit": false,
     "overtime": false
   },
   {
     "date": "2026-12-21",
     "team1": "Academie Lafayette",
-    "score1": null,
+    "score1": 57,
     "team2": "Carrollton",
-    "score2": null,
+    "score2": 68,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "El Dorado Springs",
+    "score1": 49,
+    "team2": "Chadwick",
+    "score2": 58,
     "forfeit": false,
     "overtime": false
   },
   {
     "date": "2026-12-21",
     "team1": "Orrick",
-    "score1": null,
+    "score1": 42,
     "team2": "Chilhowee",
-    "score2": null,
+    "score2": 51,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Marionville",
+    "score1": 36,
+    "team2": "Dadeville",
+    "score2": 50,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Northeast Vernon County",
+    "score1": 62,
+    "team2": "Drexel",
+    "score2": 71,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Lafayette County",
+    "score1": 40,
+    "team2": "East Buchanan",
+    "score2": 48,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Fort Osage",
+    "score1": 67,
+    "team2": "East Newton",
+    "score2": 64,
+    "forfeit": false,
+    "overtime": true
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Mt. Vernon",
+    "score1": 70,
+    "team2": "Fair Grove",
+    "score2": 56,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Crocker",
+    "score1": 81,
+    "team2": "Fatima",
+    "score2": 77,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Eugene",
+    "score1": 61,
+    "team2": "Hallsville",
+    "score2": 68,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Licking",
+    "score1": 61,
+    "team2": "Houston",
+    "score2": 37,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Bradleyville",
+    "score1": 62,
+    "team2": "Lamar",
+    "score2": 56,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Lee's Summit West",
+    "score1": 60,
+    "team2": "Lee's Summit North",
+    "score2": 58,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Cuba",
+    "score1": 74,
+    "team2": "Linn",
+    "score2": 64,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Seymour",
+    "score1": 70,
+    "team2": "Marion C. Early",
+    "score2": 52,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Bowling Green",
+    "score1": 83,
+    "team2": "Mark Twain",
+    "score2": 28,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "West Platte",
+    "score1": 50,
+    "team2": "Mexico",
+    "score2": 65,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "North Callaway",
+    "score1": 58,
+    "team2": "Montgomery County",
+    "score2": 40,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Wellington-Napoleon",
+    "score1": 55,
+    "team2": "Norborne",
+    "score2": 38,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Brashear",
+    "score1": 21,
+    "team2": "North Shelby",
+    "score2": 73,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Bishop LeBlond",
+    "score1": 57,
+    "team2": "Plattsburg",
+    "score2": 52,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Stewartsville with Osborn",
+    "score1": 45,
+    "team2": "Princeton",
+    "score2": 44,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Advance",
+    "score1": 33,
+    "team2": "Scott City",
+    "score2": 76,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Van-Far",
+    "score1": 28,
+    "team2": "Silex",
+    "score2": 70,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Strafford",
+    "score1": 54,
+    "team2": "Sparta",
+    "score2": 60,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Bunker",
+    "score1": 58,
+    "team2": "St. Vincent",
+    "score2": 55,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Palmyra",
+    "score1": 62,
+    "team2": "Westran",
+    "score2": 54,
     "forfeit": false,
     "overtime": false
   },
@@ -16975,60 +17299,6 @@
   },
   {
     "date": "2026-12-21",
-    "team1": "Marionville",
-    "score1": null,
-    "team2": "Dadeville",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
-    "team1": "Northeast Vernon County",
-    "score1": null,
-    "team2": "Drexel",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
-    "team1": "Lafayette County",
-    "score1": null,
-    "team2": "East Buchanan",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
-    "team1": "Fort Osage",
-    "score1": null,
-    "team2": "East Newton",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
-    "team1": "Mt. Vernon",
-    "score1": null,
-    "team2": "Fair Grove",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
-    "team1": "Crocker",
-    "score1": null,
-    "team2": "Fatima",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
     "team1": "Walnut Grove",
     "score1": null,
     "team2": "Greenfield",
@@ -17038,45 +17308,9 @@
   },
   {
     "date": "2026-12-21",
-    "team1": "Eugene",
-    "score1": null,
-    "team2": "Hallsville",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
     "team1": "Smith-Cotton",
     "score1": null,
     "team2": "Hickman",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
-    "team1": "Licking",
-    "score1": null,
-    "team2": "Houston",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
-    "team1": "Bradleyville",
-    "score1": null,
-    "team2": "Lamar",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
-    "team1": "Lee's Summit West",
-    "score1": null,
-    "team2": "Lee's Summit North",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -17101,33 +17335,6 @@
   },
   {
     "date": "2026-12-21",
-    "team1": "Cuba",
-    "score1": null,
-    "team2": "Linn",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
-    "team1": "Seymour",
-    "score1": null,
-    "team2": "Marion C. Early",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
-    "team1": "Bowling Green",
-    "score1": null,
-    "team2": "Mark Twain",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
     "team1": "Forsyth",
     "score1": null,
     "team2": "Marshfield",
@@ -17137,36 +17344,9 @@
   },
   {
     "date": "2026-12-21",
-    "team1": "West Platte",
+    "team1": "Portageville",
     "score1": null,
-    "team2": "Mexico",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
-    "team1": "North Callaway",
-    "score1": null,
-    "team2": "Montgomery County",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
-    "team1": "Wellington-Napoleon",
-    "score1": null,
-    "team2": "Norborne",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
-    "team1": "Brashear",
-    "score1": null,
-    "team2": "North Shelby",
+    "team2": "Naylor",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -17176,42 +17356,6 @@
     "team1": "New Bloomfield",
     "score1": null,
     "team2": "Paseo Academy",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
-    "team1": "Bishop LeBlond",
-    "score1": null,
-    "team2": "Plattsburg",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
-    "team1": "Stewartsville with Osborn",
-    "score1": null,
-    "team2": "Princeton",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
-    "team1": "Advance",
-    "score1": null,
-    "team2": "Scott City",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
-    "team1": "Van-Far",
-    "score1": null,
-    "team2": "Silex",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -17236,36 +17380,9 @@
   },
   {
     "date": "2026-12-21",
-    "team1": "Strafford",
-    "score1": null,
-    "team2": "Sparta",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
-    "team1": "Bunker",
-    "score1": null,
-    "team2": "St. Vincent",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
     "team1": "Rock Port",
     "score1": null,
     "team2": "Union Star",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
-    "team1": "Palmyra",
-    "score1": null,
-    "team2": "Westran",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -17685,6 +17802,96 @@
     "overtime": false
   },
   {
+    "date": "2026-12-24",
+    "team1": "MICDS",
+    "score1": null,
+    "team2": "Duchesne",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-24",
+    "team1": "Pleasant Hill",
+    "score1": null,
+    "team2": "East Newton",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-24",
+    "team1": "Ladue Horton Watkins",
+    "score1": null,
+    "team2": "Ft. Zumwalt North",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-24",
+    "team1": "SLUH",
+    "score1": null,
+    "team2": "Hazelwood East",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-24",
+    "team1": "Christian Brothers College",
+    "score1": null,
+    "team2": "Parkway Central",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-25",
+    "team1": "MICDS",
+    "score1": null,
+    "team2": "Duchesne",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-25",
+    "team1": "Pleasant Hill",
+    "score1": null,
+    "team2": "East Newton",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-25",
+    "team1": "Ladue Horton Watkins",
+    "score1": null,
+    "team2": "Ft. Zumwalt North",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-25",
+    "team1": "SLUH",
+    "score1": null,
+    "team2": "Hazelwood East",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-25",
+    "team1": "Christian Brothers College",
+    "score1": null,
+    "team2": "Parkway Central",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
     "date": "2026-12-26",
     "team1": "Clever",
     "score1": null,
@@ -17806,6 +18013,15 @@
     "team1": "Salem",
     "score1": null,
     "team2": "Dora",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-26",
+    "team1": "Risco",
+    "score1": null,
+    "team2": "East Carter",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -17992,9 +18208,27 @@
   },
   {
     "date": "2026-12-27",
+    "team1": "St. Michael the Archangel",
+    "score1": null,
+    "team2": "Battle",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-27",
     "team1": "Blue Springs South",
     "score1": null,
     "team2": "Belton",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-27",
+    "team1": "Winnetonka",
+    "score1": null,
+    "team2": "Center",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -18076,6 +18310,15 @@
     "team1": "Humansville",
     "score1": null,
     "team2": "Climax Springs",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-28",
+    "team1": "Stoutland",
+    "score1": null,
+    "team2": "Crocker",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -18298,6 +18541,24 @@
   },
   {
     "date": "2026-12-29",
+    "team1": "Seymour",
+    "score1": null,
+    "team2": "Bakersfield",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-29",
+    "team1": "Chadwick",
+    "score1": null,
+    "team2": "Billings",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-29",
     "team1": "Brunswick",
     "score1": null,
     "team2": "Blair Oaks",
@@ -18436,6 +18697,15 @@
     "team1": "Chilhowee",
     "score1": null,
     "team2": "Hogan Prep Academy Charter",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-29",
+    "team1": "Marion C. Early",
+    "score1": null,
+    "team2": "Hollister",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -19075,6 +19345,15 @@
     "team1": "Warrensburg",
     "score1": null,
     "team2": "Richmond",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2027-01-04",
+    "team1": "Laquey",
+    "score1": null,
+    "team2": "Sarcoxie",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -20251,6 +20530,15 @@
   },
   {
     "date": "2027-01-05",
+    "team1": "Laquey",
+    "score1": null,
+    "team2": "Spokane",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2027-01-05",
     "team1": "North Point",
     "score1": null,
     "team2": "St. Charles",
@@ -20452,6 +20740,15 @@
     "team1": "Lutheran South",
     "score1": null,
     "team2": "Westminster Christian Academy",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2027-01-05",
+    "team1": "Jamestown",
+    "score1": null,
+    "team2": "Westran",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -23203,6 +23500,15 @@
   },
   {
     "date": "2027-01-11",
+    "team1": "Stoutland",
+    "score1": null,
+    "team2": "Macks Creek",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2027-01-11",
     "team1": "Wellsville-Middletown",
     "score1": null,
     "team2": "Marion County",
@@ -23431,6 +23737,15 @@
     "team1": "Osage",
     "score1": null,
     "team2": "Bolivar",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2027-01-12",
+    "team1": "Warrensburg",
+    "score1": null,
+    "team2": "Boonville",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -41269,15 +41584,6 @@
     "team1": "North Platte",
     "score1": null,
     "team2": "Lawson",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2027-02-12",
-    "team1": "Central (Kansas City)",
-    "score1": null,
-    "team2": "Lee's Summit North",
     "score2": null,
     "forfeit": false,
     "overtime": false
