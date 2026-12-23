@@ -1,30 +1,22 @@
-Boys Basketball data check - Tue, Dec 22
-Ratings updated December 22, 2026 at 02:50 AM
+Boys Basketball data check - Wed, Dec 23
+Ratings updated December 23, 2026 at 02:50 AM
 
-== WAY OFF THE PROJECTION (2 new, 10 reported before)
-2026-12-09  Plattsburg 45-42 Lathrop
-    ratings expected Plattsburg by 21; Plattsburg won by only 3
-    remove: {"date": "2026-12-09", "team1": "Plattsburg", "team2": "Lathrop"}
+== WAY OFF THE PROJECTION (1 new, 12 reported before)
+2026-12-16  Midway 51-20 Crest Ridge
+    ratings expected Crest Ridge by 20; Crest Ridge lost
+    remove: {"date": "2026-12-16", "team1": "Midway", "team2": "Crest Ridge"}
 
-2026-12-11  Lutheran (Kansas City) 54-51 Kingsville
-    ratings expected Lutheran (Kansas City) by 20; Lutheran (Kansas City) won by only 3
-    remove: {"date": "2026-12-11", "team1": "Lutheran (Kansas City)", "team2": "Kingsville"}
+== MISSING SCORES (5 new, 64 reported before)
+2026-12-20  Green City vs Gallatin
 
-== MISSING SCORES (7 new, 60 reported before)
-2026-12-19  Green City vs Gallatin
+2026-12-20  Northwestern (Mendon) with Bosworth vs Kingsville
 
-2026-12-19  Southwest (Livingston County) with Breckenridge vs Gilman City with Tri-County
+2026-12-20  Faith Christian Academy vs North Platte
 
-2026-12-19  Northwestern (Mendon) with Bosworth vs Kingsville
+2026-12-20  Poplar Bluff vs Northwest (Cedar Hill)
 
-2026-12-19  Central (Cape Girardeau) vs Miller Career Academy
-
-2026-12-19  Faith Christian Academy vs North Platte
-
-2026-12-19  Poplar Bluff vs Northwest (Cedar Hill)
-
-2026-12-19  Confluence Prep Academy Charter vs Washington
+2026-12-20  Confluence Prep Academy Charter vs Washington
 
 
-78 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+84 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in boys_basketball_manual_name_overrides.json.

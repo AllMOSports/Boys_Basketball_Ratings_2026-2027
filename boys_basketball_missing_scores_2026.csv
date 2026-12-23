@@ -21,7 +21,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-10,no score,Clayton,,Parkway South,,True
 2026-12-11,no score,DeLaSalle Charter (KC),,Hogan Prep Academy Charter,,True
 2026-12-11,no score,Maplewood-Richmond Hts.,,McKinley Classical Leadership,,True
-2026-12-12,no score,Winona,,"Cotter(Cotter, AR)",,False
 2026-12-12,no score,Couch,,"Pocahantas(pocahantas, AR)",,False
 2026-12-14,no score,Arcadia Valley,,Bismarck,,True
 2026-12-14,no score,Caruthersville,,"Blytheville(Blytheville , AR)",,False
@@ -59,7 +58,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-17,no score,Bronaugh,,Hume,,True
 2026-12-17,no score,La Plata,,Marceline,,True
 2026-12-17,no score,Ft. Zumwalt East,,Parkway South,,True
-2026-12-17,no score,Gilman City with Tri-County,,Polo,,True
 2026-12-18,no score,Advance,,Bloomfield,,True
 2026-12-18,no score,Atlanta,,Brashear,,True
 2026-12-18,no score,Hogan Prep Academy Charter,,Cassville,,True
@@ -84,13 +82,10 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-18,no score,Warrenton,,Wright City,,True
 2026-12-19,no score,Hannibal,,"2026 Rumble On The River @ John Wood CC(Liberty, IL)",,False
 2026-12-19,no score,Grandview,,"Booker T Washington(Blue Valley, KS)",,False
-2026-12-19,no score,Bishop LeBlond,,"Falls City, Sacred Heart(Fall City , NE)",,False
 2026-12-19,no score,Green City,,Gallatin,,True
-2026-12-19,no score,Southwest (Livingston County) with Breckenridge,,Gilman City with Tri-County,,True
 2026-12-19,no score,Ewing Marion Kauffman,,"KC Metro(Kansas City, KS)",,False
 2026-12-19,no score,Northwestern (Mendon) with Bosworth,,Kingsville,,True
 2026-12-19,no score,Couch,,"Mammoyh Spring(Mammoth Spring, AR)",,False
-2026-12-19,no score,Central (Cape Girardeau),,Miller Career Academy,,True
 2026-12-19,no score,Confluence Prep Academy Charter,,"Nashville(Nashville, IL)",,False
 2026-12-19,no score,Faith Christian Academy,,North Platte,,True
 2026-12-19,no score,Poplar Bluff,,Northwest (Cedar Hill),,True
@@ -99,16 +94,27 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-19,no score,Confluence Prep Academy Charter,,Washington,,True
 2026-12-20,no score,Hannibal,,"2026 Rumble On The River @ John Wood CC(Liberty, IL)",,False
 2026-12-20,no score,Grandview,,"Booker T Washington(Blue Valley, KS)",,False
-2026-12-20,no score,Bishop LeBlond,,"Falls City, Sacred Heart(Fall City , NE)",,False
 2026-12-20,no score,Green City,,Gallatin,,True
-2026-12-20,no score,Southwest (Livingston County) with Breckenridge,,Gilman City with Tri-County,,True
 2026-12-20,no score,Ewing Marion Kauffman,,"KC Metro(Kansas City, KS)",,False
 2026-12-20,no score,Northwestern (Mendon) with Bosworth,,Kingsville,,True
 2026-12-20,no score,Couch,,"Mammoyh Spring(Mammoth Spring, AR)",,False
-2026-12-20,no score,Central (Cape Girardeau),,Miller Career Academy,,True
 2026-12-20,no score,Confluence Prep Academy Charter,,"Nashville(Nashville, IL)",,False
 2026-12-20,no score,Faith Christian Academy,,North Platte,,True
 2026-12-20,no score,Poplar Bluff,,Northwest (Cedar Hill),,True
 2026-12-20,no score,Pembroke Hill,,"Shawnee Mission East(Prairie Village, KS)",,False
 2026-12-20,no score,Staley,,"Southmore, Oklahoma(Southmore, OK)",,False
 2026-12-20,no score,Confluence Prep Academy Charter,,Washington,,True
+2026-12-21,no score,"Berryville(Berryville, AR)",,Blue Eye,,False
+2026-12-21,no score,Crest Ridge,,Chillicothe,,True
+2026-12-21,no score,South Shelby,,Clopton,,True
+2026-12-21,no score,Valley Park,,Crystal City,,True
+2026-12-21,no score,Walnut Grove,,Greenfield,,True
+2026-12-21,no score,Gallatin,,Lexington,,True
+2026-12-21,no score,New Heights Christian,,Lincoln College Prep,,True
+2026-12-21,no score,Logan-Rogersville,,"Little Rock Catholic(Little Rock, AR)",,False
+2026-12-21,no score,Fox,,"Lovejoy(Brooklyn, IL)",,False
+2026-12-21,no score,RUSH Sr. Home School,,Russellville,,False
+2026-12-21,no score,Ewing Marion Kauffman,,South Harrison,,True
+2026-12-21,no score,DeKalb,,South Holt with Craig,,True
+2026-12-21,no score,Canton,,"Southeastern(Augusta, IL)",,False
+2026-12-21,no score,Rock Port,,Union Star,,True
