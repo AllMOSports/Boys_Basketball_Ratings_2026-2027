@@ -111,6 +111,46 @@
       "date": "2026-12-04",
       "team1": "Brashear",
       "team2": "Madison"
+    },
+    {
+      "date": "2026-12-09",
+      "team1": "Midway",
+      "team2": "Harrisonville"
+    },
+    {
+      "date": "2026-12-09",
+      "team1": "Harrisonville",
+      "team2": "Midway"
+    },
+    {
+      "date": "2026-12-16",
+      "team1": "Midway",
+      "team2": "Crest Ridge"
+    },
+    {
+      "date": "2026-12-16",
+      "team1": "Crest Ridge",
+      "team2": "Midway"
+    },
+    {
+      "date": "2026-12-18",
+      "team1": "Conway",
+      "team2": "Lincoln College Prep"
+    },
+    {
+      "date": "2026-12-18",
+      "team1": "Lincoln College Prep",
+      "team2": "Conway"
+    },
+    {
+      "date": "2026-12-18",
+      "team1": "Rock Port",
+      "team2": "Osborn"
+    },
+    {
+      "date": "2026-12-18",
+      "team1": "Osborn",
+      "team2": "Rock Port"
     }
   ],
   "score_corrections": [
@@ -199,12 +239,5 @@
       "score2": 36
     }
   ],
-  "date_corrections": [
-    {
-      "date": "2026-12-01",
-      "team1": "Marshall",
-      "team2": "Camdenton",
-      "new_date": "2026-12-02"
-    }
-  ]
+  "date_corrections": []
 }
