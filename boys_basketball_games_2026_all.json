@@ -4664,7 +4664,7 @@
     "overtime": false
   },
   {
-    "date": "2026-12-02",
+    "date": "2026-12-01",
     "team1": "Marshall",
     "team1_classified": true,
     "score1": 55,
@@ -13542,17 +13542,6 @@
   },
   {
     "date": "2026-12-09",
-    "team1": "Midway",
-    "team1_classified": true,
-    "score1": 61,
-    "team2": "Harrisonville",
-    "team2_classified": true,
-    "score2": 30,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-09",
     "team1": "Lift for Life Academy Charter",
     "team1_classified": true,
     "score1": 46,
@@ -20329,17 +20318,6 @@
   },
   {
     "date": "2026-12-16",
-    "team1": "Midway",
-    "team1_classified": true,
-    "score1": 51,
-    "team2": "Crest Ridge",
-    "team2_classified": true,
-    "score2": 20,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-16",
     "team1": "Portageville",
     "team1_classified": true,
     "score1": 53,
@@ -21792,6 +21770,17 @@
   },
   {
     "date": "2026-12-17",
+    "team1": "Linn",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Belle",
+    "team2_classified": true,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-17",
     "team1": "Barstow",
     "team1_classified": true,
     "score1": null,
@@ -22122,6 +22111,17 @@
   },
   {
     "date": "2026-12-18",
+    "team1": "Centralia",
+    "team1_classified": true,
+    "score1": 39,
+    "team2": "Chillicothe",
+    "team2_classified": true,
+    "score2": 46,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-18",
     "team1": "SLUH",
     "team1_classified": true,
     "score1": 48,
@@ -22183,6 +22183,17 @@
     "team2": "Community",
     "team2_classified": true,
     "score2": 44,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-18",
+    "team1": "Vianney",
+    "team1_classified": true,
+    "score1": 60,
+    "team2": "De Smet Jesuit",
+    "team2_classified": true,
+    "score2": 73,
     "forfeit": false,
     "overtime": false
   },
@@ -22716,17 +22727,6 @@
   },
   {
     "date": "2026-12-18",
-    "team1": "Conway",
-    "team1_classified": true,
-    "score1": 51,
-    "team2": "Lincoln College Prep",
-    "team2_classified": true,
-    "score2": 48,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-18",
     "team1": "Windsor",
     "team1_classified": true,
     "score1": 65,
@@ -22964,17 +22964,6 @@
     "team2": "Oak Ridge",
     "team2_classified": true,
     "score2": 49,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-18",
-    "team1": "Rock Port",
-    "team1_classified": true,
-    "score1": 47,
-    "team2": "Osborn",
-    "team2_classified": false,
-    "score2": 9,
     "forfeit": false,
     "overtime": false
   },
@@ -23536,28 +23525,6 @@
     "team2": "Chadwick",
     "team2_classified": true,
     "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-18",
-    "team1": "Centralia",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Chillicothe",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-18",
-    "team1": "Vianney",
-    "team1_classified": true,
-    "score1": 60,
-    "team2": "De Smet Jesuit",
-    "team2_classified": true,
-    "score2": 73,
     "forfeit": false,
     "overtime": false
   },
@@ -24861,6 +24828,17 @@
   },
   {
     "date": "2026-12-21",
+    "team1": "Crest Ridge",
+    "team1_classified": true,
+    "score1": 47,
+    "team2": "Chillicothe",
+    "team2_classified": true,
+    "score2": 55,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
     "team1": "Marionville",
     "team1_classified": true,
     "score1": 36,
@@ -25257,17 +25235,6 @@
   },
   {
     "date": "2026-12-21",
-    "team1": "Crest Ridge",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Chillicothe",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
     "team1": "South Shelby",
     "team1_classified": true,
     "score1": null,
@@ -25488,6 +25455,17 @@
   },
   {
     "date": "2026-12-22",
+    "team1": "Mountain Grove",
+    "team1_classified": true,
+    "score1": 55,
+    "team2": "Eldon",
+    "team2_classified": true,
+    "score2": 46,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-22",
     "team1": "Niangua",
     "team1_classified": true,
     "score1": 64,
@@ -25565,12 +25543,34 @@
   },
   {
     "date": "2026-12-22",
+    "team1": "Leeton",
+    "team1_classified": true,
+    "score1": 43,
+    "team2": "Lone Jack",
+    "team2_classified": true,
+    "score2": 39,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-22",
     "team1": "North Andrew",
     "team1_classified": true,
     "score1": 69,
     "team2": "Maysville",
     "team2_classified": true,
     "score2": 56,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-22",
+    "team1": "East Newton",
+    "team1_classified": true,
+    "score1": 42,
+    "team2": "McAlester(McAlester, OK)",
+    "team2_classified": false,
+    "score2": 37,
     "forfeit": false,
     "overtime": false
   },
@@ -25653,6 +25653,28 @@
   },
   {
     "date": "2026-12-22",
+    "team1": "Pattonsburg",
+    "team1_classified": true,
+    "score1": 83,
+    "team2": "North Nodaway",
+    "team2_classified": true,
+    "score2": 61,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-22",
+    "team1": "Fredericktown",
+    "team1_classified": true,
+    "score1": 64,
+    "team2": "Notre Dame (Cape Girardeau)",
+    "team2_classified": true,
+    "score2": 62,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-22",
     "team1": "Winnetonka",
     "team1_classified": true,
     "score1": 53,
@@ -25703,6 +25725,28 @@
     "team2": "Puxico",
     "team2_classified": true,
     "score2": 52,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-22",
+    "team1": "Purdy",
+    "team1_classified": true,
+    "score1": 54,
+    "team2": "Reeds Spring",
+    "team2_classified": true,
+    "score2": 35,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-22",
+    "team1": "Carthage",
+    "team1_classified": true,
+    "score1": 63,
+    "team2": "Seneca",
+    "team2_classified": true,
+    "score2": 34,
     "forfeit": false,
     "overtime": false
   },
@@ -25807,17 +25851,6 @@
   },
   {
     "date": "2026-12-22",
-    "team1": "Mountain Grove",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Eldon",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-22",
     "team1": "Lighthouse Sr. High",
     "team1_classified": false,
     "score1": null,
@@ -25862,17 +25895,6 @@
   },
   {
     "date": "2026-12-22",
-    "team1": "Leeton",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Lone Jack",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-22",
     "team1": "Normandy Collaborative",
     "team1_classified": true,
     "score1": null,
@@ -25895,43 +25917,10 @@
   },
   {
     "date": "2026-12-22",
-    "team1": "Pattonsburg",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "North Nodaway",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-22",
-    "team1": "Fredericktown",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Notre Dame (Cape Girardeau)",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-22",
     "team1": "Althoff Catholic(Belleville, IL)",
     "team1_classified": false,
     "score1": null,
     "team2": "Oakville",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-22",
-    "team1": "Purdy",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Reeds Spring",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
@@ -25954,17 +25943,6 @@
     "team1_classified": true,
     "score1": null,
     "team2": "Scotland County",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-22",
-    "team1": "Carthage",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Seneca",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
@@ -25996,10 +25974,54 @@
     "date": "2026-12-23",
     "team1": "MICDS",
     "team1_classified": true,
-    "score1": null,
+    "score1": 68,
     "team2": "Duchesne",
     "team2_classified": true,
-    "score2": null,
+    "score2": 40,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-23",
+    "team1": "Glendale",
+    "team1_classified": true,
+    "score1": 84,
+    "team2": "Freeport, IL(Freeport, IL)",
+    "team2_classified": false,
+    "score2": 56,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-23",
+    "team1": "Ladue Horton Watkins",
+    "team1_classified": true,
+    "score1": 66,
+    "team2": "Ft. Zumwalt North",
+    "team2_classified": true,
+    "score2": 49,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-23",
+    "team1": "Fort Osage",
+    "team1_classified": true,
+    "score1": 52,
+    "team2": "Owasso(Owasso, OK)",
+    "team2_classified": false,
+    "score2": 70,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-23",
+    "team1": "Christian Brothers College",
+    "team1_classified": true,
+    "score1": 64,
+    "team2": "Parkway Central",
+    "team2_classified": true,
+    "score2": 52,
     "forfeit": false,
     "overtime": false
   },
@@ -26009,17 +26031,6 @@
     "team1_classified": true,
     "score1": null,
     "team2": "East Newton",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-23",
-    "team1": "Ladue Horton Watkins",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Ft. Zumwalt North",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
@@ -26037,39 +26048,6 @@
     "overtime": false
   },
   {
-    "date": "2026-12-23",
-    "team1": "Fort Osage",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Owasso(Owasso, OK)",
-    "team2_classified": false,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-23",
-    "team1": "Christian Brothers College",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Parkway Central",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-24",
-    "team1": "MICDS",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Duchesne",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
     "date": "2026-12-24",
     "team1": "Pleasant Hill",
     "team1_classified": true,
@@ -26082,54 +26060,10 @@
   },
   {
     "date": "2026-12-24",
-    "team1": "Ladue Horton Watkins",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Ft. Zumwalt North",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-24",
     "team1": "SLUH",
     "team1_classified": true,
     "score1": null,
     "team2": "Hazelwood East",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-24",
-    "team1": "Fort Osage",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Owasso(Owasso, OK)",
-    "team2_classified": false,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-24",
-    "team1": "Christian Brothers College",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Parkway Central",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-25",
-    "team1": "MICDS",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Duchesne",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
@@ -26148,43 +26082,10 @@
   },
   {
     "date": "2026-12-25",
-    "team1": "Ladue Horton Watkins",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Ft. Zumwalt North",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-25",
     "team1": "SLUH",
     "team1_classified": true,
     "score1": null,
     "team2": "Hazelwood East",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-25",
-    "team1": "Fort Osage",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Owasso(Owasso, OK)",
-    "team2_classified": false,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-25",
-    "team1": "Christian Brothers College",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Parkway Central",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
@@ -26295,6 +26196,17 @@
     "team1_classified": true,
     "score1": null,
     "team2": "Chaffee",
+    "team2_classified": true,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-26",
+    "team1": "Mountain Grove",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Crane",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
@@ -26846,6 +26758,17 @@
     "score1": null,
     "team2": "Freeburg(Freeburg, IL)",
     "team2_classified": false,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-28",
+    "team1": "Rockwood Summit",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Ft. Zumwalt North",
+    "team2_classified": true,
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -27461,6 +27384,17 @@
     "team1_classified": true,
     "score1": null,
     "team2": "Marceline",
+    "team2_classified": true,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-29",
+    "team1": "Walnut Grove",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Marionville",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
