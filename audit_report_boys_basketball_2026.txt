@@ -1,30 +1,21 @@
-Boys Basketball data check - Thu, Dec 24
-Ratings updated December 24, 2026 at 02:50 AM
+Boys Basketball data check - Fri, Dec 25
+Ratings updated December 25, 2026 at 02:50 AM
 
-== TWO GAMES ONE DAY (1 new)
-Camdenton has 2 games on 2026-12-01:
-    2026-12-01  Tipton 35-73 Camdenton
-    2026-12-01  Marshall 55-59 Camdenton
+== MISSING SCORES (7 new, 72 reported before)
+2026-12-22  Versailles vs Blair Oaks
 
-== MISSING SCORES (9 new, 68 reported before)
-2026-12-17  Linn vs Belle
+2026-12-22  Kirksville vs Central (St. Joseph)
 
-2026-12-21  South Shelby vs Clopton
+2026-12-22  Worth County vs Crest Ridge
 
-2026-12-21  Valley Park vs Crystal City
+2026-12-22  King City vs Grundy County with Newtown-Harris
 
-2026-12-21  Walnut Grove vs Greenfield
+2026-12-22  Knox County vs Highland
 
-2026-12-21  Gallatin vs Lexington
+2026-12-22  Tina-Avalon with Hale vs Scotland County
 
-2026-12-21  New Heights Christian vs Lincoln College Prep
-
-2026-12-21  Ewing Marion Kauffman vs South Harrison
-
-2026-12-21  DeKalb vs South Holt with Craig
-
-2026-12-21  Rock Port vs Union Star
+2026-12-22  Hardin-Central vs Wellsville-Middletown
 
 
-82 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+87 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in boys_basketball_manual_name_overrides.json.

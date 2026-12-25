@@ -757,15 +757,6 @@
   },
   {
     "date": "2026-11-23",
-    "team1": "Jennings",
-    "score1": 70,
-    "team2": "Alton",
-    "score2": 94,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-11-23",
     "team1": "Paris",
     "score1": 49,
     "team2": "Atlanta",
@@ -16866,51 +16857,6 @@
     "overtime": false
   },
   {
-    "date": "2026-12-20",
-    "team1": "Green City",
-    "score1": null,
-    "team2": "Gallatin",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-20",
-    "team1": "Northwestern (Mendon) with Bosworth",
-    "score1": null,
-    "team2": "Kingsville",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-20",
-    "team1": "Faith Christian Academy",
-    "score1": null,
-    "team2": "North Platte",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-20",
-    "team1": "Poplar Bluff",
-    "score1": null,
-    "team2": "Northwest (Cedar Hill)",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-20",
-    "team1": "Confluence Prep Academy Charter",
-    "score1": null,
-    "team2": "Washington",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
     "date": "2026-12-21",
     "team1": "Exeter",
     "score1": 46,
@@ -17425,6 +17371,15 @@
   },
   {
     "date": "2026-12-22",
+    "team1": "New Heights Christian",
+    "score1": 45,
+    "team2": "Grandview",
+    "score2": 68,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-22",
     "team1": "Kickapoo",
     "score1": 64,
     "team2": "Hillcrest",
@@ -17695,15 +17650,6 @@
   },
   {
     "date": "2026-12-22",
-    "team1": "New Heights Christian",
-    "score1": null,
-    "team2": "Grandview",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-22",
     "team1": "King City",
     "score1": null,
     "team2": "Grundy County with Newtown-Harris",
@@ -17758,6 +17704,15 @@
   },
   {
     "date": "2026-12-23",
+    "team1": "St. Charles",
+    "score1": 37,
+    "team2": "Kirkwood",
+    "score2": 67,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-23",
     "team1": "Christian Brothers College",
     "score1": 64,
     "team2": "Parkway Central",
@@ -17776,42 +17731,6 @@
   },
   {
     "date": "2026-12-23",
-    "team1": "SLUH",
-    "score1": null,
-    "team2": "Hazelwood East",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-24",
-    "team1": "Pleasant Hill",
-    "score1": null,
-    "team2": "East Newton",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-24",
-    "team1": "SLUH",
-    "score1": null,
-    "team2": "Hazelwood East",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-25",
-    "team1": "Pleasant Hill",
-    "score1": null,
-    "team2": "East Newton",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-25",
     "team1": "SLUH",
     "score1": null,
     "team2": "Hazelwood East",
@@ -18028,6 +17947,15 @@
   },
   {
     "date": "2026-12-26",
+    "team1": "Christian Brothers College",
+    "score1": null,
+    "team2": "Kirkwood",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-26",
     "team1": "Woodland",
     "score1": null,
     "team2": "Leopold",
@@ -18238,6 +18166,24 @@
     "team1": "Gateway Science Charter",
     "score1": null,
     "team2": "Affton",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-28",
+    "team1": "Metro",
+    "score1": null,
+    "team2": "Blue Springs",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-28",
+    "team1": "West Nodaway with Nodaway-Holt",
+    "score1": null,
+    "team2": "Cameron",
     "score2": null,
     "forfeit": false,
     "overtime": false

@@ -83,7 +83,6 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-11-21,Pleasant Hope,33,Purdy,60,False,False
 2026-11-21,Highland,56,South Callaway,53,False,False
 2026-11-21,Christian Fellowship Sr.,56,Van-Far,25,False,False
-2026-11-23,Jennings,70,Alton,94,False,False
 2026-11-23,Paris,49,Atlanta,70,False,False
 2026-11-23,Linn,64,Belle,73,False,False
 2026-11-23,Madison,20,Bevier,60,False,False
@@ -1873,11 +1872,6 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-19,Faith Christian Academy,,North Platte,,False,False
 2026-12-19,Poplar Bluff,,Northwest (Cedar Hill),,False,False
 2026-12-19,Confluence Prep Academy Charter,,Washington,,False,False
-2026-12-20,Green City,,Gallatin,,False,False
-2026-12-20,Northwestern (Mendon) with Bosworth,,Kingsville,,False,False
-2026-12-20,Faith Christian Academy,,North Platte,,False,False
-2026-12-20,Poplar Bluff,,Northwest (Cedar Hill),,False,False
-2026-12-20,Confluence Prep Academy Charter,,Washington,,False,False
 2026-12-21,Exeter,46,Ash Grove,69,False,False
 2026-12-21,Hollister,41,Bakersfield,51,False,False
 2026-12-21,Hermann,66,Belle,50,False,False
@@ -1935,6 +1929,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-22,Lincoln,64,Concordia,51,False,False
 2026-12-22,Mountain Grove,55,Eldon,46,False,False
 2026-12-22,Niangua,64,Fair Play,21,False,False
+2026-12-22,New Heights Christian,45,Grandview,68,False,False
 2026-12-22,Kickapoo,64,Hillcrest,71,False,False
 2026-12-22,Climax Springs,63,Iberia,90,False,False
 2026-12-22,Lebanon,51,Joplin,53,False,False
@@ -1965,20 +1960,16 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-22,Versailles,,Blair Oaks,,False,False
 2026-12-22,Kirksville,,Central (St. Joseph),,False,False
 2026-12-22,Worth County,,Crest Ridge,,False,False
-2026-12-22,New Heights Christian,,Grandview,,False,False
 2026-12-22,King City,,Grundy County with Newtown-Harris,,False,False
 2026-12-22,Knox County,,Highland,,False,False
 2026-12-22,Tina-Avalon with Hale,,Scotland County,,False,False
 2026-12-22,Hardin-Central,,Wellsville-Middletown,,False,False
 2026-12-23,MICDS,68,Duchesne,40,False,False
 2026-12-23,Ladue Horton Watkins,66,Ft. Zumwalt North,49,False,False
+2026-12-23,St. Charles,37,Kirkwood,67,False,False
 2026-12-23,Christian Brothers College,64,Parkway Central,52,False,False
 2026-12-23,Pleasant Hill,,East Newton,,False,False
 2026-12-23,SLUH,,Hazelwood East,,False,False
-2026-12-24,Pleasant Hill,,East Newton,,False,False
-2026-12-24,SLUH,,Hazelwood East,,False,False
-2026-12-25,Pleasant Hill,,East Newton,,False,False
-2026-12-25,SLUH,,Hazelwood East,,False,False
 2026-12-26,Clever,,Ava,,False,False
 2026-12-26,Confluence Prep Academy Charter,,Bayless,,False,False
 2026-12-26,Charleston,,Bell City,,False,False
@@ -2002,6 +1993,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-26,Mansfield,,Houston,,False,False
 2026-12-26,Meadow Heights,,Jackson,,False,False
 2026-12-26,West Plains,,Kickapoo,,False,False
+2026-12-26,Christian Brothers College,,Kirkwood,,False,False
 2026-12-26,Woodland,,Leopold,,False,False
 2026-12-26,Plato,,Liberty (Mountain View),,False,False
 2026-12-26,Ellington,,Licking,,False,False
@@ -2026,6 +2018,8 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-27,Barstow,,Raytown South,,False,False
 2026-12-27,Rock Bridge,,Van Horn,,False,False
 2026-12-28,Gateway Science Charter,,Affton,,False,False
+2026-12-28,Metro,,Blue Springs,,False,False
+2026-12-28,West Nodaway with Nodaway-Holt,,Cameron,,False,False
 2026-12-28,Rock Port,,Carrollton,,False,False
 2026-12-28,Fox,,Central (St. Joseph),,False,False
 2026-12-28,Humansville,,Climax Springs,,False,False

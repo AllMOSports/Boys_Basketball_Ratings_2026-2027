@@ -81,7 +81,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-18,no score,Crystal City,,Valley,,True
 2026-12-18,no score,Warrenton,,Wright City,,True
 2026-12-19,no score,Hannibal,,"2026 Rumble On The River @ John Wood CC(Liberty, IL)",,False
-2026-12-19,no score,Grandview,,"Booker T Washington(Blue Valley, KS)",,False
 2026-12-19,no score,Green City,,Gallatin,,True
 2026-12-19,no score,Ewing Marion Kauffman,,"KC Metro(Kansas City, KS)",,False
 2026-12-19,no score,Northwestern (Mendon) with Bosworth,,Kingsville,,True
@@ -92,18 +91,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-19,no score,Pembroke Hill,,"Shawnee Mission East(Prairie Village, KS)",,False
 2026-12-19,no score,Staley,,"Southmore, Oklahoma(Southmore, OK)",,False
 2026-12-19,no score,Confluence Prep Academy Charter,,Washington,,True
-2026-12-20,no score,Hannibal,,"2026 Rumble On The River @ John Wood CC(Liberty, IL)",,False
-2026-12-20,no score,Grandview,,"Booker T Washington(Blue Valley, KS)",,False
-2026-12-20,no score,Green City,,Gallatin,,True
-2026-12-20,no score,Ewing Marion Kauffman,,"KC Metro(Kansas City, KS)",,False
-2026-12-20,no score,Northwestern (Mendon) with Bosworth,,Kingsville,,True
-2026-12-20,no score,Couch,,"Mammoyh Spring(Mammoth Spring, AR)",,False
-2026-12-20,no score,Confluence Prep Academy Charter,,"Nashville(Nashville, IL)",,False
-2026-12-20,no score,Faith Christian Academy,,North Platte,,True
-2026-12-20,no score,Poplar Bluff,,Northwest (Cedar Hill),,True
-2026-12-20,no score,Pembroke Hill,,"Shawnee Mission East(Prairie Village, KS)",,False
-2026-12-20,no score,Staley,,"Southmore, Oklahoma(Southmore, OK)",,False
-2026-12-20,no score,Confluence Prep Academy Charter,,Washington,,True
 2026-12-21,no score,"Berryville(Berryville, AR)",,Blue Eye,,False
 2026-12-21,no score,South Shelby,,Clopton,,True
 2026-12-21,no score,Valley Park,,Crystal City,,True
@@ -111,7 +98,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-21,no score,Gallatin,,Lexington,,True
 2026-12-21,no score,New Heights Christian,,Lincoln College Prep,,True
 2026-12-21,no score,Logan-Rogersville,,"Little Rock Catholic(Little Rock, AR)",,False
-2026-12-21,no score,Fox,,"Lovejoy(Brooklyn, IL)",,False
 2026-12-21,no score,RUSH Sr. Home School,,Russellville,,False
 2026-12-21,no score,Ewing Marion Kauffman,,South Harrison,,True
 2026-12-21,no score,DeKalb,,South Holt with Craig,,True
@@ -122,13 +108,13 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-22,no score,Kirksville,,Central (St. Joseph),,True
 2026-12-22,no score,Worth County,,Crest Ridge,,True
 2026-12-22,no score,Lighthouse Sr. High,,Galena,,False
-2026-12-22,no score,New Heights Christian,,Grandview,,True
 2026-12-22,no score,King City,,Grundy County with Newtown-Harris,,True
 2026-12-22,no score,Knox County,,Highland,,True
 2026-12-22,no score,Normandy Collaborative,,"Lovejoy(Lovejoy, IL)",,False
-2026-12-22,no score,Blue Springs,,"McAlester(McAlester, OK)",,False
 2026-12-22,no score,"Althoff Catholic(Belleville, IL)",,Oakville,,False
 2026-12-22,no score,"Anna-Jonesboro HS(Anna, IL)",,Saxony Lutheran,,False
 2026-12-22,no score,Tina-Avalon with Hale,,Scotland County,,True
 2026-12-22,no score,University Academy Charter,,"St. Thomas Aquinas(Overland Park, KS)",,False
 2026-12-22,no score,Hardin-Central,,Wellsville-Middletown,,True
+2026-12-23,no score,Pleasant Hill,,East Newton,,True
+2026-12-23,no score,SLUH,,Hazelwood East,,True

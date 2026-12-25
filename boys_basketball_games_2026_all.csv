@@ -97,7 +97,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-11-21,Highland,True,56,South Callaway,True,53,False,False
 2026-11-21,Christian Fellowship Sr.,True,56,Van-Far,True,25,False,False
 2026-11-21,Missouri Warriors Basketball HSA,False,71,Walnut Grove,True,70,False,False
-2026-11-23,Jennings,True,70,Alton,True,94,False,False
+2026-11-23,Jennings,True,70,Alton (IL.),False,94,False,False
 2026-11-23,Paris,True,49,Atlanta,True,70,False,False
 2026-11-23,Linn,True,64,Belle,True,73,False,False
 2026-11-23,Madison,True,20,Bevier,True,60,False,False
@@ -2164,6 +2164,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-19,Walnut Grove,True,44,Billings,True,71,False,False
 2026-12-19,Norwood,True,28,Blue Eye,True,65,False,False
 2026-12-19,Blue Springs,True,60,"Blue Valley Northwest(Overland Park, KS)",False,67,False,False
+2026-12-19,Grandview,True,39,"Booker T Washington(Tulsa, KS)",False,61,False,False
 2026-12-19,Seymour,True,75,Bradleyville,True,41,False,False
 2026-12-19,Park Hill South,True,59,"Carl Albert(Carl Albert, OK)",False,81,False,False
 2026-12-19,Tipton,True,48,Cassville,True,46,False,False
@@ -2221,7 +2222,6 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-19,Caruthersville,True,46,"University School of Jackson(Jackson, TN)",False,57,False,False
 2026-12-19,Calvary Lutheran,True,45,Wheatland,True,49,False,False
 2026-12-19,Hannibal,True,,"2026 Rumble On The River @ John Wood CC(Liberty, IL)",False,,False,False
-2026-12-19,Grandview,True,,"Booker T Washington(Blue Valley, KS)",False,,False,False
 2026-12-19,Green City,True,,Gallatin,True,,False,False
 2026-12-19,Ewing Marion Kauffman,True,,"KC Metro(Kansas City, KS)",False,,False,False
 2026-12-19,Northwestern (Mendon) with Bosworth,True,,Kingsville,True,,False,False
@@ -2232,18 +2232,6 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-19,Pembroke Hill,True,,"Shawnee Mission East(Prairie Village, KS)",False,,False,False
 2026-12-19,Staley,True,,"Southmore, Oklahoma(Southmore, OK)",False,,False,False
 2026-12-19,Confluence Prep Academy Charter,True,,Washington,True,,False,False
-2026-12-20,Hannibal,True,,"2026 Rumble On The River @ John Wood CC(Liberty, IL)",False,,False,False
-2026-12-20,Grandview,True,,"Booker T Washington(Blue Valley, KS)",False,,False,False
-2026-12-20,Green City,True,,Gallatin,True,,False,False
-2026-12-20,Ewing Marion Kauffman,True,,"KC Metro(Kansas City, KS)",False,,False,False
-2026-12-20,Northwestern (Mendon) with Bosworth,True,,Kingsville,True,,False,False
-2026-12-20,Couch,True,,"Mammoyh Spring(Mammoth Spring, AR)",False,,False,False
-2026-12-20,Confluence Prep Academy Charter,True,,"Nashville(Nashville, IL)",False,,False,False
-2026-12-20,Faith Christian Academy,True,,North Platte,True,,False,False
-2026-12-20,Poplar Bluff,True,,Northwest (Cedar Hill),True,,False,False
-2026-12-20,Pembroke Hill,True,,"Shawnee Mission East(Prairie Village, KS)",False,,False,False
-2026-12-20,Staley,True,,"Southmore, Oklahoma(Southmore, OK)",False,,False,False
-2026-12-20,Confluence Prep Academy Charter,True,,Washington,True,,False,False
 2026-12-21,Exeter,True,46,Ash Grove,True,69,False,False
 2026-12-21,Hollister,True,41,Bakersfield,True,51,False,False
 2026-12-21,Hermann,True,66,Belle,True,50,False,False
@@ -2274,6 +2262,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-21,Bradleyville,True,62,Lamar,True,56,False,False
 2026-12-21,Lee's Summit West,True,60,Lee's Summit North,True,58,False,False
 2026-12-21,Cuba,True,74,Linn,True,64,False,False
+2026-12-21,Fox,True,56,"Lovejoy(Brooklyn, IL)",False,57,False,False
 2026-12-21,Seymour,True,70,Marion C. Early,True,52,False,False
 2026-12-21,Bowling Green,True,83,Mark Twain,True,28,False,False
 2026-12-21,Forsyth,True,81,Marshfield,True,73,False,False
@@ -2299,7 +2288,6 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-21,Gallatin,True,,Lexington,True,,False,False
 2026-12-21,New Heights Christian,True,,Lincoln College Prep,True,,False,False
 2026-12-21,Logan-Rogersville,True,,"Little Rock Catholic(Little Rock, AR)",False,,False,False
-2026-12-21,Fox,True,,"Lovejoy(Brooklyn, IL)",False,,False,False
 2026-12-21,RUSH Sr. Home School,False,,Russellville,True,,False,False
 2026-12-21,Ewing Marion Kauffman,True,,South Harrison,True,,False,False
 2026-12-21,DeKalb,True,,South Holt with Craig,True,,False,False
@@ -2315,6 +2303,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-22,Lincoln,True,64,Concordia,True,51,False,False
 2026-12-22,Mountain Grove,True,55,Eldon,True,46,False,False
 2026-12-22,Niangua,True,64,Fair Play,True,21,False,False
+2026-12-22,New Heights Christian,True,45,Grandview,True,68,False,False
 2026-12-22,Kickapoo,True,64,Hillcrest,True,71,False,False
 2026-12-22,Climax Springs,True,63,Iberia,True,90,False,False
 2026-12-22,Lebanon,True,51,Joplin,True,53,False,False
@@ -2350,11 +2339,9 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-22,Kirksville,True,,Central (St. Joseph),True,,False,False
 2026-12-22,Worth County,True,,Crest Ridge,True,,False,False
 2026-12-22,Lighthouse Sr. High,False,,Galena,True,,False,False
-2026-12-22,New Heights Christian,True,,Grandview,True,,False,False
 2026-12-22,King City,True,,Grundy County with Newtown-Harris,True,,False,False
 2026-12-22,Knox County,True,,Highland,True,,False,False
 2026-12-22,Normandy Collaborative,True,,"Lovejoy(Lovejoy, IL)",False,,False,False
-2026-12-22,Blue Springs,True,,"McAlester(McAlester, OK)",False,,False,False
 2026-12-22,"Althoff Catholic(Belleville, IL)",False,,Oakville,True,,False,False
 2026-12-22,"Anna-Jonesboro HS(Anna, IL)",False,,Saxony Lutheran,True,,False,False
 2026-12-22,Tina-Avalon with Hale,True,,Scotland County,True,,False,False
@@ -2363,14 +2350,11 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-23,MICDS,True,68,Duchesne,True,40,False,False
 2026-12-23,Glendale,True,84,"Freeport, IL(Freeport, IL)",False,56,False,False
 2026-12-23,Ladue Horton Watkins,True,66,Ft. Zumwalt North,True,49,False,False
+2026-12-23,St. Charles,True,37,Kirkwood,True,67,False,False
 2026-12-23,Fort Osage,True,52,"Owasso(Owasso, OK)",False,70,False,False
 2026-12-23,Christian Brothers College,True,64,Parkway Central,True,52,False,False
 2026-12-23,Pleasant Hill,True,,East Newton,True,,False,False
 2026-12-23,SLUH,True,,Hazelwood East,True,,False,False
-2026-12-24,Pleasant Hill,True,,East Newton,True,,False,False
-2026-12-24,SLUH,True,,Hazelwood East,True,,False,False
-2026-12-25,Pleasant Hill,True,,East Newton,True,,False,False
-2026-12-25,SLUH,True,,Hazelwood East,True,,False,False
 2026-12-26,Clever,True,,Ava,True,,False,False
 2026-12-26,Confluence Prep Academy Charter,True,,Bayless,True,,False,False
 2026-12-26,Charleston,True,,Bell City,True,,False,False
@@ -2395,6 +2379,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-26,Mansfield,True,,Houston,True,,False,False
 2026-12-26,Meadow Heights,True,,Jackson,True,,False,False
 2026-12-26,West Plains,True,,Kickapoo,True,,False,False
+2026-12-26,Christian Brothers College,True,,Kirkwood,True,,False,False
 2026-12-26,Woodland,True,,Leopold,True,,False,False
 2026-12-26,Plato,True,,Liberty (Mountain View),True,,False,False
 2026-12-26,Ellington,True,,Licking,True,,False,False
@@ -2420,6 +2405,8 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-27,Rock Bridge,True,,Van Horn,True,,False,False
 2026-12-28,Gateway Science Charter,True,,Affton,True,,False,False
 2026-12-28,Rockhurst,True,,"Bellarmine Prep(Tacoma, WA)",False,,False,False
+2026-12-28,Metro,True,,Blue Springs,True,,False,False
+2026-12-28,West Nodaway with Nodaway-Holt,True,,Cameron,True,,False,False
 2026-12-28,Rock Port,True,,Carrollton,True,,False,False
 2026-12-28,Fox,True,,Central (St. Joseph),True,,False,False
 2026-12-28,Humansville,True,,Climax Springs,True,,False,False

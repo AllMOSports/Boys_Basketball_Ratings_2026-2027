@@ -1082,8 +1082,8 @@
     "team1": "Jennings",
     "team1_classified": true,
     "score1": 70,
-    "team2": "Alton",
-    "team2_classified": true,
+    "team2": "Alton (IL.)",
+    "team2_classified": false,
     "score2": 94,
     "forfeit": false,
     "overtime": false
@@ -23816,6 +23816,17 @@
   },
   {
     "date": "2026-12-19",
+    "team1": "Grandview",
+    "team1_classified": true,
+    "score1": 39,
+    "team2": "Booker T Washington(Tulsa, KS)",
+    "team2_classified": false,
+    "score2": 61,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-19",
     "team1": "Seymour",
     "team1_classified": true,
     "score1": 75,
@@ -24443,17 +24454,6 @@
   },
   {
     "date": "2026-12-19",
-    "team1": "Grandview",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Booker T Washington(Blue Valley, KS)",
-    "team2_classified": false,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-19",
     "team1": "Green City",
     "team1_classified": true,
     "score1": null,
@@ -24553,138 +24553,6 @@
   },
   {
     "date": "2026-12-19",
-    "team1": "Confluence Prep Academy Charter",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Washington",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-20",
-    "team1": "Hannibal",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "2026 Rumble On The River @ John Wood CC(Liberty, IL)",
-    "team2_classified": false,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-20",
-    "team1": "Grandview",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Booker T Washington(Blue Valley, KS)",
-    "team2_classified": false,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-20",
-    "team1": "Green City",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Gallatin",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-20",
-    "team1": "Ewing Marion Kauffman",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "KC Metro(Kansas City, KS)",
-    "team2_classified": false,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-20",
-    "team1": "Northwestern (Mendon) with Bosworth",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Kingsville",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-20",
-    "team1": "Couch",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Mammoyh Spring(Mammoth Spring, AR)",
-    "team2_classified": false,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-20",
-    "team1": "Confluence Prep Academy Charter",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Nashville(Nashville, IL)",
-    "team2_classified": false,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-20",
-    "team1": "Faith Christian Academy",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "North Platte",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-20",
-    "team1": "Poplar Bluff",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Northwest (Cedar Hill)",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-20",
-    "team1": "Pembroke Hill",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Shawnee Mission East(Prairie Village, KS)",
-    "team2_classified": false,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-20",
-    "team1": "Staley",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Southmore, Oklahoma(Southmore, OK)",
-    "team2_classified": false,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-20",
     "team1": "Confluence Prep Academy Charter",
     "team1_classified": true,
     "score1": null,
@@ -25026,6 +24894,17 @@
   },
   {
     "date": "2026-12-21",
+    "team1": "Fox",
+    "team1_classified": true,
+    "score1": 56,
+    "team2": "Lovejoy(Brooklyn, IL)",
+    "team2_classified": false,
+    "score2": 57,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
     "team1": "Seymour",
     "team1_classified": true,
     "score1": 70,
@@ -25301,17 +25180,6 @@
   },
   {
     "date": "2026-12-21",
-    "team1": "Fox",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Lovejoy(Brooklyn, IL)",
-    "team2_classified": false,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
     "team1": "RUSH Sr. Home School",
     "team1_classified": false,
     "score1": null,
@@ -25472,6 +25340,17 @@
     "team2": "Fair Play",
     "team2_classified": true,
     "score2": 21,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-22",
+    "team1": "New Heights Christian",
+    "team1_classified": true,
+    "score1": 45,
+    "team2": "Grandview",
+    "team2_classified": true,
+    "score2": 68,
     "forfeit": false,
     "overtime": false
   },
@@ -25862,17 +25741,6 @@
   },
   {
     "date": "2026-12-22",
-    "team1": "New Heights Christian",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Grandview",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-22",
     "team1": "King City",
     "team1_classified": true,
     "score1": null,
@@ -25899,17 +25767,6 @@
     "team1_classified": true,
     "score1": null,
     "team2": "Lovejoy(Lovejoy, IL)",
-    "team2_classified": false,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-22",
-    "team1": "Blue Springs",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "McAlester(McAlester, OK)",
     "team2_classified": false,
     "score2": null,
     "forfeit": false,
@@ -26005,6 +25862,17 @@
   },
   {
     "date": "2026-12-23",
+    "team1": "St. Charles",
+    "team1_classified": true,
+    "score1": 37,
+    "team2": "Kirkwood",
+    "team2_classified": true,
+    "score2": 67,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-23",
     "team1": "Fort Osage",
     "team1_classified": true,
     "score1": 52,
@@ -26038,50 +25906,6 @@
   },
   {
     "date": "2026-12-23",
-    "team1": "SLUH",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Hazelwood East",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-24",
-    "team1": "Pleasant Hill",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "East Newton",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-24",
-    "team1": "SLUH",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Hazelwood East",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-25",
-    "team1": "Pleasant Hill",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "East Newton",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-25",
     "team1": "SLUH",
     "team1_classified": true,
     "score1": null,
@@ -26350,6 +26174,17 @@
     "team1_classified": true,
     "score1": null,
     "team2": "Kickapoo",
+    "team2_classified": true,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-26",
+    "team1": "Christian Brothers College",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Kirkwood",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
@@ -26626,6 +26461,28 @@
     "score1": null,
     "team2": "Bellarmine Prep(Tacoma, WA)",
     "team2_classified": false,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-28",
+    "team1": "Metro",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Blue Springs",
+    "team2_classified": true,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-28",
+    "team1": "West Nodaway with Nodaway-Holt",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Cameron",
+    "team2_classified": true,
     "score2": null,
     "forfeit": false,
     "overtime": false
