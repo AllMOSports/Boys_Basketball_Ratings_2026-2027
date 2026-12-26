@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 25, 2026 at 02:50 AM",
+  "last_updated": "December 26, 2026 at 02:50 AM",
   "league_average": 54.91,
   "teams": [
     {
@@ -187,7 +187,7 @@
       "sos_rank": 86,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 11,
+      "prev_rank": 10,
       "prev_class_rank": 4,
       "prev_week_rank": 9,
       "prev_week_class_rank": 4
@@ -206,7 +206,7 @@
       "sos_rank": 20,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 12,
+      "prev_rank": 11,
       "prev_class_rank": 6,
       "prev_week_rank": 10,
       "prev_week_class_rank": 6
@@ -225,7 +225,7 @@
       "sos_rank": 34,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 13,
+      "prev_rank": 12,
       "prev_class_rank": 7,
       "prev_week_rank": 12,
       "prev_week_class_rank": 7
@@ -244,7 +244,7 @@
       "sos_rank": null,
       "games": 0,
       "current_weight": 0.0,
-      "prev_rank": 10,
+      "prev_rank": 13,
       "prev_class_rank": 2,
       "prev_week_rank": 11,
       "prev_week_class_rank": 1
@@ -358,7 +358,7 @@
       "sos_rank": 35,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 20,
+      "prev_rank": 19,
       "prev_class_rank": 7,
       "prev_week_rank": 20,
       "prev_week_class_rank": 8
@@ -377,7 +377,7 @@
       "sos_rank": 7,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 19,
+      "prev_rank": 20,
       "prev_class_rank": 11,
       "prev_week_rank": 24,
       "prev_week_class_rank": 13
@@ -510,7 +510,7 @@
       "sos_rank": 54,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 28,
+      "prev_rank": 27,
       "prev_class_rank": 15,
       "prev_week_rank": 26,
       "prev_week_class_rank": 14
@@ -529,7 +529,7 @@
       "sos_rank": 219,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 27,
+      "prev_rank": 28,
       "prev_class_rank": 1,
       "prev_week_rank": 34,
       "prev_week_class_rank": 1
@@ -548,7 +548,7 @@
       "sos_rank": 57,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 30,
+      "prev_rank": 29,
       "prev_class_rank": 16,
       "prev_week_rank": 30,
       "prev_week_class_rank": 17
@@ -567,7 +567,7 @@
       "sos_rank": 114,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 29,
+      "prev_rank": 30,
       "prev_class_rank": 4,
       "prev_week_rank": 27,
       "prev_week_class_rank": 4
@@ -586,8 +586,8 @@
       "sos_rank": 42,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 32,
-      "prev_class_rank": 18,
+      "prev_rank": 31,
+      "prev_class_rank": 17,
       "prev_week_rank": 35,
       "prev_week_class_rank": 20
     },
@@ -605,8 +605,8 @@
       "sos_rank": 102,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 33,
-      "prev_class_rank": 19,
+      "prev_rank": 32,
+      "prev_class_rank": 18,
       "prev_week_rank": 28,
       "prev_week_class_rank": 15
     },
@@ -624,8 +624,8 @@
       "sos_rank": 64,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 31,
-      "prev_class_rank": 17,
+      "prev_rank": 33,
+      "prev_class_rank": 19,
       "prev_week_rank": 29,
       "prev_week_class_rank": 16
     },
@@ -643,7 +643,7 @@
       "sos_rank": 72,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 35,
+      "prev_rank": 34,
       "prev_class_rank": 10,
       "prev_week_rank": 32,
       "prev_week_class_rank": 10
@@ -662,7 +662,7 @@
       "sos_rank": 3,
       "games": 2,
       "current_weight": 0.25,
-      "prev_rank": 34,
+      "prev_rank": 35,
       "prev_class_rank": 20,
       "prev_week_rank": 31,
       "prev_week_class_rank": 18
@@ -700,7 +700,7 @@
       "sos_rank": 32,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 38,
+      "prev_rank": 37,
       "prev_class_rank": 21,
       "prev_week_rank": 38,
       "prev_week_class_rank": 22
@@ -719,7 +719,7 @@
       "sos_rank": 65,
       "games": 3,
       "current_weight": 0.375,
-      "prev_rank": 37,
+      "prev_rank": 38,
       "prev_class_rank": 12,
       "prev_week_rank": 36,
       "prev_week_class_rank": 11
@@ -757,8 +757,8 @@
       "sos_rank": 16,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 41,
-      "prev_class_rank": 24,
+      "prev_rank": 40,
+      "prev_class_rank": 23,
       "prev_week_rank": 40,
       "prev_week_class_rank": 24
     },
@@ -776,8 +776,8 @@
       "sos_rank": 59,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 40,
-      "prev_class_rank": 23,
+      "prev_rank": 41,
+      "prev_class_rank": 24,
       "prev_week_rank": 39,
       "prev_week_class_rank": 23
     },
@@ -871,8 +871,8 @@
       "sos_rank": 40,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 51,
-      "prev_class_rank": 31,
+      "prev_rank": 46,
+      "prev_class_rank": 27,
       "prev_week_rank": 47,
       "prev_week_class_rank": 29
     },
@@ -890,8 +890,8 @@
       "sos_rank": 27,
       "games": 2,
       "current_weight": 0.25,
-      "prev_rank": 46,
-      "prev_class_rank": 27,
+      "prev_rank": 47,
+      "prev_class_rank": 28,
       "prev_week_rank": 44,
       "prev_week_class_rank": 27
     },
@@ -909,7 +909,7 @@
       "sos_rank": 196,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 47,
+      "prev_rank": 48,
       "prev_class_rank": 1,
       "prev_week_rank": 45,
       "prev_week_class_rank": 1
@@ -928,8 +928,8 @@
       "sos_rank": 43,
       "games": 3,
       "current_weight": 0.375,
-      "prev_rank": 48,
-      "prev_class_rank": 28,
+      "prev_rank": 49,
+      "prev_class_rank": 29,
       "prev_week_rank": 46,
       "prev_week_class_rank": 28
     },
@@ -966,8 +966,8 @@
       "sos_rank": 47,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 49,
-      "prev_class_rank": 29,
+      "prev_rank": 51,
+      "prev_class_rank": 31,
       "prev_week_rank": 51,
       "prev_week_class_rank": 32
     },
@@ -985,7 +985,7 @@
       "sos_rank": 6,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 53,
+      "prev_rank": 52,
       "prev_class_rank": 32,
       "prev_week_rank": 49,
       "prev_week_class_rank": 30
@@ -1004,7 +1004,7 @@
       "sos_rank": 113,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 55,
+      "prev_rank": 53,
       "prev_class_rank": 6,
       "prev_week_rank": 53,
       "prev_week_class_rank": 6
@@ -1042,7 +1042,7 @@
       "sos_rank": 132,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 52,
+      "prev_rank": 55,
       "prev_class_rank": 14,
       "prev_week_rank": 63,
       "prev_week_class_rank": 15
@@ -1080,7 +1080,7 @@
       "sos_rank": 60,
       "games": 3,
       "current_weight": 0.375,
-      "prev_rank": 59,
+      "prev_rank": 57,
       "prev_class_rank": 15,
       "prev_week_rank": 61,
       "prev_week_class_rank": 14
@@ -1118,7 +1118,7 @@
       "sos_rank": 308,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 57,
+      "prev_rank": 59,
       "prev_class_rank": 1,
       "prev_week_rank": 56,
       "prev_week_class_rank": 1
@@ -1137,7 +1137,7 @@
       "sos_rank": 36,
       "games": 3,
       "current_weight": 0.375,
-      "prev_rank": 61,
+      "prev_rank": 60,
       "prev_class_rank": 35,
       "prev_week_rank": 59,
       "prev_week_class_rank": 35
@@ -1156,7 +1156,7 @@
       "sos_rank": 263,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 60,
+      "prev_rank": 61,
       "prev_class_rank": 3,
       "prev_week_rank": 57,
       "prev_week_class_rank": 2
@@ -1175,8 +1175,8 @@
       "sos_rank": 155,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 70,
-      "prev_class_rank": 10,
+      "prev_rank": 62,
+      "prev_class_rank": 7,
       "prev_week_rank": 72,
       "prev_week_class_rank": 10
     },
@@ -1194,8 +1194,8 @@
       "sos_rank": 21,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 62,
-      "prev_class_rank": 7,
+      "prev_rank": 63,
+      "prev_class_rank": 8,
       "prev_week_rank": 67,
       "prev_week_class_rank": 8
     },
@@ -1213,7 +1213,7 @@
       "sos_rank": 55,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 69,
+      "prev_rank": 64,
       "prev_class_rank": 9,
       "prev_week_rank": 70,
       "prev_week_class_rank": 9
@@ -1251,8 +1251,8 @@
       "sos_rank": 158,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 63,
-      "prev_class_rank": 8,
+      "prev_rank": 66,
+      "prev_class_rank": 10,
       "prev_week_rank": 64,
       "prev_week_class_rank": 7
     },
@@ -1270,7 +1270,7 @@
       "sos_rank": 473,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 66,
+      "prev_rank": 67,
       "prev_class_rank": 2,
       "prev_week_rank": 60,
       "prev_week_class_rank": 2
@@ -1308,7 +1308,7 @@
       "sos_rank": 18,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 73,
+      "prev_rank": 69,
       "prev_class_rank": 37,
       "prev_week_rank": 69,
       "prev_week_class_rank": 36
@@ -1327,8 +1327,8 @@
       "sos_rank": 174,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 82,
-      "prev_class_rank": 14,
+      "prev_rank": 70,
+      "prev_class_rank": 11,
       "prev_week_rank": 75,
       "prev_week_class_rank": 12
     },
@@ -1346,8 +1346,8 @@
       "sos_rank": 144,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 67,
-      "prev_class_rank": 3,
+      "prev_rank": 71,
+      "prev_class_rank": 2,
       "prev_week_rank": 71,
       "prev_week_class_rank": 4
     },
@@ -1365,8 +1365,8 @@
       "sos_rank": 50,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 90,
-      "prev_class_rank": 22,
+      "prev_rank": 72,
+      "prev_class_rank": 17,
       "prev_week_rank": 95,
       "prev_week_class_rank": 21
     },
@@ -1384,7 +1384,7 @@
       "sos_rank": 12,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 75,
+      "prev_rank": 73,
       "prev_class_rank": 38,
       "prev_week_rank": 84,
       "prev_week_class_rank": 38
@@ -1404,7 +1404,7 @@
       "games": 5,
       "current_weight": 0.625,
       "prev_rank": 74,
-      "prev_class_rank": 17,
+      "prev_class_rank": 18,
       "prev_week_rank": 113,
       "prev_week_class_rank": 26
     },
@@ -1422,8 +1422,8 @@
       "sos_rank": 179,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 71,
-      "prev_class_rank": 4,
+      "prev_rank": 75,
+      "prev_class_rank": 3,
       "prev_week_rank": 68,
       "prev_week_class_rank": 3
     },
@@ -1441,8 +1441,8 @@
       "sos_rank": 367,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 64,
-      "prev_class_rank": 2,
+      "prev_rank": 76,
+      "prev_class_rank": 4,
       "prev_week_rank": 62,
       "prev_week_class_rank": 2
     },
@@ -1460,8 +1460,8 @@
       "sos_rank": 95,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 84,
-      "prev_class_rank": 5,
+      "prev_rank": 77,
+      "prev_class_rank": 4,
       "prev_week_rank": 81,
       "prev_week_class_rank": 7
     },
@@ -1498,8 +1498,8 @@
       "sos_rank": 81,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 76,
-      "prev_class_rank": 18,
+      "prev_rank": 79,
+      "prev_class_rank": 20,
       "prev_week_rank": 76,
       "prev_week_class_rank": 17
     },
@@ -1517,8 +1517,8 @@
       "sos_rank": 101,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 81,
-      "prev_class_rank": 13,
+      "prev_rank": 80,
+      "prev_class_rank": 12,
       "prev_week_rank": 97,
       "prev_week_class_rank": 17
     },
@@ -1536,8 +1536,8 @@
       "sos_rank": 183,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 72,
-      "prev_class_rank": 4,
+      "prev_rank": 81,
+      "prev_class_rank": 5,
       "prev_week_rank": 66,
       "prev_week_class_rank": 4
     },
@@ -1555,8 +1555,8 @@
       "sos_rank": 123,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 83,
-      "prev_class_rank": 20,
+      "prev_rank": 82,
+      "prev_class_rank": 21,
       "prev_week_rank": 79,
       "prev_week_class_rank": 18
     },
@@ -1574,7 +1574,7 @@
       "sos_rank": 31,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 79,
+      "prev_rank": 83,
       "prev_class_rank": 39,
       "prev_week_rank": 85,
       "prev_week_class_rank": 39
@@ -1593,8 +1593,8 @@
       "sos_rank": 107,
       "games": 3,
       "current_weight": 0.375,
-      "prev_rank": 80,
-      "prev_class_rank": 12,
+      "prev_rank": 84,
+      "prev_class_rank": 13,
       "prev_week_rank": 82,
       "prev_week_class_rank": 13
     },
@@ -1613,7 +1613,7 @@
       "games": 8,
       "current_weight": 1.0,
       "prev_rank": 85,
-      "prev_class_rank": 21,
+      "prev_class_rank": 22,
       "prev_week_rank": 87,
       "prev_week_class_rank": 19
     },
@@ -1631,8 +1631,8 @@
       "sos_rank": 194,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 77,
-      "prev_class_rank": 11,
+      "prev_rank": 86,
+      "prev_class_rank": 14,
       "prev_week_rank": 74,
       "prev_week_class_rank": 11
     },
@@ -1669,7 +1669,7 @@
       "sos_rank": 191,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 86,
+      "prev_rank": 88,
       "prev_class_rank": 6,
       "prev_week_rank": 77,
       "prev_week_class_rank": 5
@@ -1688,7 +1688,7 @@
       "sos_rank": 99,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 88,
+      "prev_rank": 89,
       "prev_class_rank": 41,
       "prev_week_rank": 90,
       "prev_week_class_rank": 41
@@ -1707,7 +1707,7 @@
       "sos_rank": 96,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 91,
+      "prev_rank": 90,
       "prev_class_rank": 23,
       "prev_week_rank": 108,
       "prev_week_class_rank": 24
@@ -1726,7 +1726,7 @@
       "sos_rank": 245,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 89,
+      "prev_rank": 91,
       "prev_class_rank": 7,
       "prev_week_rank": 80,
       "prev_week_class_rank": 6
@@ -1764,7 +1764,7 @@
       "sos_rank": 254,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 95,
+      "prev_rank": 93,
       "prev_class_rank": 42,
       "prev_week_rank": 88,
       "prev_week_class_rank": 40
@@ -1802,7 +1802,7 @@
       "sos_rank": 243,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 93,
+      "prev_rank": 95,
       "prev_class_rank": 5,
       "prev_week_rank": 78,
       "prev_week_class_rank": 5
@@ -1821,7 +1821,7 @@
       "sos_rank": 186,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 97,
+      "prev_rank": 96,
       "prev_class_rank": 43,
       "prev_week_rank": 96,
       "prev_week_class_rank": 43
@@ -1840,7 +1840,7 @@
       "sos_rank": 139,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 100,
+      "prev_rank": 97,
       "prev_class_rank": 44,
       "prev_week_rank": 100,
       "prev_week_class_rank": 44
@@ -1859,8 +1859,8 @@
       "sos_rank": 22,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 105,
-      "prev_class_rank": 18,
+      "prev_rank": 98,
+      "prev_class_rank": 17,
       "prev_week_rank": 104,
       "prev_week_class_rank": 19
     },
@@ -1878,7 +1878,7 @@
       "sos_rank": 153,
       "games": 3,
       "current_weight": 0.375,
-      "prev_rank": 96,
+      "prev_rank": 99,
       "prev_class_rank": 8,
       "prev_week_rank": 89,
       "prev_week_class_rank": 8
@@ -1897,7 +1897,7 @@
       "sos_rank": 105,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 107,
+      "prev_rank": 100,
       "prev_class_rank": 45,
       "prev_week_rank": 107,
       "prev_week_class_rank": 45
@@ -1916,7 +1916,7 @@
       "sos_rank": 45,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 104,
+      "prev_rank": 101,
       "prev_class_rank": 24,
       "prev_week_rank": 123,
       "prev_week_class_rank": 31
@@ -1935,8 +1935,8 @@
       "sos_rank": 226,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 101,
-      "prev_class_rank": 7,
+      "prev_rank": 102,
+      "prev_class_rank": 6,
       "prev_week_rank": 101,
       "prev_week_class_rank": 7
     },
@@ -1954,7 +1954,7 @@
       "sos_rank": 106,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 106,
+      "prev_rank": 103,
       "prev_class_rank": 25,
       "prev_week_rank": 99,
       "prev_week_class_rank": 22
@@ -1973,7 +1973,7 @@
       "sos_rank": 121,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 98,
+      "prev_rank": 104,
       "prev_class_rank": 9,
       "prev_week_rank": 92,
       "prev_week_class_rank": 9
@@ -1992,7 +1992,7 @@
       "sos_rank": 38,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 108,
+      "prev_rank": 105,
       "prev_class_rank": 26,
       "prev_week_rank": 115,
       "prev_week_class_rank": 27
@@ -2011,8 +2011,8 @@
       "sos_rank": 208,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 102,
-      "prev_class_rank": 8,
+      "prev_rank": 106,
+      "prev_class_rank": 7,
       "prev_week_rank": 103,
       "prev_week_class_rank": 8
     },
@@ -2030,8 +2030,8 @@
       "sos_rank": 100,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 103,
-      "prev_class_rank": 17,
+      "prev_rank": 107,
+      "prev_class_rank": 18,
       "prev_week_rank": 94,
       "prev_week_class_rank": 16
     },
@@ -2049,7 +2049,7 @@
       "sos_rank": 2,
       "games": 3,
       "current_weight": 0.375,
-      "prev_rank": 109,
+      "prev_rank": 108,
       "prev_class_rank": 27,
       "prev_week_rank": 105,
       "prev_week_class_rank": 23
@@ -2068,7 +2068,7 @@
       "sos_rank": 94,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 110,
+      "prev_rank": 109,
       "prev_class_rank": 19,
       "prev_week_rank": 106,
       "prev_week_class_rank": 20
@@ -2087,7 +2087,7 @@
       "sos_rank": 406,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 111,
+      "prev_rank": 110,
       "prev_class_rank": 10,
       "prev_week_rank": 149,
       "prev_week_class_rank": 15
@@ -2106,7 +2106,7 @@
       "sos_rank": 362,
       "games": 2,
       "current_weight": 0.25,
-      "prev_rank": 112,
+      "prev_rank": 111,
       "prev_class_rank": 28,
       "prev_week_rank": 112,
       "prev_week_class_rank": 25
@@ -2125,7 +2125,7 @@
       "sos_rank": 93,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 114,
+      "prev_rank": 112,
       "prev_class_rank": 29,
       "prev_week_rank": 117,
       "prev_week_class_rank": 28
@@ -2145,7 +2145,7 @@
       "games": 2,
       "current_weight": 0.25,
       "prev_rank": 113,
-      "prev_class_rank": 9,
+      "prev_class_rank": 8,
       "prev_week_rank": 111,
       "prev_week_class_rank": 10
     },
@@ -2163,7 +2163,7 @@
       "sos_rank": 173,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 115,
+      "prev_rank": 114,
       "prev_class_rank": 20,
       "prev_week_rank": 116,
       "prev_week_class_rank": 23
@@ -2182,7 +2182,7 @@
       "sos_rank": 80,
       "games": 3,
       "current_weight": 0.375,
-      "prev_rank": 116,
+      "prev_rank": 115,
       "prev_class_rank": 21,
       "prev_week_rank": 124,
       "prev_week_class_rank": 26
@@ -2201,8 +2201,8 @@
       "sos_rank": 382,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 117,
-      "prev_class_rank": 10,
+      "prev_rank": 116,
+      "prev_class_rank": 9,
       "prev_week_rank": 98,
       "prev_week_class_rank": 6
     },
@@ -2220,7 +2220,7 @@
       "sos_rank": 279,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 118,
+      "prev_rank": 117,
       "prev_class_rank": 22,
       "prev_week_rank": 114,
       "prev_week_class_rank": 22
@@ -2239,7 +2239,7 @@
       "sos_rank": 84,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 122,
+      "prev_rank": 118,
       "prev_class_rank": 30,
       "prev_week_rank": 122,
       "prev_week_class_rank": 30
@@ -2277,8 +2277,8 @@
       "sos_rank": 56,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 126,
-      "prev_class_rank": 33,
+      "prev_rank": 120,
+      "prev_class_rank": 31,
       "prev_week_rank": 136,
       "prev_week_class_rank": 33
     },
@@ -2296,7 +2296,7 @@
       "sos_rank": 73,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 123,
+      "prev_rank": 121,
       "prev_class_rank": 46,
       "prev_week_rank": 120,
       "prev_week_class_rank": 46
@@ -2315,7 +2315,7 @@
       "sos_rank": 74,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 125,
+      "prev_rank": 122,
       "prev_class_rank": 32,
       "prev_week_rank": 128,
       "prev_week_class_rank": 32
@@ -2334,8 +2334,8 @@
       "sos_rank": 109,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 124,
-      "prev_class_rank": 31,
+      "prev_rank": 123,
+      "prev_class_rank": 33,
       "prev_week_rank": 119,
       "prev_week_class_rank": 29
     },
@@ -2353,7 +2353,7 @@
       "sos_rank": 88,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 130,
+      "prev_rank": 124,
       "prev_class_rank": 47,
       "prev_week_rank": 165,
       "prev_week_class_rank": 53
@@ -2372,8 +2372,8 @@
       "sos_rank": 159,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 127,
-      "prev_class_rank": 25,
+      "prev_rank": 125,
+      "prev_class_rank": 24,
       "prev_week_rank": 110,
       "prev_week_class_rank": 21
     },
@@ -2391,7 +2391,7 @@
       "sos_rank": 412,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 121,
+      "prev_rank": 126,
       "prev_class_rank": 3,
       "prev_week_rank": 143,
       "prev_week_class_rank": 3
@@ -2410,8 +2410,8 @@
       "sos_rank": 29,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 166,
-      "prev_class_rank": 36,
+      "prev_rank": 127,
+      "prev_class_rank": 25,
       "prev_week_rank": 158,
       "prev_week_class_rank": 35
     },
@@ -2429,8 +2429,8 @@
       "sos_rank": 164,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 120,
-      "prev_class_rank": 24,
+      "prev_rank": 128,
+      "prev_class_rank": 26,
       "prev_week_rank": 121,
       "prev_week_class_rank": 25
     },
@@ -2448,8 +2448,8 @@
       "sos_rank": 275,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 133,
-      "prev_class_rank": 12,
+      "prev_rank": 129,
+      "prev_class_rank": 11,
       "prev_week_rank": 127,
       "prev_week_class_rank": 11
     },
@@ -2467,7 +2467,7 @@
       "sos_rank": 167,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 131,
+      "prev_rank": 130,
       "prev_class_rank": 48,
       "prev_week_rank": 130,
       "prev_week_class_rank": 48
@@ -2486,8 +2486,8 @@
       "sos_rank": 390,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 129,
-      "prev_class_rank": 11,
+      "prev_rank": 131,
+      "prev_class_rank": 12,
       "prev_week_rank": 126,
       "prev_week_class_rank": 10
     },
@@ -2505,8 +2505,8 @@
       "sos_rank": 133,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 128,
-      "prev_class_rank": 26,
+      "prev_rank": 132,
+      "prev_class_rank": 27,
       "prev_week_rank": 102,
       "prev_week_class_rank": 18
     },
@@ -2524,7 +2524,7 @@
       "sos_rank": 146,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 134,
+      "prev_rank": 133,
       "prev_class_rank": 49,
       "prev_week_rank": 133,
       "prev_week_class_rank": 49
@@ -2543,7 +2543,7 @@
       "sos_rank": 180,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 132,
+      "prev_rank": 134,
       "prev_class_rank": 4,
       "prev_week_rank": 153,
       "prev_week_class_rank": 4
@@ -2562,7 +2562,7 @@
       "sos_rank": 125,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 139,
+      "prev_rank": 135,
       "prev_class_rank": 50,
       "prev_week_rank": 146,
       "prev_week_class_rank": 50
@@ -2581,8 +2581,8 @@
       "sos_rank": 169,
       "games": 11,
       "current_weight": 1.0,
-      "prev_rank": 138,
-      "prev_class_rank": 30,
+      "prev_rank": 136,
+      "prev_class_rank": 28,
       "prev_week_rank": 129,
       "prev_week_class_rank": 27
     },
@@ -2600,8 +2600,8 @@
       "sos_rank": 163,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 135,
-      "prev_class_rank": 27,
+      "prev_rank": 137,
+      "prev_class_rank": 29,
       "prev_week_rank": 132,
       "prev_week_class_rank": 29
     },
@@ -2619,8 +2619,8 @@
       "sos_rank": 131,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 141,
-      "prev_class_rank": 32,
+      "prev_rank": 138,
+      "prev_class_rank": 30,
       "prev_week_rank": 134,
       "prev_week_class_rank": 30
     },
@@ -2638,8 +2638,8 @@
       "sos_rank": 140,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 143,
-      "prev_class_rank": 33,
+      "prev_rank": 139,
+      "prev_class_rank": 31,
       "prev_week_rank": 131,
       "prev_week_class_rank": 28
     },
@@ -2657,7 +2657,7 @@
       "sos_rank": 62,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 145,
+      "prev_rank": 140,
       "prev_class_rank": 34,
       "prev_week_rank": 162,
       "prev_week_class_rank": 39
@@ -2676,8 +2676,8 @@
       "sos_rank": 48,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 140,
-      "prev_class_rank": 31,
+      "prev_rank": 141,
+      "prev_class_rank": 32,
       "prev_week_rank": 137,
       "prev_week_class_rank": 32
     },
@@ -2714,8 +2714,8 @@
       "sos_rank": 67,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 147,
-      "prev_class_rank": 36,
+      "prev_rank": 143,
+      "prev_class_rank": 35,
       "prev_week_rank": 145,
       "prev_week_class_rank": 36
     },
@@ -2733,8 +2733,8 @@
       "sos_rank": 90,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 146,
-      "prev_class_rank": 35,
+      "prev_rank": 144,
+      "prev_class_rank": 36,
       "prev_week_rank": 141,
       "prev_week_class_rank": 34
     },
@@ -2752,8 +2752,8 @@
       "sos_rank": 188,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 137,
-      "prev_class_rank": 29,
+      "prev_rank": 145,
+      "prev_class_rank": 33,
       "prev_week_rank": 138,
       "prev_week_class_rank": 33
     },
@@ -2771,8 +2771,8 @@
       "sos_rank": 170,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 136,
-      "prev_class_rank": 28,
+      "prev_rank": 146,
+      "prev_class_rank": 34,
       "prev_week_rank": 135,
       "prev_week_class_rank": 31
     },
@@ -2790,7 +2790,7 @@
       "sos_rank": 239,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 148,
+      "prev_rank": 147,
       "prev_class_rank": 14,
       "prev_week_rank": 147,
       "prev_week_class_rank": 13
@@ -2809,8 +2809,8 @@
       "sos_rank": 134,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 153,
-      "prev_class_rank": 34,
+      "prev_rank": 148,
+      "prev_class_rank": 35,
       "prev_week_rank": 140,
       "prev_week_class_rank": 34
     },
@@ -2828,8 +2828,8 @@
       "sos_rank": 300,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 144,
-      "prev_class_rank": 11,
+      "prev_rank": 149,
+      "prev_class_rank": 10,
       "prev_week_rank": 150,
       "prev_week_class_rank": 12
     },
@@ -2847,7 +2847,7 @@
       "sos_rank": 129,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 157,
+      "prev_rank": 150,
       "prev_class_rank": 51,
       "prev_week_rank": 125,
       "prev_week_class_rank": 47
@@ -2885,8 +2885,8 @@
       "sos_rank": 458,
       "games": 3,
       "current_weight": 0.375,
-      "prev_rank": 156,
-      "prev_class_rank": 16,
+      "prev_rank": 152,
+      "prev_class_rank": 15,
       "prev_week_rank": 157,
       "prev_week_class_rank": 17
     },
@@ -2904,7 +2904,7 @@
       "sos_rank": 177,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 155,
+      "prev_rank": 153,
       "prev_class_rank": 38,
       "prev_week_rank": 142,
       "prev_week_class_rank": 35
@@ -2923,7 +2923,7 @@
       "sos_rank": 124,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 158,
+      "prev_rank": 154,
       "prev_class_rank": 52,
       "prev_week_rank": 159,
       "prev_week_class_rank": 52
@@ -2942,8 +2942,8 @@
       "sos_rank": 136,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 159,
-      "prev_class_rank": 35,
+      "prev_rank": 155,
+      "prev_class_rank": 36,
       "prev_week_rank": 170,
       "prev_week_class_rank": 36
     },
@@ -2961,7 +2961,7 @@
       "sos_rank": 116,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 160,
+      "prev_rank": 156,
       "prev_class_rank": 39,
       "prev_week_rank": 155,
       "prev_week_class_rank": 37
@@ -2980,7 +2980,7 @@
       "sos_rank": 249,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 150,
+      "prev_rank": 157,
       "prev_class_rank": 5,
       "prev_week_rank": 164,
       "prev_week_class_rank": 7
@@ -2999,8 +2999,8 @@
       "sos_rank": 379,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 149,
-      "prev_class_rank": 12,
+      "prev_rank": 158,
+      "prev_class_rank": 11,
       "prev_week_rank": 152,
       "prev_week_class_rank": 13
     },
@@ -3018,8 +3018,8 @@
       "sos_rank": 115,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 165,
-      "prev_class_rank": 55,
+      "prev_rank": 159,
+      "prev_class_rank": 53,
       "prev_week_rank": 166,
       "prev_week_class_rank": 54
     },
@@ -3037,8 +3037,8 @@
       "sos_rank": 197,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 99,
-      "prev_class_rank": 6,
+      "prev_rank": 160,
+      "prev_class_rank": 12,
       "prev_week_rank": 109,
       "prev_week_class_rank": 9
     },
@@ -3056,8 +3056,8 @@
       "sos_rank": 235,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 163,
-      "prev_class_rank": 53,
+      "prev_rank": 161,
+      "prev_class_rank": 54,
       "prev_week_rank": 167,
       "prev_week_class_rank": 55
     },
@@ -3075,8 +3075,8 @@
       "sos_rank": 451,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 161,
-      "prev_class_rank": 14,
+      "prev_rank": 162,
+      "prev_class_rank": 13,
       "prev_week_rank": 139,
       "prev_week_class_rank": 11
     },
@@ -3094,8 +3094,8 @@
       "sos_rank": 204,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 152,
-      "prev_class_rank": 13,
+      "prev_rank": 163,
+      "prev_class_rank": 14,
       "prev_week_rank": 168,
       "prev_week_class_rank": 15
     },
@@ -3113,7 +3113,7 @@
       "sos_rank": 304,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 167,
+      "prev_rank": 164,
       "prev_class_rank": 37,
       "prev_week_rank": 181,
       "prev_week_class_rank": 39
@@ -3132,8 +3132,8 @@
       "sos_rank": 233,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 154,
-      "prev_class_rank": 15,
+      "prev_rank": 165,
+      "prev_class_rank": 16,
       "prev_week_rank": 148,
       "prev_week_class_rank": 14
     },
@@ -3151,8 +3151,8 @@
       "sos_rank": 189,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 164,
-      "prev_class_rank": 54,
+      "prev_rank": 166,
+      "prev_class_rank": 55,
       "prev_week_rank": 151,
       "prev_week_class_rank": 51
     },
@@ -3170,7 +3170,7 @@
       "sos_rank": 187,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 171,
+      "prev_rank": 167,
       "prev_class_rank": 40,
       "prev_week_rank": 178,
       "prev_week_class_rank": 41
@@ -3189,8 +3189,8 @@
       "sos_rank": 426,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 170,
-      "prev_class_rank": 7,
+      "prev_rank": 168,
+      "prev_class_rank": 6,
       "prev_week_rank": 160,
       "prev_week_class_rank": 5
     },
@@ -3208,8 +3208,8 @@
       "sos_rank": 223,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 168,
-      "prev_class_rank": 18,
+      "prev_rank": 169,
+      "prev_class_rank": 17,
       "prev_week_rank": 211,
       "prev_week_class_rank": 32
     },
@@ -3227,7 +3227,7 @@
       "sos_rank": 166,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 173,
+      "prev_rank": 170,
       "prev_class_rank": 15,
       "prev_week_rank": 163,
       "prev_week_class_rank": 14
@@ -3246,8 +3246,8 @@
       "sos_rank": 301,
       "games": 12,
       "current_weight": 1.0,
-      "prev_rank": 169,
-      "prev_class_rank": 6,
+      "prev_rank": 171,
+      "prev_class_rank": 7,
       "prev_week_rank": 161,
       "prev_week_class_rank": 6
     },
@@ -3265,7 +3265,7 @@
       "sos_rank": 68,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 175,
+      "prev_rank": 172,
       "prev_class_rank": 56,
       "prev_week_rank": 189,
       "prev_week_class_rank": 57
@@ -3284,7 +3284,7 @@
       "sos_rank": 130,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 179,
+      "prev_rank": 173,
       "prev_class_rank": 57,
       "prev_week_rank": 182,
       "prev_week_class_rank": 56
@@ -3322,7 +3322,7 @@
       "sos_rank": 259,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 176,
+      "prev_rank": 175,
       "prev_class_rank": 16,
       "prev_week_rank": 172,
       "prev_week_class_rank": 16
@@ -3341,7 +3341,7 @@
       "sos_rank": 430,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 172,
+      "prev_rank": 176,
       "prev_class_rank": 8,
       "prev_week_rank": 171,
       "prev_week_class_rank": 8
@@ -3361,7 +3361,7 @@
       "games": 9,
       "current_weight": 1.0,
       "prev_rank": 177,
-      "prev_class_rank": 19,
+      "prev_class_rank": 18,
       "prev_week_rank": 169,
       "prev_week_class_rank": 18
     },
@@ -3379,8 +3379,8 @@
       "sos_rank": 199,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 162,
-      "prev_class_rank": 17,
+      "prev_rank": 178,
+      "prev_class_rank": 19,
       "prev_week_rank": 154,
       "prev_week_class_rank": 16
     },
@@ -3398,7 +3398,7 @@
       "sos_rank": 273,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 180,
+      "prev_rank": 179,
       "prev_class_rank": 39,
       "prev_week_rank": 194,
       "prev_week_class_rank": 41
@@ -3417,7 +3417,7 @@
       "sos_rank": 193,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 181,
+      "prev_rank": 180,
       "prev_class_rank": 40,
       "prev_week_rank": 179,
       "prev_week_class_rank": 38
@@ -3436,7 +3436,7 @@
       "sos_rank": 157,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 184,
+      "prev_rank": 181,
       "prev_class_rank": 41,
       "prev_week_rank": 184,
       "prev_week_class_rank": 40
@@ -3456,7 +3456,7 @@
       "games": 8,
       "current_weight": 1.0,
       "prev_rank": 182,
-      "prev_class_rank": 18,
+      "prev_class_rank": 17,
       "prev_week_rank": 175,
       "prev_week_class_rank": 18
     },
@@ -3474,8 +3474,8 @@
       "sos_rank": 70,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 188,
-      "prev_class_rank": 42,
+      "prev_rank": 183,
+      "prev_class_rank": 41,
       "prev_week_rank": 193,
       "prev_week_class_rank": 43
     },
@@ -3493,7 +3493,7 @@
       "sos_rank": 111,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 183,
+      "prev_rank": 184,
       "prev_class_rank": 20,
       "prev_week_rank": 188,
       "prev_week_class_rank": 22
@@ -3512,7 +3512,7 @@
       "sos_rank": 52,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 191,
+      "prev_rank": 185,
       "prev_class_rank": 42,
       "prev_week_rank": 225,
       "prev_week_class_rank": 51
@@ -3531,8 +3531,8 @@
       "sos_rank": 309,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 187,
-      "prev_class_rank": 22,
+      "prev_rank": 186,
+      "prev_class_rank": 21,
       "prev_week_rank": 183,
       "prev_week_class_rank": 19
     },
@@ -3550,8 +3550,8 @@
       "sos_rank": 49,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 194,
-      "prev_class_rank": 44,
+      "prev_rank": 187,
+      "prev_class_rank": 42,
       "prev_week_rank": 201,
       "prev_week_class_rank": 45
     },
@@ -3569,8 +3569,8 @@
       "sos_rank": 267,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 185,
-      "prev_class_rank": 21,
+      "prev_rank": 188,
+      "prev_class_rank": 22,
       "prev_week_rank": 187,
       "prev_week_class_rank": 21
     },
@@ -3588,8 +3588,8 @@
       "sos_rank": 76,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 186,
-      "prev_class_rank": 41,
+      "prev_rank": 189,
+      "prev_class_rank": 43,
       "prev_week_rank": 197,
       "prev_week_class_rank": 44
     },
@@ -3607,8 +3607,8 @@
       "sos_rank": 265,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 178,
-      "prev_class_rank": 17,
+      "prev_rank": 190,
+      "prev_class_rank": 18,
       "prev_week_rank": 173,
       "prev_week_class_rank": 17
     },
@@ -3626,7 +3626,7 @@
       "sos_rank": 26,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 198,
+      "prev_rank": 191,
       "prev_class_rank": 43,
       "prev_week_rank": 195,
       "prev_week_class_rank": 42
@@ -3645,7 +3645,7 @@
       "sos_rank": 251,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 196,
+      "prev_rank": 192,
       "prev_class_rank": 9,
       "prev_week_rank": 177,
       "prev_week_class_rank": 9
@@ -3664,8 +3664,8 @@
       "sos_rank": 112,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 190,
-      "prev_class_rank": 43,
+      "prev_rank": 193,
+      "prev_class_rank": 44,
       "prev_week_rank": 190,
       "prev_week_class_rank": 42
     },
@@ -3683,7 +3683,7 @@
       "sos_rank": 92,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 189,
+      "prev_rank": 194,
       "prev_class_rank": 23,
       "prev_week_rank": 185,
       "prev_week_class_rank": 20
@@ -3702,8 +3702,8 @@
       "sos_rank": 281,
       "games": 1,
       "current_weight": 0.125,
-      "prev_rank": 193,
-      "prev_class_rank": 25,
+      "prev_rank": 195,
+      "prev_class_rank": 24,
       "prev_week_rank": 192,
       "prev_week_class_rank": 24
     },
@@ -3721,8 +3721,8 @@
       "sos_rank": 162,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 200,
-      "prev_class_rank": 46,
+      "prev_rank": 196,
+      "prev_class_rank": 45,
       "prev_week_rank": 208,
       "prev_week_class_rank": 46
     },
@@ -3740,8 +3740,8 @@
       "sos_rank": 168,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 195,
-      "prev_class_rank": 45,
+      "prev_rank": 197,
+      "prev_class_rank": 46,
       "prev_week_rank": 176,
       "prev_week_class_rank": 40
     },
@@ -3759,8 +3759,8 @@
       "sos_rank": 334,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 199,
-      "prev_class_rank": 27,
+      "prev_rank": 198,
+      "prev_class_rank": 25,
       "prev_week_rank": 203,
       "prev_week_class_rank": 29
     },
@@ -3778,8 +3778,8 @@
       "sos_rank": 176,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 201,
-      "prev_class_rank": 28,
+      "prev_rank": 199,
+      "prev_class_rank": 26,
       "prev_week_rank": 196,
       "prev_week_class_rank": 25
     },
@@ -3797,8 +3797,8 @@
       "sos_rank": 46,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 197,
-      "prev_class_rank": 26,
+      "prev_rank": 200,
+      "prev_class_rank": 27,
       "prev_week_rank": 200,
       "prev_week_class_rank": 27
     },
@@ -3816,7 +3816,7 @@
       "sos_rank": 142,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 203,
+      "prev_rank": 201,
       "prev_class_rank": 44,
       "prev_week_rank": 199,
       "prev_week_class_rank": 43
@@ -3835,8 +3835,8 @@
       "sos_rank": 322,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 204,
-      "prev_class_rank": 30,
+      "prev_rank": 202,
+      "prev_class_rank": 28,
       "prev_week_rank": 210,
       "prev_week_class_rank": 31
     },
@@ -3854,8 +3854,8 @@
       "sos_rank": 260,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 192,
-      "prev_class_rank": 24,
+      "prev_rank": 203,
+      "prev_class_rank": 29,
       "prev_week_rank": 198,
       "prev_week_class_rank": 26
     },
@@ -3873,8 +3873,8 @@
       "sos_rank": 317,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 202,
-      "prev_class_rank": 29,
+      "prev_rank": 204,
+      "prev_class_rank": 30,
       "prev_week_rank": 202,
       "prev_week_class_rank": 28
     },
@@ -3892,8 +3892,8 @@
       "sos_rank": 203,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 206,
-      "prev_class_rank": 32,
+      "prev_rank": 205,
+      "prev_class_rank": 31,
       "prev_week_rank": 206,
       "prev_week_class_rank": 30
     },
@@ -3911,7 +3911,7 @@
       "sos_rank": 363,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 207,
+      "prev_rank": 206,
       "prev_class_rank": 10,
       "prev_week_rank": 236,
       "prev_week_class_rank": 15
@@ -3930,8 +3930,8 @@
       "sos_rank": 143,
       "games": 11,
       "current_weight": 1.0,
-      "prev_rank": 210,
-      "prev_class_rank": 46,
+      "prev_rank": 207,
+      "prev_class_rank": 45,
       "prev_week_rank": 209,
       "prev_week_class_rank": 46
     },
@@ -3949,7 +3949,7 @@
       "sos_rank": 325,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 211,
+      "prev_rank": 208,
       "prev_class_rank": 19,
       "prev_week_rank": 180,
       "prev_week_class_rank": 19
@@ -3968,8 +3968,8 @@
       "sos_rank": 369,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 212,
-      "prev_class_rank": 12,
+      "prev_rank": 209,
+      "prev_class_rank": 11,
       "prev_week_rank": 212,
       "prev_week_class_rank": 11
     },
@@ -3987,7 +3987,7 @@
       "sos_rank": 222,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 213,
+      "prev_rank": 210,
       "prev_class_rank": 20,
       "prev_week_rank": 186,
       "prev_week_class_rank": 20
@@ -4006,7 +4006,7 @@
       "sos_rank": 311,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 214,
+      "prev_rank": 211,
       "prev_class_rank": 47,
       "prev_week_rank": 214,
       "prev_week_class_rank": 47
@@ -4025,8 +4025,8 @@
       "sos_rank": 135,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 205,
-      "prev_class_rank": 31,
+      "prev_rank": 212,
+      "prev_class_rank": 32,
       "prev_week_rank": 191,
       "prev_week_class_rank": 23
     },
@@ -4044,8 +4044,8 @@
       "sos_rank": 465,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 209,
-      "prev_class_rank": 11,
+      "prev_rank": 213,
+      "prev_class_rank": 12,
       "prev_week_rank": 205,
       "prev_week_class_rank": 10
     },
@@ -4063,8 +4063,8 @@
       "sos_rank": 171,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 208,
-      "prev_class_rank": 45,
+      "prev_rank": 214,
+      "prev_class_rank": 46,
       "prev_week_rank": 204,
       "prev_week_class_rank": 44
     },
@@ -4101,7 +4101,7 @@
       "sos_rank": 182,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 218,
+      "prev_rank": 216,
       "prev_class_rank": 48,
       "prev_week_rank": 217,
       "prev_week_class_rank": 48
@@ -4120,7 +4120,7 @@
       "sos_rank": 377,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 219,
+      "prev_rank": 217,
       "prev_class_rank": 49,
       "prev_week_rank": 218,
       "prev_week_class_rank": 49
@@ -4139,7 +4139,7 @@
       "sos_rank": 98,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 217,
+      "prev_rank": 218,
       "prev_class_rank": 33,
       "prev_week_rank": 227,
       "prev_week_class_rank": 35
@@ -4158,8 +4158,8 @@
       "sos_rank": 217,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 223,
-      "prev_class_rank": 22,
+      "prev_rank": 219,
+      "prev_class_rank": 21,
       "prev_week_rank": 219,
       "prev_week_class_rank": 22
     },
@@ -4177,7 +4177,7 @@
       "sos_rank": 306,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 222,
+      "prev_rank": 220,
       "prev_class_rank": 34,
       "prev_week_rank": 222,
       "prev_week_class_rank": 33
@@ -4196,8 +4196,8 @@
       "sos_rank": 232,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 220,
-      "prev_class_rank": 21,
+      "prev_rank": 221,
+      "prev_class_rank": 22,
       "prev_week_rank": 229,
       "prev_week_class_rank": 25
     },
@@ -4215,7 +4215,7 @@
       "sos_rank": 91,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 230,
+      "prev_rank": 222,
       "prev_class_rank": 58,
       "prev_week_rank": 231,
       "prev_week_class_rank": 58
@@ -4234,8 +4234,8 @@
       "sos_rank": 147,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 227,
-      "prev_class_rank": 51,
+      "prev_rank": 223,
+      "prev_class_rank": 50,
       "prev_week_rank": 221,
       "prev_week_class_rank": 50
     },
@@ -4253,8 +4253,8 @@
       "sos_rank": 150,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 231,
-      "prev_class_rank": 49,
+      "prev_rank": 224,
+      "prev_class_rank": 48,
       "prev_week_rank": 245,
       "prev_week_class_rank": 50
     },
@@ -4272,8 +4272,8 @@
       "sos_rank": 137,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 228,
-      "prev_class_rank": 48,
+      "prev_rank": 225,
+      "prev_class_rank": 49,
       "prev_week_rank": 237,
       "prev_week_class_rank": 49
     },
@@ -4292,7 +4292,7 @@
       "games": 4,
       "current_weight": 0.5,
       "prev_rank": 226,
-      "prev_class_rank": 36,
+      "prev_class_rank": 35,
       "prev_week_rank": 234,
       "prev_week_class_rank": 37
     },
@@ -4310,8 +4310,8 @@
       "sos_rank": 190,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 225,
-      "prev_class_rank": 35,
+      "prev_rank": 227,
+      "prev_class_rank": 36,
       "prev_week_rank": 230,
       "prev_week_class_rank": 36
     },
@@ -4329,7 +4329,7 @@
       "sos_rank": 398,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 224,
+      "prev_rank": 228,
       "prev_class_rank": 23,
       "prev_week_rank": 216,
       "prev_week_class_rank": 21
@@ -4348,8 +4348,8 @@
       "sos_rank": 269,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 234,
-      "prev_class_rank": 38,
+      "prev_rank": 229,
+      "prev_class_rank": 37,
       "prev_week_rank": 235,
       "prev_week_class_rank": 38
     },
@@ -4367,8 +4367,8 @@
       "sos_rank": 165,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 221,
-      "prev_class_rank": 50,
+      "prev_rank": 230,
+      "prev_class_rank": 51,
       "prev_week_rank": 207,
       "prev_week_class_rank": 45
     },
@@ -4386,7 +4386,7 @@
       "sos_rank": 224,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 216,
+      "prev_rank": 231,
       "prev_class_rank": 13,
       "prev_week_rank": 215,
       "prev_week_class_rank": 12
@@ -4405,7 +4405,7 @@
       "sos_rank": 247,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 233,
+      "prev_rank": 232,
       "prev_class_rank": 52,
       "prev_week_rank": 238,
       "prev_week_class_rank": 52
@@ -4424,7 +4424,7 @@
       "sos_rank": 392,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 235,
+      "prev_rank": 233,
       "prev_class_rank": 24,
       "prev_week_rank": 232,
       "prev_week_class_rank": 26
@@ -4443,7 +4443,7 @@
       "sos_rank": 315,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 236,
+      "prev_rank": 234,
       "prev_class_rank": 25,
       "prev_week_rank": 228,
       "prev_week_class_rank": 24
@@ -4462,7 +4462,7 @@
       "sos_rank": 154,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 238,
+      "prev_rank": 235,
       "prev_class_rank": 50,
       "prev_week_rank": 246,
       "prev_week_class_rank": 51
@@ -4481,7 +4481,7 @@
       "sos_rank": 358,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 229,
+      "prev_rank": 236,
       "prev_class_rank": 14,
       "prev_week_rank": 233,
       "prev_week_class_rank": 14
@@ -4500,7 +4500,7 @@
       "sos_rank": 152,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 240,
+      "prev_rank": 237,
       "prev_class_rank": 59,
       "prev_week_rank": 239,
       "prev_week_class_rank": 59
@@ -4519,7 +4519,7 @@
       "sos_rank": 372,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 239,
+      "prev_rank": 238,
       "prev_class_rank": 26,
       "prev_week_rank": 255,
       "prev_week_class_rank": 30
@@ -4538,7 +4538,7 @@
       "sos_rank": 110,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 244,
+      "prev_rank": 239,
       "prev_class_rank": 53,
       "prev_week_rank": 242,
       "prev_week_class_rank": 53
@@ -4557,8 +4557,8 @@
       "sos_rank": 172,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 232,
-      "prev_class_rank": 37,
+      "prev_rank": 240,
+      "prev_class_rank": 38,
       "prev_week_rank": 223,
       "prev_week_class_rank": 34
     },
@@ -4576,7 +4576,7 @@
       "sos_rank": 201,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 245,
+      "prev_rank": 241,
       "prev_class_rank": 51,
       "prev_week_rank": 224,
       "prev_week_class_rank": 48
@@ -4595,8 +4595,8 @@
       "sos_rank": 14,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 247,
-      "prev_class_rank": 61,
+      "prev_rank": 242,
+      "prev_class_rank": 60,
       "prev_week_rank": 251,
       "prev_week_class_rank": 61
     },
@@ -4614,7 +4614,7 @@
       "sos_rank": 298,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 237,
+      "prev_rank": 243,
       "prev_class_rank": 15,
       "prev_week_rank": 241,
       "prev_week_class_rank": 16
@@ -4633,7 +4633,7 @@
       "sos_rank": 192,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 246,
+      "prev_rank": 244,
       "prev_class_rank": 54,
       "prev_week_rank": 247,
       "prev_week_class_rank": 54
@@ -4652,8 +4652,8 @@
       "sos_rank": 277,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 243,
-      "prev_class_rank": 60,
+      "prev_rank": 245,
+      "prev_class_rank": 61,
       "prev_week_rank": 248,
       "prev_week_class_rank": 60
     },
@@ -4671,7 +4671,7 @@
       "sos_rank": 78,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 248,
+      "prev_rank": 246,
       "prev_class_rank": 55,
       "prev_week_rank": 250,
       "prev_week_class_rank": 56
@@ -4690,7 +4690,7 @@
       "sos_rank": 202,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 249,
+      "prev_rank": 247,
       "prev_class_rank": 52,
       "prev_week_rank": 254,
       "prev_week_class_rank": 52
@@ -4709,8 +4709,8 @@
       "sos_rank": 351,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 242,
-      "prev_class_rank": 28,
+      "prev_rank": 248,
+      "prev_class_rank": 27,
       "prev_week_rank": 240,
       "prev_week_class_rank": 27
     },
@@ -4728,8 +4728,8 @@
       "sos_rank": 286,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 241,
-      "prev_class_rank": 27,
+      "prev_rank": 249,
+      "prev_class_rank": 28,
       "prev_week_rank": 244,
       "prev_week_class_rank": 29
     },
@@ -4747,7 +4747,7 @@
       "sos_rank": 117,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 260,
+      "prev_rank": 250,
       "prev_class_rank": 53,
       "prev_week_rank": 281,
       "prev_week_class_rank": 57
@@ -4766,7 +4766,7 @@
       "sos_rank": 141,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 252,
+      "prev_rank": 251,
       "prev_class_rank": 56,
       "prev_week_rank": 253,
       "prev_week_class_rank": 58
@@ -4785,8 +4785,8 @@
       "sos_rank": 348,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 253,
-      "prev_class_rank": 17,
+      "prev_rank": 252,
+      "prev_class_rank": 16,
       "prev_week_rank": 259,
       "prev_week_class_rank": 17
     },
@@ -4804,7 +4804,7 @@
       "sos_rank": 349,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 251,
+      "prev_rank": 253,
       "prev_class_rank": 29,
       "prev_week_rank": 260,
       "prev_week_class_rank": 32
@@ -4823,7 +4823,7 @@
       "sos_rank": 276,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 256,
+      "prev_rank": 254,
       "prev_class_rank": 57,
       "prev_week_rank": 256,
       "prev_week_class_rank": 59
@@ -4842,7 +4842,7 @@
       "sos_rank": 364,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 254,
+      "prev_rank": 255,
       "prev_class_rank": 30,
       "prev_week_rank": 258,
       "prev_week_class_rank": 31
@@ -4861,7 +4861,7 @@
       "sos_rank": 376,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 258,
+      "prev_rank": 256,
       "prev_class_rank": 31,
       "prev_week_rank": 243,
       "prev_week_class_rank": 28
@@ -4880,8 +4880,8 @@
       "sos_rank": 486,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 250,
-      "prev_class_rank": 16,
+      "prev_rank": 257,
+      "prev_class_rank": 17,
       "prev_week_rank": 226,
       "prev_week_class_rank": 13
     },
@@ -4899,8 +4899,8 @@
       "sos_rank": 66,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 265,
-      "prev_class_rank": 56,
+      "prev_rank": 258,
+      "prev_class_rank": 54,
       "prev_week_rank": 270,
       "prev_week_class_rank": 55
     },
@@ -4937,7 +4937,7 @@
       "sos_rank": 156,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 263,
+      "prev_rank": 260,
       "prev_class_rank": 55,
       "prev_week_rank": 279,
       "prev_week_class_rank": 56
@@ -4957,7 +4957,7 @@
       "games": 8,
       "current_weight": 1.0,
       "prev_rank": 261,
-      "prev_class_rank": 54,
+      "prev_class_rank": 56,
       "prev_week_rank": 269,
       "prev_week_class_rank": 54
     },
@@ -4975,7 +4975,7 @@
       "sos_rank": 79,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 257,
+      "prev_rank": 262,
       "prev_class_rank": 58,
       "prev_week_rank": 261,
       "prev_week_class_rank": 60
@@ -4994,8 +4994,8 @@
       "sos_rank": 282,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 264,
-      "prev_class_rank": 40,
+      "prev_rank": 263,
+      "prev_class_rank": 39,
       "prev_week_rank": 278,
       "prev_week_class_rank": 43
     },
@@ -5013,8 +5013,8 @@
       "sos_rank": 218,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 255,
-      "prev_class_rank": 39,
+      "prev_rank": 264,
+      "prev_class_rank": 40,
       "prev_week_rank": 290,
       "prev_week_class_rank": 47
     },
@@ -5032,7 +5032,7 @@
       "sos_rank": 312,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 262,
+      "prev_rank": 265,
       "prev_class_rank": 59,
       "prev_week_rank": 249,
       "prev_week_class_rank": 55
@@ -5051,8 +5051,8 @@
       "sos_rank": 296,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 268,
-      "prev_class_rank": 42,
+      "prev_rank": 266,
+      "prev_class_rank": 41,
       "prev_week_rank": 266,
       "prev_week_class_rank": 41
     },
@@ -5070,8 +5070,8 @@
       "sos_rank": 314,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 270,
-      "prev_class_rank": 34,
+      "prev_rank": 267,
+      "prev_class_rank": 33,
       "prev_week_rank": 276,
       "prev_week_class_rank": 37
     },
@@ -5089,8 +5089,8 @@
       "sos_rank": 206,
       "games": 11,
       "current_weight": 1.0,
-      "prev_rank": 267,
-      "prev_class_rank": 41,
+      "prev_rank": 268,
+      "prev_class_rank": 42,
       "prev_week_rank": 257,
       "prev_week_class_rank": 39
     },
@@ -5127,8 +5127,8 @@
       "sos_rank": 388,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 266,
-      "prev_class_rank": 33,
+      "prev_rank": 270,
+      "prev_class_rank": 34,
       "prev_week_rank": 268,
       "prev_week_class_rank": 33
     },
@@ -5146,7 +5146,7 @@
       "sos_rank": 118,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 272,
+      "prev_rank": 271,
       "prev_class_rank": 57,
       "prev_week_rank": 265,
       "prev_week_class_rank": 53
@@ -5165,7 +5165,7 @@
       "sos_rank": 127,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 271,
+      "prev_rank": 272,
       "prev_class_rank": 60,
       "prev_week_rank": 277,
       "prev_week_class_rank": 64
@@ -5184,8 +5184,8 @@
       "sos_rank": 268,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 274,
-      "prev_class_rank": 36,
+      "prev_rank": 273,
+      "prev_class_rank": 35,
       "prev_week_rank": 280,
       "prev_week_class_rank": 38
     },
@@ -5203,8 +5203,8 @@
       "sos_rank": 231,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 273,
-      "prev_class_rank": 35,
+      "prev_rank": 274,
+      "prev_class_rank": 36,
       "prev_week_rank": 271,
       "prev_week_class_rank": 34
     },
@@ -5222,8 +5222,8 @@
       "sos_rank": 228,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 278,
-      "prev_class_rank": 62,
+      "prev_rank": 275,
+      "prev_class_rank": 61,
       "prev_week_rank": 274,
       "prev_week_class_rank": 62
     },
@@ -5241,8 +5241,8 @@
       "sos_rank": 357,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 281,
-      "prev_class_rank": 44,
+      "prev_rank": 276,
+      "prev_class_rank": 43,
       "prev_week_rank": 283,
       "prev_week_class_rank": 44
     },
@@ -5260,8 +5260,8 @@
       "sos_rank": 270,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 275,
-      "prev_class_rank": 61,
+      "prev_rank": 277,
+      "prev_class_rank": 62,
       "prev_week_rank": 275,
       "prev_week_class_rank": 63
     },
@@ -5279,7 +5279,7 @@
       "sos_rank": 416,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 276,
+      "prev_rank": 278,
       "prev_class_rank": 37,
       "prev_week_rank": 272,
       "prev_week_class_rank": 35
@@ -5298,7 +5298,7 @@
       "sos_rank": 120,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 282,
+      "prev_rank": 279,
       "prev_class_rank": 63,
       "prev_week_rank": 252,
       "prev_week_class_rank": 57
@@ -5317,7 +5317,7 @@
       "sos_rank": 327,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 277,
+      "prev_rank": 280,
       "prev_class_rank": 38,
       "prev_week_rank": 285,
       "prev_week_class_rank": 40
@@ -5336,8 +5336,8 @@
       "sos_rank": 350,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 280,
-      "prev_class_rank": 43,
+      "prev_rank": 281,
+      "prev_class_rank": 44,
       "prev_week_rank": 263,
       "prev_week_class_rank": 40
     },
@@ -5355,8 +5355,8 @@
       "sos_rank": 161,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 284,
-      "prev_class_rank": 40,
+      "prev_rank": 282,
+      "prev_class_rank": 39,
       "prev_week_rank": 293,
       "prev_week_class_rank": 42
     },
@@ -5374,8 +5374,8 @@
       "sos_rank": 225,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 279,
-      "prev_class_rank": 39,
+      "prev_rank": 283,
+      "prev_class_rank": 40,
       "prev_week_rank": 273,
       "prev_week_class_rank": 36
     },
@@ -5393,8 +5393,8 @@
       "sos_rank": 361,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 286,
-      "prev_class_rank": 42,
+      "prev_rank": 284,
+      "prev_class_rank": 41,
       "prev_week_rank": 282,
       "prev_week_class_rank": 39
     },
@@ -5412,8 +5412,8 @@
       "sos_rank": 148,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 289,
-      "prev_class_rank": 65,
+      "prev_rank": 285,
+      "prev_class_rank": 64,
       "prev_week_rank": 298,
       "prev_week_class_rank": 66
     },
@@ -5431,8 +5431,8 @@
       "sos_rank": 214,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 285,
-      "prev_class_rank": 41,
+      "prev_rank": 286,
+      "prev_class_rank": 42,
       "prev_week_rank": 288,
       "prev_week_class_rank": 41
     },
@@ -5450,8 +5450,8 @@
       "sos_rank": 216,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 288,
-      "prev_class_rank": 64,
+      "prev_rank": 287,
+      "prev_class_rank": 65,
       "prev_week_rank": 287,
       "prev_week_class_rank": 65
     },
@@ -5469,7 +5469,7 @@
       "sos_rank": 293,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 283,
+      "prev_rank": 288,
       "prev_class_rank": 45,
       "prev_week_rank": 267,
       "prev_week_class_rank": 42
@@ -5488,8 +5488,8 @@
       "sos_rank": 405,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 291,
-      "prev_class_rank": 20,
+      "prev_rank": 289,
+      "prev_class_rank": 19,
       "prev_week_rank": 286,
       "prev_week_class_rank": 19
     },
@@ -5508,7 +5508,7 @@
       "games": 8,
       "current_weight": 1.0,
       "prev_rank": 290,
-      "prev_class_rank": 19,
+      "prev_class_rank": 20,
       "prev_week_rank": 291,
       "prev_week_class_rank": 20
     },
@@ -5526,8 +5526,8 @@
       "sos_rank": 370,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 292,
-      "prev_class_rank": 47,
+      "prev_rank": 291,
+      "prev_class_rank": 46,
       "prev_week_rank": 289,
       "prev_week_class_rank": 46
     },
@@ -5545,8 +5545,8 @@
       "sos_rank": 294,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 287,
-      "prev_class_rank": 46,
+      "prev_rank": 292,
+      "prev_class_rank": 47,
       "prev_week_rank": 294,
       "prev_week_class_rank": 49
     },
@@ -5602,8 +5602,8 @@
       "sos_rank": 502,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 296,
-      "prev_class_rank": 46,
+      "prev_rank": 295,
+      "prev_class_rank": 45,
       "prev_week_rank": 296,
       "prev_week_class_rank": 44
     },
@@ -5621,8 +5621,8 @@
       "sos_rank": 252,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 295,
-      "prev_class_rank": 45,
+      "prev_rank": 296,
+      "prev_class_rank": 46,
       "prev_week_rank": 297,
       "prev_week_class_rank": 45
     },
@@ -5640,7 +5640,7 @@
       "sos_rank": 257,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 299,
+      "prev_rank": 297,
       "prev_class_rank": 21,
       "prev_week_rank": 331,
       "prev_week_class_rank": 30
@@ -5678,8 +5678,8 @@
       "sos_rank": 271,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 301,
-      "prev_class_rank": 67,
+      "prev_rank": 299,
+      "prev_class_rank": 66,
       "prev_week_rank": 262,
       "prev_week_class_rank": 61
     },
@@ -5697,7 +5697,7 @@
       "sos_rank": 482,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 302,
+      "prev_rank": 300,
       "prev_class_rank": 49,
       "prev_week_rank": 321,
       "prev_week_class_rank": 59
@@ -5716,8 +5716,8 @@
       "sos_rank": 149,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 300,
-      "prev_class_rank": 66,
+      "prev_rank": 301,
+      "prev_class_rank": 67,
       "prev_week_rank": 316,
       "prev_week_class_rank": 69
     },
@@ -5735,7 +5735,7 @@
       "sos_rank": 360,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 297,
+      "prev_rank": 302,
       "prev_class_rank": 47,
       "prev_week_rank": 302,
       "prev_week_class_rank": 48
@@ -5773,8 +5773,8 @@
       "sos_rank": 221,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 308,
-      "prev_class_rank": 49,
+      "prev_rank": 304,
+      "prev_class_rank": 48,
       "prev_week_rank": 303,
       "prev_week_class_rank": 49
     },
@@ -5792,8 +5792,8 @@
       "sos_rank": 324,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 306,
-      "prev_class_rank": 48,
+      "prev_rank": 305,
+      "prev_class_rank": 49,
       "prev_week_rank": 301,
       "prev_week_class_rank": 47
     },
@@ -5811,7 +5811,7 @@
       "sos_rank": 234,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 304,
+      "prev_rank": 306,
       "prev_class_rank": 51,
       "prev_week_rank": 284,
       "prev_week_class_rank": 45
@@ -5830,8 +5830,8 @@
       "sos_rank": 518,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 309,
-      "prev_class_rank": 23,
+      "prev_rank": 307,
+      "prev_class_rank": 22,
       "prev_week_rank": 305,
       "prev_week_class_rank": 22
     },
@@ -5849,8 +5849,8 @@
       "sos_rank": 359,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 305,
-      "prev_class_rank": 22,
+      "prev_rank": 308,
+      "prev_class_rank": 23,
       "prev_week_rank": 304,
       "prev_week_class_rank": 21
     },
@@ -5868,7 +5868,7 @@
       "sos_rank": 404,
       "games": 13,
       "current_weight": 1.0,
-      "prev_rank": 307,
+      "prev_rank": 309,
       "prev_class_rank": 52,
       "prev_week_rank": 307,
       "prev_week_class_rank": 51
@@ -5887,7 +5887,7 @@
       "sos_rank": 209,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 311,
+      "prev_rank": 310,
       "prev_class_rank": 50,
       "prev_week_rank": 311,
       "prev_week_class_rank": 50
@@ -5906,7 +5906,7 @@
       "sos_rank": 339,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 310,
+      "prev_rank": 311,
       "prev_class_rank": 24,
       "prev_week_rank": 306,
       "prev_week_class_rank": 23
@@ -5925,8 +5925,8 @@
       "sos_rank": 365,
       "games": 12,
       "current_weight": 1.0,
-      "prev_rank": 315,
-      "prev_class_rank": 54,
+      "prev_rank": 312,
+      "prev_class_rank": 53,
       "prev_week_rank": 308,
       "prev_week_class_rank": 52
     },
@@ -5944,8 +5944,8 @@
       "sos_rank": 287,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 317,
-      "prev_class_rank": 52,
+      "prev_rank": 313,
+      "prev_class_rank": 51,
       "prev_week_rank": 328,
       "prev_week_class_rank": 54
     },
@@ -5963,7 +5963,7 @@
       "sos_rank": 302,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 312,
+      "prev_rank": 314,
       "prev_class_rank": 68,
       "prev_week_rank": 314,
       "prev_week_class_rank": 68
@@ -5982,8 +5982,8 @@
       "sos_rank": 509,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 319,
-      "prev_class_rank": 26,
+      "prev_rank": 315,
+      "prev_class_rank": 25,
       "prev_week_rank": 323,
       "prev_week_class_rank": 25
     },
@@ -6001,8 +6001,8 @@
       "sos_rank": 227,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 313,
-      "prev_class_rank": 53,
+      "prev_rank": 316,
+      "prev_class_rank": 54,
       "prev_week_rank": 318,
       "prev_week_class_rank": 57
     },
@@ -6020,8 +6020,8 @@
       "sos_rank": 291,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 323,
-      "prev_class_rank": 28,
+      "prev_rank": 317,
+      "prev_class_rank": 26,
       "prev_week_rank": 325,
       "prev_week_class_rank": 27
     },
@@ -6039,8 +6039,8 @@
       "sos_rank": 264,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 316,
-      "prev_class_rank": 25,
+      "prev_rank": 318,
+      "prev_class_rank": 27,
       "prev_week_rank": 329,
       "prev_week_class_rank": 29
     },
@@ -6058,7 +6058,7 @@
       "sos_rank": 292,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 318,
+      "prev_rank": 319,
       "prev_class_rank": 55,
       "prev_week_rank": 312,
       "prev_week_class_rank": 55
@@ -6077,8 +6077,8 @@
       "sos_rank": 422,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 314,
-      "prev_class_rank": 51,
+      "prev_rank": 320,
+      "prev_class_rank": 52,
       "prev_week_rank": 322,
       "prev_week_class_rank": 52
     },
@@ -6096,8 +6096,8 @@
       "sos_rank": 345,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 328,
-      "prev_class_rank": 30,
+      "prev_rank": 321,
+      "prev_class_rank": 28,
       "prev_week_rank": 349,
       "prev_week_class_rank": 35
     },
@@ -6115,7 +6115,7 @@
       "sos_rank": 103,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 320,
+      "prev_rank": 322,
       "prev_class_rank": 56,
       "prev_week_rank": 309,
       "prev_week_class_rank": 53
@@ -6134,7 +6134,7 @@
       "sos_rank": 250,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 321,
+      "prev_rank": 323,
       "prev_class_rank": 57,
       "prev_week_rank": 315,
       "prev_week_class_rank": 56
@@ -6153,8 +6153,8 @@
       "sos_rank": 469,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 329,
-      "prev_class_rank": 54,
+      "prev_rank": 324,
+      "prev_class_rank": 53,
       "prev_week_rank": 326,
       "prev_week_class_rank": 53
     },
@@ -6172,7 +6172,7 @@
       "sos_rank": 316,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 324,
+      "prev_rank": 325,
       "prev_class_rank": 58,
       "prev_week_rank": 332,
       "prev_week_class_rank": 60
@@ -6191,8 +6191,8 @@
       "sos_rank": 307,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 322,
-      "prev_class_rank": 27,
+      "prev_rank": 326,
+      "prev_class_rank": 29,
       "prev_week_rank": 324,
       "prev_week_class_rank": 26
     },
@@ -6210,7 +6210,7 @@
       "sos_rank": 97,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 326,
+      "prev_rank": 327,
       "prev_class_rank": 58,
       "prev_week_rank": 333,
       "prev_week_class_rank": 58
@@ -6229,8 +6229,8 @@
       "sos_rank": 178,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 331,
-      "prev_class_rank": 55,
+      "prev_rank": 328,
+      "prev_class_rank": 54,
       "prev_week_rank": 330,
       "prev_week_class_rank": 55
     },
@@ -6248,7 +6248,7 @@
       "sos_rank": 435,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 330,
+      "prev_rank": 329,
       "prev_class_rank": 59,
       "prev_week_rank": 310,
       "prev_week_class_rank": 54
@@ -6267,8 +6267,8 @@
       "sos_rank": 389,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 333,
-      "prev_class_rank": 57,
+      "prev_rank": 330,
+      "prev_class_rank": 55,
       "prev_week_rank": 336,
       "prev_week_class_rank": 58
     },
@@ -6286,8 +6286,8 @@
       "sos_rank": 299,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 335,
-      "prev_class_rank": 61,
+      "prev_rank": 331,
+      "prev_class_rank": 60,
       "prev_week_rank": 355,
       "prev_week_class_rank": 64
     },
@@ -6305,8 +6305,8 @@
       "sos_rank": 368,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 325,
-      "prev_class_rank": 29,
+      "prev_rank": 332,
+      "prev_class_rank": 30,
       "prev_week_rank": 327,
       "prev_week_class_rank": 28
     },
@@ -6324,7 +6324,7 @@
       "sos_rank": 442,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 336,
+      "prev_rank": 333,
       "prev_class_rank": 69,
       "prev_week_rank": 352,
       "prev_week_class_rank": 71
@@ -6343,8 +6343,8 @@
       "sos_rank": 428,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 327,
-      "prev_class_rank": 53,
+      "prev_rank": 334,
+      "prev_class_rank": 56,
       "prev_week_rank": 317,
       "prev_week_class_rank": 51
     },
@@ -6362,8 +6362,8 @@
       "sos_rank": 340,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 337,
-      "prev_class_rank": 58,
+      "prev_rank": 335,
+      "prev_class_rank": 57,
       "prev_week_rank": 334,
       "prev_week_class_rank": 56
     },
@@ -6381,7 +6381,7 @@
       "sos_rank": 212,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 339,
+      "prev_rank": 336,
       "prev_class_rank": 62,
       "prev_week_rank": 344,
       "prev_week_class_rank": 62
@@ -6400,8 +6400,8 @@
       "sos_rank": 366,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 332,
-      "prev_class_rank": 56,
+      "prev_rank": 337,
+      "prev_class_rank": 58,
       "prev_week_rank": 337,
       "prev_week_class_rank": 59
     },
@@ -6419,7 +6419,7 @@
       "sos_rank": 450,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 343,
+      "prev_rank": 338,
       "prev_class_rank": 70,
       "prev_week_rank": 351,
       "prev_week_class_rank": 70
@@ -6438,8 +6438,8 @@
       "sos_rank": 338,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 334,
-      "prev_class_rank": 60,
+      "prev_rank": 339,
+      "prev_class_rank": 61,
       "prev_week_rank": 320,
       "prev_week_class_rank": 58
     },
@@ -6476,8 +6476,8 @@
       "sos_rank": 355,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 342,
-      "prev_class_rank": 60,
+      "prev_rank": 341,
+      "prev_class_rank": 59,
       "prev_week_rank": 335,
       "prev_week_class_rank": 57
     },
@@ -6495,7 +6495,7 @@
       "sos_rank": 393,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 338,
+      "prev_rank": 342,
       "prev_class_rank": 31,
       "prev_week_rank": 343,
       "prev_week_class_rank": 33
@@ -6514,7 +6514,7 @@
       "sos_rank": 464,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 345,
+      "prev_rank": 343,
       "prev_class_rank": 32,
       "prev_week_rank": 319,
       "prev_week_class_rank": 24
@@ -6533,8 +6533,8 @@
       "sos_rank": 331,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 341,
-      "prev_class_rank": 59,
+      "prev_rank": 344,
+      "prev_class_rank": 60,
       "prev_week_rank": 374,
       "prev_week_class_rank": 66
     },
@@ -6552,8 +6552,8 @@
       "sos_rank": 330,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 347,
-      "prev_class_rank": 62,
+      "prev_rank": 345,
+      "prev_class_rank": 61,
       "prev_week_rank": 342,
       "prev_week_class_rank": 61
     },
@@ -6571,8 +6571,8 @@
       "sos_rank": 395,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 344,
-      "prev_class_rank": 61,
+      "prev_rank": 346,
+      "prev_class_rank": 62,
       "prev_week_rank": 338,
       "prev_week_class_rank": 60
     },
@@ -6590,7 +6590,7 @@
       "sos_rank": 495,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 346,
+      "prev_rank": 347,
       "prev_class_rank": 33,
       "prev_week_rank": 339,
       "prev_week_class_rank": 31
@@ -6647,7 +6647,7 @@
       "sos_rank": 352,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 351,
+      "prev_rank": 350,
       "prev_class_rank": 34,
       "prev_week_rank": 353,
       "prev_week_class_rank": 37
@@ -6666,7 +6666,7 @@
       "sos_rank": 288,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 353,
+      "prev_rank": 351,
       "prev_class_rank": 35,
       "prev_week_rank": 362,
       "prev_week_class_rank": 41
@@ -6704,7 +6704,7 @@
       "sos_rank": 439,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 354,
+      "prev_rank": 353,
       "prev_class_rank": 63,
       "prev_week_rank": 348,
       "prev_week_class_rank": 62
@@ -6723,8 +6723,8 @@
       "sos_rank": 433,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 358,
-      "prev_class_rank": 73,
+      "prev_rank": 354,
+      "prev_class_rank": 72,
       "prev_week_rank": 365,
       "prev_week_class_rank": 73
     },
@@ -6742,8 +6742,8 @@
       "sos_rank": 385,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 350,
-      "prev_class_rank": 72,
+      "prev_rank": 355,
+      "prev_class_rank": 73,
       "prev_week_rank": 313,
       "prev_week_class_rank": 67
     },
@@ -6780,7 +6780,7 @@
       "sos_rank": 237,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 359,
+      "prev_rank": 357,
       "prev_class_rank": 64,
       "prev_week_rank": 358,
       "prev_week_class_rank": 63
@@ -6799,8 +6799,8 @@
       "sos_rank": 246,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 361,
-      "prev_class_rank": 65,
+      "prev_rank": 358,
+      "prev_class_rank": 64,
       "prev_week_rank": 369,
       "prev_week_class_rank": 67
     },
@@ -6818,8 +6818,8 @@
       "sos_rank": 453,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 360,
-      "prev_class_rank": 38,
+      "prev_rank": 359,
+      "prev_class_rank": 37,
       "prev_week_rank": 360,
       "prev_week_class_rank": 39
     },
@@ -6837,8 +6837,8 @@
       "sos_rank": 278,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 363,
-      "prev_class_rank": 66,
+      "prev_rank": 360,
+      "prev_class_rank": 65,
       "prev_week_rank": 354,
       "prev_week_class_rank": 63
     },
@@ -6856,8 +6856,8 @@
       "sos_rank": 400,
       "games": 11,
       "current_weight": 1.0,
-      "prev_rank": 357,
-      "prev_class_rank": 37,
+      "prev_rank": 361,
+      "prev_class_rank": 38,
       "prev_week_rank": 347,
       "prev_week_class_rank": 34
     },
@@ -6875,8 +6875,8 @@
       "sos_rank": 431,
       "games": 11,
       "current_weight": 1.0,
-      "prev_rank": 364,
-      "prev_class_rank": 40,
+      "prev_rank": 362,
+      "prev_class_rank": 39,
       "prev_week_rank": 359,
       "prev_week_class_rank": 38
     },
@@ -6894,8 +6894,8 @@
       "sos_rank": 321,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 355,
-      "prev_class_rank": 64,
+      "prev_rank": 363,
+      "prev_class_rank": 66,
       "prev_week_rank": 356,
       "prev_week_class_rank": 65
     },
@@ -6913,7 +6913,7 @@
       "sos_rank": 516,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 365,
+      "prev_rank": 364,
       "prev_class_rank": 65,
       "prev_week_rank": 367,
       "prev_week_class_rank": 65
@@ -6932,8 +6932,8 @@
       "sos_rank": 335,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 362,
-      "prev_class_rank": 39,
+      "prev_rank": 365,
+      "prev_class_rank": 40,
       "prev_week_rank": 364,
       "prev_week_class_rank": 43
     },
@@ -6951,8 +6951,8 @@
       "sos_rank": 504,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 367,
-      "prev_class_rank": 42,
+      "prev_rank": 366,
+      "prev_class_rank": 41,
       "prev_week_rank": 363,
       "prev_week_class_rank": 42
     },
@@ -6970,8 +6970,8 @@
       "sos_rank": 429,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 366,
-      "prev_class_rank": 41,
+      "prev_rank": 367,
+      "prev_class_rank": 42,
       "prev_week_rank": 361,
       "prev_week_class_rank": 40
     },
@@ -6989,8 +6989,8 @@
       "sos_rank": 531,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 369,
-      "prev_class_rank": 44,
+      "prev_rank": 368,
+      "prev_class_rank": 43,
       "prev_week_rank": 350,
       "prev_week_class_rank": 36
     },
@@ -7008,8 +7008,8 @@
       "sos_rank": 244,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 368,
-      "prev_class_rank": 43,
+      "prev_rank": 369,
+      "prev_class_rank": 44,
       "prev_week_rank": 371,
       "prev_week_class_rank": 45
     },
@@ -7027,7 +7027,7 @@
       "sos_rank": 160,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 371,
+      "prev_rank": 370,
       "prev_class_rank": 67,
       "prev_week_rank": 368,
       "prev_week_class_rank": 66
@@ -7046,7 +7046,7 @@
       "sos_rank": 205,
       "games": 3,
       "current_weight": 0.375,
-      "prev_rank": 370,
+      "prev_rank": 371,
       "prev_class_rank": 45,
       "prev_week_rank": 370,
       "prev_week_class_rank": 44
@@ -7065,8 +7065,8 @@
       "sos_rank": 346,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 375,
-      "prev_class_rank": 67,
+      "prev_rank": 372,
+      "prev_class_rank": 66,
       "prev_week_rank": 366,
       "prev_week_class_rank": 64
     },
@@ -7084,7 +7084,7 @@
       "sos_rank": 200,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 374,
+      "prev_rank": 373,
       "prev_class_rank": 68,
       "prev_week_rank": 376,
       "prev_week_class_rank": 69
@@ -7103,8 +7103,8 @@
       "sos_rank": 344,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 373,
-      "prev_class_rank": 66,
+      "prev_rank": 374,
+      "prev_class_rank": 67,
       "prev_week_rank": 375,
       "prev_week_class_rank": 67
     },
@@ -7122,8 +7122,8 @@
       "sos_rank": 521,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 377,
-      "prev_class_rank": 47,
+      "prev_rank": 375,
+      "prev_class_rank": 46,
       "prev_week_rank": 373,
       "prev_week_class_rank": 46
     },
@@ -7160,7 +7160,7 @@
       "sos_rank": 215,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 378,
+      "prev_rank": 377,
       "prev_class_rank": 68,
       "prev_week_rank": 381,
       "prev_week_class_rank": 68
@@ -7179,8 +7179,8 @@
       "sos_rank": 532,
       "games": 2,
       "current_weight": 0.25,
-      "prev_rank": 379,
-      "prev_class_rank": 48,
+      "prev_rank": 378,
+      "prev_class_rank": 47,
       "prev_week_rank": 382,
       "prev_week_class_rank": 48
     },
@@ -7198,7 +7198,7 @@
       "sos_rank": 494,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 382,
+      "prev_rank": 379,
       "prev_class_rank": 69,
       "prev_week_rank": 389,
       "prev_week_class_rank": 71
@@ -7217,7 +7217,7 @@
       "sos_rank": 356,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 381,
+      "prev_rank": 380,
       "prev_class_rank": 75,
       "prev_week_rank": 378,
       "prev_week_class_rank": 74
@@ -7236,8 +7236,8 @@
       "sos_rank": 290,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 372,
-      "prev_class_rank": 46,
+      "prev_rank": 381,
+      "prev_class_rank": 48,
       "prev_week_rank": 377,
       "prev_week_class_rank": 47
     },
@@ -7255,7 +7255,7 @@
       "sos_rank": 240,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 383,
+      "prev_rank": 382,
       "prev_class_rank": 76,
       "prev_week_rank": 379,
       "prev_week_class_rank": 75
@@ -7274,7 +7274,7 @@
       "sos_rank": 297,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 380,
+      "prev_rank": 383,
       "prev_class_rank": 49,
       "prev_week_rank": 404,
       "prev_week_class_rank": 50
@@ -7293,8 +7293,8 @@
       "sos_rank": 255,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 386,
-      "prev_class_rank": 78,
+      "prev_rank": 384,
+      "prev_class_rank": 77,
       "prev_week_rank": 388,
       "prev_week_class_rank": 80
     },
@@ -7312,8 +7312,8 @@
       "sos_rank": 353,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 384,
-      "prev_class_rank": 77,
+      "prev_rank": 385,
+      "prev_class_rank": 78,
       "prev_week_rank": 383,
       "prev_week_class_rank": 77
     },
@@ -7331,7 +7331,7 @@
       "sos_rank": 443,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 385,
+      "prev_rank": 386,
       "prev_class_rank": 70,
       "prev_week_rank": 392,
       "prev_week_class_rank": 73
@@ -7369,7 +7369,7 @@
       "sos_rank": 328,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 392,
+      "prev_rank": 388,
       "prev_class_rank": 59,
       "prev_week_rank": 418,
       "prev_week_class_rank": 59
@@ -7388,7 +7388,7 @@
       "sos_rank": 261,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 391,
+      "prev_rank": 389,
       "prev_class_rank": 72,
       "prev_week_rank": 393,
       "prev_week_class_rank": 74
@@ -7407,7 +7407,7 @@
       "sos_rank": 396,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 389,
+      "prev_rank": 390,
       "prev_class_rank": 69,
       "prev_week_rank": 390,
       "prev_week_class_rank": 70
@@ -7426,7 +7426,7 @@
       "sos_rank": 354,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 388,
+      "prev_rank": 391,
       "prev_class_rank": 79,
       "prev_week_rank": 380,
       "prev_week_class_rank": 76
@@ -7445,8 +7445,8 @@
       "sos_rank": 506,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 394,
-      "prev_class_rank": 72,
+      "prev_rank": 392,
+      "prev_class_rank": 70,
       "prev_week_rank": 386,
       "prev_week_class_rank": 69
     },
@@ -7464,7 +7464,7 @@
       "sos_rank": 337,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 395,
+      "prev_rank": 393,
       "prev_class_rank": 73,
       "prev_week_rank": 394,
       "prev_week_class_rank": 75
@@ -7483,7 +7483,7 @@
       "sos_rank": 280,
       "games": 3,
       "current_weight": 0.375,
-      "prev_rank": 393,
+      "prev_rank": 394,
       "prev_class_rank": 71,
       "prev_week_rank": 401,
       "prev_week_class_rank": 73
@@ -7502,8 +7502,8 @@
       "sos_rank": 236,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 390,
-      "prev_class_rank": 70,
+      "prev_rank": 395,
+      "prev_class_rank": 72,
       "prev_week_rank": 395,
       "prev_week_class_rank": 71
     },
@@ -7521,7 +7521,7 @@
       "sos_rank": 258,
       "games": 3,
       "current_weight": 0.375,
-      "prev_rank": 397,
+      "prev_rank": 396,
       "prev_class_rank": 74,
       "prev_week_rank": 399,
       "prev_week_class_rank": 78
@@ -7540,7 +7540,7 @@
       "sos_rank": 401,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 398,
+      "prev_rank": 397,
       "prev_class_rank": 75,
       "prev_week_rank": 385,
       "prev_week_class_rank": 70
@@ -7559,7 +7559,7 @@
       "sos_rank": 295,
       "games": 11,
       "current_weight": 1.0,
-      "prev_rank": 400,
+      "prev_rank": 398,
       "prev_class_rank": 76,
       "prev_week_rank": 396,
       "prev_week_class_rank": 76
@@ -7578,7 +7578,7 @@
       "sos_rank": 508,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 396,
+      "prev_rank": 399,
       "prev_class_rank": 50,
       "prev_week_rank": 400,
       "prev_week_class_rank": 49
@@ -7597,8 +7597,8 @@
       "sos_rank": 476,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 401,
-      "prev_class_rank": 74,
+      "prev_rank": 400,
+      "prev_class_rank": 73,
       "prev_week_rank": 397,
       "prev_week_class_rank": 72
     },
@@ -7616,8 +7616,8 @@
       "sos_rank": 440,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 403,
-      "prev_class_rank": 78,
+      "prev_rank": 401,
+      "prev_class_rank": 77,
       "prev_week_rank": 413,
       "prev_week_class_rank": 83
     },
@@ -7635,8 +7635,8 @@
       "sos_rank": 478,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 399,
-      "prev_class_rank": 73,
+      "prev_rank": 402,
+      "prev_class_rank": 74,
       "prev_week_rank": 403,
       "prev_week_class_rank": 74
     },
@@ -7654,7 +7654,7 @@
       "sos_rank": 266,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 404,
+      "prev_rank": 403,
       "prev_class_rank": 80,
       "prev_week_rank": 387,
       "prev_week_class_rank": 79
@@ -7673,7 +7673,7 @@
       "sos_rank": 490,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 406,
+      "prev_rank": 404,
       "prev_class_rank": 51,
       "prev_week_rank": 411,
       "prev_week_class_rank": 53
@@ -7692,8 +7692,8 @@
       "sos_rank": 262,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 402,
-      "prev_class_rank": 77,
+      "prev_rank": 405,
+      "prev_class_rank": 78,
       "prev_week_rank": 402,
       "prev_week_class_rank": 79
     },
@@ -7711,8 +7711,8 @@
       "sos_rank": 283,
       "games": 11,
       "current_weight": 1.0,
-      "prev_rank": 408,
-      "prev_class_rank": 80,
+      "prev_rank": 406,
+      "prev_class_rank": 79,
       "prev_week_rank": 406,
       "prev_week_class_rank": 80
     },
@@ -7730,7 +7730,7 @@
       "sos_rank": 128,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 409,
+      "prev_rank": 407,
       "prev_class_rank": 64,
       "prev_week_rank": 423,
       "prev_week_class_rank": 64
@@ -7749,7 +7749,7 @@
       "sos_rank": 408,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 407,
+      "prev_rank": 408,
       "prev_class_rank": 52,
       "prev_week_rank": 412,
       "prev_week_class_rank": 54
@@ -7768,7 +7768,7 @@
       "sos_rank": 229,
       "games": 2,
       "current_weight": 0.25,
-      "prev_rank": 412,
+      "prev_rank": 409,
       "prev_class_rank": 81,
       "prev_week_rank": 415,
       "prev_week_class_rank": 81
@@ -7787,8 +7787,8 @@
       "sos_rank": 313,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 405,
-      "prev_class_rank": 79,
+      "prev_rank": 410,
+      "prev_class_rank": 80,
       "prev_week_rank": 372,
       "prev_week_class_rank": 68
     },
@@ -7806,7 +7806,7 @@
       "sos_rank": 441,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 413,
+      "prev_rank": 411,
       "prev_class_rank": 82,
       "prev_week_rank": 421,
       "prev_week_class_rank": 83
@@ -7825,8 +7825,8 @@
       "sos_rank": 503,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 411,
-      "prev_class_rank": 54,
+      "prev_rank": 412,
+      "prev_class_rank": 53,
       "prev_week_rank": 414,
       "prev_week_class_rank": 55
     },
@@ -7844,8 +7844,8 @@
       "sos_rank": 488,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 415,
-      "prev_class_rank": 76,
+      "prev_rank": 413,
+      "prev_class_rank": 75,
       "prev_week_rank": 417,
       "prev_week_class_rank": 76
     },
@@ -7863,8 +7863,8 @@
       "sos_rank": 256,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 417,
-      "prev_class_rank": 78,
+      "prev_rank": 414,
+      "prev_class_rank": 76,
       "prev_week_rank": 428,
       "prev_week_class_rank": 81
     },
@@ -7882,8 +7882,8 @@
       "sos_rank": 474,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 410,
-      "prev_class_rank": 53,
+      "prev_rank": 415,
+      "prev_class_rank": 54,
       "prev_week_rank": 405,
       "prev_week_class_rank": 51
     },
@@ -7901,8 +7901,8 @@
       "sos_rank": 472,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 418,
-      "prev_class_rank": 79,
+      "prev_rank": 416,
+      "prev_class_rank": 77,
       "prev_week_rank": 419,
       "prev_week_class_rank": 77
     },
@@ -7920,7 +7920,7 @@
       "sos_rank": 501,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 420,
+      "prev_rank": 417,
       "prev_class_rank": 55,
       "prev_week_rank": 409,
       "prev_week_class_rank": 52
@@ -7939,7 +7939,7 @@
       "sos_rank": 333,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 419,
+      "prev_rank": 418,
       "prev_class_rank": 81,
       "prev_week_rank": 408,
       "prev_week_class_rank": 82
@@ -7958,7 +7958,7 @@
       "sos_rank": 380,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 423,
+      "prev_rank": 419,
       "prev_class_rank": 82,
       "prev_week_rank": 398,
       "prev_week_class_rank": 77
@@ -7977,8 +7977,8 @@
       "sos_rank": 537,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 422,
-      "prev_class_rank": 57,
+      "prev_rank": 420,
+      "prev_class_rank": 56,
       "prev_week_rank": 422,
       "prev_week_class_rank": 56
     },
@@ -7996,8 +7996,8 @@
       "sos_rank": 525,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 414,
-      "prev_class_rank": 75,
+      "prev_rank": 421,
+      "prev_class_rank": 78,
       "prev_week_rank": 420,
       "prev_week_class_rank": 78
     },
@@ -8015,8 +8015,8 @@
       "sos_rank": 230,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 416,
-      "prev_class_rank": 77,
+      "prev_rank": 422,
+      "prev_class_rank": 79,
       "prev_week_rank": 424,
       "prev_week_class_rank": 79
     },
@@ -8034,8 +8034,8 @@
       "sos_rank": 533,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 421,
-      "prev_class_rank": 56,
+      "prev_rank": 423,
+      "prev_class_rank": 57,
       "prev_week_rank": 426,
       "prev_week_class_rank": 57
     },
@@ -8053,7 +8053,7 @@
       "sos_rank": 471,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 425,
+      "prev_rank": 424,
       "prev_class_rank": 83,
       "prev_week_rank": 437,
       "prev_week_class_rank": 84
@@ -8072,7 +8072,7 @@
       "sos_rank": 342,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 428,
+      "prev_rank": 425,
       "prev_class_rank": 83,
       "prev_week_rank": 444,
       "prev_week_class_rank": 89
@@ -8111,7 +8111,7 @@
       "games": 9,
       "current_weight": 1.0,
       "prev_rank": 427,
-      "prev_class_rank": 81,
+      "prev_class_rank": 80,
       "prev_week_rank": 425,
       "prev_week_class_rank": 80
     },
@@ -8129,7 +8129,7 @@
       "sos_rank": 546,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 429,
+      "prev_rank": 428,
       "prev_class_rank": 58,
       "prev_week_rank": 427,
       "prev_week_class_rank": 58
@@ -8148,8 +8148,8 @@
       "sos_rank": 449,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 431,
-      "prev_class_rank": 82,
+      "prev_rank": 429,
+      "prev_class_rank": 81,
       "prev_week_rank": 410,
       "prev_week_class_rank": 75
     },
@@ -8167,8 +8167,8 @@
       "sos_rank": 457,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 424,
-      "prev_class_rank": 80,
+      "prev_rank": 430,
+      "prev_class_rank": 82,
       "prev_week_rank": 429,
       "prev_week_class_rank": 82
     },
@@ -8186,8 +8186,8 @@
       "sos_rank": 538,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 434,
-      "prev_class_rank": 86,
+      "prev_rank": 431,
+      "prev_class_rank": 84,
       "prev_week_rank": 441,
       "prev_week_class_rank": 88
     },
@@ -8205,8 +8205,8 @@
       "sos_rank": 530,
       "games": 3,
       "current_weight": 0.375,
-      "prev_rank": 437,
-      "prev_class_rank": 87,
+      "prev_rank": 432,
+      "prev_class_rank": 85,
       "prev_week_rank": 435,
       "prev_week_class_rank": 85
     },
@@ -8224,8 +8224,8 @@
       "sos_rank": 343,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 432,
-      "prev_class_rank": 85,
+      "prev_rank": 433,
+      "prev_class_rank": 86,
       "prev_week_rank": 431,
       "prev_week_class_rank": 84
     },
@@ -8243,8 +8243,8 @@
       "sos_rank": 493,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 430,
-      "prev_class_rank": 84,
+      "prev_rank": 434,
+      "prev_class_rank": 87,
       "prev_week_rank": 407,
       "prev_week_class_rank": 81
     },
@@ -8262,8 +8262,8 @@
       "sos_rank": 319,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 438,
-      "prev_class_rank": 84,
+      "prev_rank": 435,
+      "prev_class_rank": 83,
       "prev_week_rank": 433,
       "prev_week_class_rank": 84
     },
@@ -8281,7 +8281,7 @@
       "sos_rank": 425,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 439,
+      "prev_rank": 436,
       "prev_class_rank": 88,
       "prev_week_rank": 446,
       "prev_week_class_rank": 90
@@ -8300,7 +8300,7 @@
       "sos_rank": 198,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 436,
+      "prev_rank": 437,
       "prev_class_rank": 84,
       "prev_week_rank": 416,
       "prev_week_class_rank": 82
@@ -8319,8 +8319,8 @@
       "sos_rank": 522,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 433,
-      "prev_class_rank": 83,
+      "prev_rank": 438,
+      "prev_class_rank": 84,
       "prev_week_rank": 434,
       "prev_week_class_rank": 85
     },
@@ -8338,7 +8338,7 @@
       "sos_rank": 421,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 441,
+      "prev_rank": 439,
       "prev_class_rank": 61,
       "prev_week_rank": 440,
       "prev_week_class_rank": 61
@@ -8357,7 +8357,7 @@
       "sos_rank": 248,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 442,
+      "prev_rank": 440,
       "prev_class_rank": 89,
       "prev_week_rank": 436,
       "prev_week_class_rank": 86
@@ -8376,7 +8376,7 @@
       "sos_rank": 285,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 435,
+      "prev_rank": 441,
       "prev_class_rank": 59,
       "prev_week_rank": 443,
       "prev_week_class_rank": 60
@@ -8395,7 +8395,7 @@
       "sos_rank": 414,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 440,
+      "prev_rank": 442,
       "prev_class_rank": 85,
       "prev_week_rank": 438,
       "prev_week_class_rank": 86
@@ -8433,8 +8433,8 @@
       "sos_rank": 448,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 445,
-      "prev_class_rank": 86,
+      "prev_rank": 444,
+      "prev_class_rank": 85,
       "prev_week_rank": 449,
       "prev_week_class_rank": 86
     },
@@ -8452,8 +8452,8 @@
       "sos_rank": 407,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 444,
-      "prev_class_rank": 85,
+      "prev_rank": 445,
+      "prev_class_rank": 86,
       "prev_week_rank": 447,
       "prev_week_class_rank": 85
     },
@@ -8490,7 +8490,7 @@
       "sos_rank": 378,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 450,
+      "prev_rank": 447,
       "prev_class_rank": 86,
       "prev_week_rank": 451,
       "prev_week_class_rank": 87
@@ -8528,7 +8528,7 @@
       "sos_rank": 409,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 447,
+      "prev_rank": 449,
       "prev_class_rank": 91,
       "prev_week_rank": 439,
       "prev_week_class_rank": 87
@@ -8547,7 +8547,7 @@
       "sos_rank": 371,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 452,
+      "prev_rank": 450,
       "prev_class_rank": 62,
       "prev_week_rank": 455,
       "prev_week_class_rank": 62
@@ -8566,7 +8566,7 @@
       "sos_rank": 519,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 453,
+      "prev_rank": 451,
       "prev_class_rank": 62,
       "prev_week_rank": 454,
       "prev_week_class_rank": 62
@@ -8585,7 +8585,7 @@
       "sos_rank": 303,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 449,
+      "prev_rank": 452,
       "prev_class_rank": 92,
       "prev_week_rank": 448,
       "prev_week_class_rank": 91
@@ -8604,7 +8604,7 @@
       "sos_rank": 427,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 455,
+      "prev_rank": 453,
       "prev_class_rank": 87,
       "prev_week_rank": 457,
       "prev_week_class_rank": 87
@@ -8623,8 +8623,8 @@
       "sos_rank": 399,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 456,
-      "prev_class_rank": 89,
+      "prev_rank": 454,
+      "prev_class_rank": 87,
       "prev_week_rank": 432,
       "prev_week_class_rank": 83
     },
@@ -8642,7 +8642,7 @@
       "sos_rank": 220,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 458,
+      "prev_rank": 455,
       "prev_class_rank": 88,
       "prev_week_rank": 468,
       "prev_week_class_rank": 90
@@ -8661,7 +8661,7 @@
       "sos_rank": 463,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 454,
+      "prev_rank": 456,
       "prev_class_rank": 88,
       "prev_week_rank": 459,
       "prev_week_class_rank": 90
@@ -8680,7 +8680,7 @@
       "sos_rank": 185,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 461,
+      "prev_rank": 457,
       "prev_class_rank": 63,
       "prev_week_rank": 463,
       "prev_week_class_rank": 63
@@ -8699,8 +8699,8 @@
       "sos_rank": 461,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 451,
-      "prev_class_rank": 87,
+      "prev_rank": 458,
+      "prev_class_rank": 89,
       "prev_week_rank": 452,
       "prev_week_class_rank": 88
     },
@@ -8718,7 +8718,7 @@
       "sos_rank": 413,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 457,
+      "prev_rank": 459,
       "prev_class_rank": 93,
       "prev_week_rank": 458,
       "prev_week_class_rank": 93
@@ -8737,7 +8737,7 @@
       "sos_rank": 394,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 459,
+      "prev_rank": 460,
       "prev_class_rank": 90,
       "prev_week_rank": 460,
       "prev_week_class_rank": 91
@@ -8756,7 +8756,7 @@
       "sos_rank": 284,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 460,
+      "prev_rank": 461,
       "prev_class_rank": 63,
       "prev_week_rank": 461,
       "prev_week_class_rank": 64
@@ -8794,7 +8794,7 @@
       "sos_rank": 323,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 464,
+      "prev_rank": 463,
       "prev_class_rank": 90,
       "prev_week_rank": 464,
       "prev_week_class_rank": 88
@@ -8813,7 +8813,7 @@
       "sos_rank": 489,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 463,
+      "prev_rank": 464,
       "prev_class_rank": 64,
       "prev_week_rank": 456,
       "prev_week_class_rank": 63
@@ -8870,8 +8870,8 @@
       "sos_rank": 492,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 472,
-      "prev_class_rank": 97,
+      "prev_rank": 467,
+      "prev_class_rank": 95,
       "prev_week_rank": 476,
       "prev_week_class_rank": 98
     },
@@ -8909,7 +8909,7 @@
       "games": 7,
       "current_weight": 0.875,
       "prev_rank": 469,
-      "prev_class_rank": 95,
+      "prev_class_rank": 96,
       "prev_week_rank": 472,
       "prev_week_class_rank": 96
     },
@@ -8928,7 +8928,7 @@
       "games": 7,
       "current_weight": 0.875,
       "prev_rank": 470,
-      "prev_class_rank": 96,
+      "prev_class_rank": 97,
       "prev_week_rank": 467,
       "prev_week_class_rank": 95
     },
@@ -8946,8 +8946,8 @@
       "sos_rank": 477,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 473,
-      "prev_class_rank": 93,
+      "prev_rank": 471,
+      "prev_class_rank": 91,
       "prev_week_rank": 475,
       "prev_week_class_rank": 93
     },
@@ -8965,8 +8965,8 @@
       "sos_rank": 434,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 467,
-      "prev_class_rank": 91,
+      "prev_rank": 472,
+      "prev_class_rank": 92,
       "prev_week_rank": 471,
       "prev_week_class_rank": 92
     },
@@ -8984,7 +8984,7 @@
       "sos_rank": 384,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 475,
+      "prev_rank": 473,
       "prev_class_rank": 98,
       "prev_week_rank": 481,
       "prev_week_class_rank": 99
@@ -9003,8 +9003,8 @@
       "sos_rank": 241,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 471,
-      "prev_class_rank": 92,
+      "prev_rank": 474,
+      "prev_class_rank": 93,
       "prev_week_rank": 477,
       "prev_week_class_rank": 94
     },
@@ -9022,7 +9022,7 @@
       "sos_rank": 543,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 474,
+      "prev_rank": 475,
       "prev_class_rank": 67,
       "prev_week_rank": 469,
       "prev_week_class_rank": 66
@@ -9060,7 +9060,7 @@
       "sos_rank": 181,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 478,
+      "prev_rank": 477,
       "prev_class_rank": 95,
       "prev_week_rank": 478,
       "prev_week_class_rank": 95
@@ -9079,8 +9079,8 @@
       "sos_rank": 402,
       "games": 11,
       "current_weight": 1.0,
-      "prev_rank": 479,
-      "prev_class_rank": 69,
+      "prev_rank": 478,
+      "prev_class_rank": 68,
       "prev_week_rank": 473,
       "prev_week_class_rank": 68
     },
@@ -9098,8 +9098,8 @@
       "sos_rank": 444,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 477,
-      "prev_class_rank": 68,
+      "prev_rank": 479,
+      "prev_class_rank": 69,
       "prev_week_rank": 482,
       "prev_week_class_rank": 71
     },
@@ -9136,8 +9136,8 @@
       "sos_rank": 336,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 483,
-      "prev_class_rank": 72,
+      "prev_rank": 481,
+      "prev_class_rank": 71,
       "prev_week_rank": 479,
       "prev_week_class_rank": 69
     },
@@ -9155,7 +9155,7 @@
       "sos_rank": 326,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 485,
+      "prev_rank": 482,
       "prev_class_rank": 99,
       "prev_week_rank": 474,
       "prev_week_class_rank": 97
@@ -9174,8 +9174,8 @@
       "sos_rank": 534,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 484,
-      "prev_class_rank": 73,
+      "prev_rank": 483,
+      "prev_class_rank": 72,
       "prev_week_rank": 485,
       "prev_week_class_rank": 74
     },
@@ -9193,8 +9193,8 @@
       "sos_rank": 487,
       "games": 4,
       "current_weight": 0.5,
-      "prev_rank": 481,
-      "prev_class_rank": 71,
+      "prev_rank": 484,
+      "prev_class_rank": 73,
       "prev_week_rank": 487,
       "prev_week_class_rank": 76
     },
@@ -9212,7 +9212,7 @@
       "sos_rank": 524,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 486,
+      "prev_rank": 485,
       "prev_class_rank": 74,
       "prev_week_rank": 486,
       "prev_week_class_rank": 75
@@ -9231,7 +9231,7 @@
       "sos_rank": 289,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 482,
+      "prev_rank": 486,
       "prev_class_rank": 96,
       "prev_week_rank": 488,
       "prev_week_class_rank": 96
@@ -9250,8 +9250,8 @@
       "sos_rank": 491,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 489,
-      "prev_class_rank": 76,
+      "prev_rank": 487,
+      "prev_class_rank": 75,
       "prev_week_rank": 484,
       "prev_week_class_rank": 73
     },
@@ -9269,8 +9269,8 @@
       "sos_rank": 467,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 487,
-      "prev_class_rank": 75,
+      "prev_rank": 488,
+      "prev_class_rank": 76,
       "prev_week_rank": 490,
       "prev_week_class_rank": 77
     },
@@ -9288,7 +9288,7 @@
       "sos_rank": 505,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 490,
+      "prev_rank": 489,
       "prev_class_rank": 77,
       "prev_week_rank": 491,
       "prev_week_class_rank": 78
@@ -9307,7 +9307,7 @@
       "sos_rank": 497,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 488,
+      "prev_rank": 490,
       "prev_class_rank": 100,
       "prev_week_rank": 489,
       "prev_week_class_rank": 100
@@ -9326,7 +9326,7 @@
       "sos_rank": 520,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 492,
+      "prev_rank": 491,
       "prev_class_rank": 97,
       "prev_week_rank": 493,
       "prev_week_class_rank": 97
@@ -9345,7 +9345,7 @@
       "sos_rank": 544,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 491,
+      "prev_rank": 492,
       "prev_class_rank": 78,
       "prev_week_rank": 492,
       "prev_week_class_rank": 79
@@ -9383,7 +9383,7 @@
       "sos_rank": 547,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 495,
+      "prev_rank": 494,
       "prev_class_rank": 79,
       "prev_week_rank": 480,
       "prev_week_class_rank": 70
@@ -9402,7 +9402,7 @@
       "sos_rank": 513,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 494,
+      "prev_rank": 495,
       "prev_class_rank": 99,
       "prev_week_rank": 495,
       "prev_week_class_rank": 99
@@ -9535,8 +9535,8 @@
       "sos_rank": 436,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 503,
-      "prev_class_rank": 83,
+      "prev_rank": 502,
+      "prev_class_rank": 82,
       "prev_week_rank": 499,
       "prev_week_class_rank": 81
     },
@@ -9554,8 +9554,8 @@
       "sos_rank": 548,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 502,
-      "prev_class_rank": 82,
+      "prev_rank": 503,
+      "prev_class_rank": 83,
       "prev_week_rank": 515,
       "prev_week_class_rank": 91
     },
@@ -9687,8 +9687,8 @@
       "sos_rank": 438,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 511,
-      "prev_class_rank": 88,
+      "prev_rank": 510,
+      "prev_class_rank": 87,
       "prev_week_rank": 507,
       "prev_week_class_rank": 85
     },
@@ -9706,8 +9706,8 @@
       "sos_rank": 456,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 510,
-      "prev_class_rank": 87,
+      "prev_rank": 511,
+      "prev_class_rank": 88,
       "prev_week_rank": 509,
       "prev_week_class_rank": 87
     },
@@ -9744,7 +9744,7 @@
       "sos_rank": null,
       "games": 0,
       "current_weight": 0.0,
-      "prev_rank": 514,
+      "prev_rank": 513,
       "prev_class_rank": 91,
       "prev_week_rank": 514,
       "prev_week_class_rank": 91
@@ -9763,7 +9763,7 @@
       "sos_rank": 445,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 513,
+      "prev_rank": 514,
       "prev_class_rank": 90,
       "prev_week_rank": 513,
       "prev_week_class_rank": 90
@@ -9820,8 +9820,8 @@
       "sos_rank": 381,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 519,
-      "prev_class_rank": 106,
+      "prev_rank": 517,
+      "prev_class_rank": 105,
       "prev_week_rank": 523,
       "prev_week_class_rank": 106
     },
@@ -9839,8 +9839,8 @@
       "sos_rank": 274,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 520,
-      "prev_class_rank": 104,
+      "prev_rank": 518,
+      "prev_class_rank": 103,
       "prev_week_rank": 518,
       "prev_week_class_rank": 103
     },
@@ -9858,7 +9858,7 @@
       "sos_rank": 542,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 521,
+      "prev_rank": 519,
       "prev_class_rank": 92,
       "prev_week_rank": 516,
       "prev_week_class_rank": 92
@@ -9877,8 +9877,8 @@
       "sos_rank": 517,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 517,
-      "prev_class_rank": 103,
+      "prev_rank": 520,
+      "prev_class_rank": 104,
       "prev_week_rank": 521,
       "prev_week_class_rank": 104
     },
@@ -9896,8 +9896,8 @@
       "sos_rank": 387,
       "games": 10,
       "current_weight": 1.0,
-      "prev_rank": 518,
-      "prev_class_rank": 105,
+      "prev_rank": 521,
+      "prev_class_rank": 106,
       "prev_week_rank": 519,
       "prev_week_class_rank": 105
     },
@@ -9934,8 +9934,8 @@
       "sos_rank": 528,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 524,
-      "prev_class_rank": 95,
+      "prev_rank": 523,
+      "prev_class_rank": 94,
       "prev_week_rank": 526,
       "prev_week_class_rank": 96
     },
@@ -9953,8 +9953,8 @@
       "sos_rank": 403,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 523,
-      "prev_class_rank": 94,
+      "prev_rank": 524,
+      "prev_class_rank": 95,
       "prev_week_rank": 524,
       "prev_week_class_rank": 95
     },
@@ -9972,7 +9972,7 @@
       "sos_rank": 253,
       "games": 7,
       "current_weight": 0.875,
-      "prev_rank": 526,
+      "prev_rank": 525,
       "prev_class_rank": 105,
       "prev_week_rank": 525,
       "prev_week_class_rank": 105
@@ -9991,7 +9991,7 @@
       "sos_rank": 512,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 525,
+      "prev_rank": 526,
       "prev_class_rank": 96,
       "prev_week_rank": 520,
       "prev_week_class_rank": 93
@@ -10048,7 +10048,7 @@
       "sos_rank": 481,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 530,
+      "prev_rank": 529,
       "prev_class_rank": 106,
       "prev_week_rank": 528,
       "prev_week_class_rank": 106
@@ -10067,7 +10067,7 @@
       "sos_rank": 329,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 529,
+      "prev_rank": 530,
       "prev_class_rank": 107,
       "prev_week_rank": 529,
       "prev_week_class_rank": 107
@@ -10181,8 +10181,8 @@
       "sos_rank": 483,
       "games": 8,
       "current_weight": 1.0,
-      "prev_rank": 537,
-      "prev_class_rank": 103,
+      "prev_rank": 536,
+      "prev_class_rank": 102,
       "prev_week_rank": 538,
       "prev_week_class_rank": 104
     },
@@ -10200,8 +10200,8 @@
       "sos_rank": 468,
       "games": 5,
       "current_weight": 0.625,
-      "prev_rank": 538,
-      "prev_class_rank": 104,
+      "prev_rank": 537,
+      "prev_class_rank": 103,
       "prev_week_rank": 539,
       "prev_week_class_rank": 105
     },
@@ -10219,8 +10219,8 @@
       "sos_rank": 511,
       "games": 9,
       "current_weight": 1.0,
-      "prev_rank": 536,
-      "prev_class_rank": 102,
+      "prev_rank": 538,
+      "prev_class_rank": 104,
       "prev_week_rank": 533,
       "prev_week_class_rank": 100
     },
@@ -10390,8 +10390,8 @@
       "sos_rank": 460,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 548,
-      "prev_class_rank": 111,
+      "prev_rank": 547,
+      "prev_class_rank": 110,
       "prev_week_rank": 546,
       "prev_week_class_rank": 110
     },
@@ -10409,8 +10409,8 @@
       "sos_rank": 466,
       "games": 6,
       "current_weight": 0.75,
-      "prev_rank": 547,
-      "prev_class_rank": 110,
+      "prev_rank": 548,
+      "prev_class_rank": 111,
       "prev_week_rank": 548,
       "prev_week_class_rank": 111
     },
@@ -10472,6 +10472,6 @@
       "prev_week_class_rank": 113
     }
   ],
-  "prev_rank_date": "2026-12-24",
+  "prev_rank_date": "2026-12-25",
   "prev_week_date": "2026-12-21"
 }
