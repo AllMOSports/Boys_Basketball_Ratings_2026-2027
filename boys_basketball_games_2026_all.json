@@ -25000,7 +25000,7 @@
     "team2_classified": true,
     "score2": 60,
     "forfeit": false,
-    "overtime": false
+    "overtime": true
   },
   {
     "date": "2026-12-21",
@@ -25917,6 +25917,17 @@
   },
   {
     "date": "2026-12-26",
+    "team1": "Cabool",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Alton",
+    "team2_classified": true,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-26",
     "team1": "Clever",
     "team1_classified": true,
     "score1": null,
@@ -26098,6 +26109,17 @@
     "score1": null,
     "team2": "East Prairie",
     "team2_classified": true,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-26",
+    "team1": "Ladue Horton Watkins",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Edwardsville(Edwardsville , IL)",
+    "team2_classified": false,
     "score2": null,
     "forfeit": false,
     "overtime": false

@@ -17160,7 +17160,7 @@
     "team2": "Paseo Academy",
     "score2": 60,
     "forfeit": false,
-    "overtime": false
+    "overtime": true
   },
   {
     "date": "2026-12-21",
@@ -17734,6 +17734,15 @@
     "team1": "SLUH",
     "score1": null,
     "team2": "Hazelwood East",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-26",
+    "team1": "Cabool",
+    "score1": null,
+    "team2": "Alton",
     "score2": null,
     "forfeit": false,
     "overtime": false

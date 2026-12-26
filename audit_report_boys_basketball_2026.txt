@@ -1,21 +1,11 @@
-Boys Basketball data check - Fri, Dec 25
-Ratings updated December 25, 2026 at 02:50 AM
+Boys Basketball data check - Sat, Dec 26
+Ratings updated December 26, 2026 at 02:50 AM
 
-== MISSING SCORES (7 new, 72 reported before)
-2026-12-22  Versailles vs Blair Oaks
+== MISSING SCORES (2 new, 79 reported before)
+2026-12-23  Pleasant Hill vs East Newton
 
-2026-12-22  Kirksville vs Central (St. Joseph)
-
-2026-12-22  Worth County vs Crest Ridge
-
-2026-12-22  King City vs Grundy County with Newtown-Harris
-
-2026-12-22  Knox County vs Highland
-
-2026-12-22  Tina-Avalon with Hale vs Scotland County
-
-2026-12-22  Hardin-Central vs Wellsville-Middletown
+2026-12-23  SLUH vs Hazelwood East
 
 
-87 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+94 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in boys_basketball_manual_name_overrides.json.

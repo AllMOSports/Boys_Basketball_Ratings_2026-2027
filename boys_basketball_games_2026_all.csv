@@ -2271,7 +2271,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-21,Meadville,True,44,"Nodaway Valley(Greenfield , IA)",False,62,False,False
 2026-12-21,Wellington-Napoleon,True,55,Norborne,True,38,False,False
 2026-12-21,Brashear,True,21,North Shelby,True,73,False,False
-2026-12-21,New Bloomfield,True,66,Paseo Academy,True,60,False,False
+2026-12-21,New Bloomfield,True,66,Paseo Academy,True,60,False,True
 2026-12-21,Bishop LeBlond,True,57,Plattsburg,True,52,False,False
 2026-12-21,Stewartsville with Osborn,True,45,Princeton,True,44,False,False
 2026-12-21,Advance,True,33,Scott City,True,76,False,False
@@ -2355,6 +2355,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-23,Christian Brothers College,True,64,Parkway Central,True,52,False,False
 2026-12-23,Pleasant Hill,True,,East Newton,True,,False,False
 2026-12-23,SLUH,True,,Hazelwood East,True,,False,False
+2026-12-26,Cabool,True,,Alton,True,,False,False
 2026-12-26,Clever,True,,Ava,True,,False,False
 2026-12-26,Confluence Prep Academy Charter,True,,Bayless,True,,False,False
 2026-12-26,Charleston,True,,Bell City,True,,False,False
@@ -2372,6 +2373,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-26,Salem,True,,Dora,True,,False,False
 2026-12-26,Risco,True,,East Carter,True,,False,False
 2026-12-26,Portageville,True,,East Prairie,True,,False,False
+2026-12-26,Ladue Horton Watkins,True,,"Edwardsville(Edwardsville , IL)",False,,False,False
 2026-12-26,Norwood,True,,Eminence,True,,False,False
 2026-12-26,McAuley Catholic,True,,Everton,True,,False,False
 2026-12-26,St. Louis Patriots Sr.,False,,Hazelwood Central,True,,False,False

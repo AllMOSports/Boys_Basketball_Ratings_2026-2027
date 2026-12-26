@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated": "2026-12-25T08:50:24.577729+00:00",
+  "generated": "2026-12-26T08:50:31.961102+00:00",
   "teams": {
     "Greenville": [
       {
@@ -26983,6 +26983,21 @@
         "overtime": false
       },
       {
+        "date": "2026-12-26",
+        "opponent": "Edwardsville(Edwardsville , IL)",
+        "home_away": null,
+        "team_score": null,
+        "opp_score": null,
+        "result": null,
+        "predicted_team_score": null,
+        "predicted_opp_score": null,
+        "off_delta": null,
+        "def_delta": null,
+        "ovr_delta": null,
+        "forfeit": false,
+        "overtime": false
+      },
+      {
         "date": "2027-01-05",
         "opponent": "Parkway West",
         "home_away": null,
@@ -30167,7 +30182,7 @@
         "def_delta": -17.9,
         "ovr_delta": -7.06,
         "forfeit": false,
-        "overtime": false
+        "overtime": true
       },
       {
         "date": "2026-12-22",
@@ -70169,6 +70184,21 @@
         "overtime": false
       },
       {
+        "date": "2026-12-26",
+        "opponent": "Cabool",
+        "home_away": null,
+        "team_score": null,
+        "opp_score": null,
+        "result": null,
+        "predicted_team_score": 70.35,
+        "predicted_opp_score": 49.41,
+        "off_delta": null,
+        "def_delta": null,
+        "ovr_delta": null,
+        "forfeit": false,
+        "overtime": false
+      },
+      {
         "date": "2027-01-05",
         "opponent": "Dora",
         "home_away": null,
@@ -71962,6 +71992,21 @@
         "off_delta": 12.03,
         "def_delta": 7.51,
         "ovr_delta": 19.54,
+        "forfeit": false,
+        "overtime": false
+      },
+      {
+        "date": "2026-12-26",
+        "opponent": "Alton",
+        "home_away": null,
+        "team_score": null,
+        "opp_score": null,
+        "result": null,
+        "predicted_team_score": 49.41,
+        "predicted_opp_score": 70.35,
+        "off_delta": null,
+        "def_delta": null,
+        "ovr_delta": null,
         "forfeit": false,
         "overtime": false
       },
@@ -152811,7 +152856,7 @@
         "def_delta": -10.84,
         "ovr_delta": 7.06,
         "forfeit": false,
-        "overtime": false
+        "overtime": true
       },
       {
         "date": "2027-01-05",
@@ -182363,6 +182408,23 @@
         "team_score": 70,
         "opp_score": 52,
         "result": "W",
+        "predicted_team_score": null,
+        "predicted_opp_score": null,
+        "off_delta": null,
+        "def_delta": null,
+        "ovr_delta": null,
+        "forfeit": false,
+        "overtime": false
+      }
+    ],
+    "Edwardsville(Edwardsville , IL)": [
+      {
+        "date": "2026-12-26",
+        "opponent": "Ladue Horton Watkins",
+        "home_away": null,
+        "team_score": null,
+        "opp_score": null,
+        "result": null,
         "predicted_team_score": null,
         "predicted_opp_score": null,
         "off_delta": null,

@@ -1905,7 +1905,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-21,North Callaway,58,Montgomery County,40,False,False
 2026-12-21,Wellington-Napoleon,55,Norborne,38,False,False
 2026-12-21,Brashear,21,North Shelby,73,False,False
-2026-12-21,New Bloomfield,66,Paseo Academy,60,False,False
+2026-12-21,New Bloomfield,66,Paseo Academy,60,False,True
 2026-12-21,Bishop LeBlond,57,Plattsburg,52,False,False
 2026-12-21,Stewartsville with Osborn,45,Princeton,44,False,False
 2026-12-21,Advance,33,Scott City,76,False,False
@@ -1970,6 +1970,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-23,Christian Brothers College,64,Parkway Central,52,False,False
 2026-12-23,Pleasant Hill,,East Newton,,False,False
 2026-12-23,SLUH,,Hazelwood East,,False,False
+2026-12-26,Cabool,,Alton,,False,False
 2026-12-26,Clever,,Ava,,False,False
 2026-12-26,Confluence Prep Academy Charter,,Bayless,,False,False
 2026-12-26,Charleston,,Bell City,,False,False
