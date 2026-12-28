@@ -1,18 +1,7 @@
-Boys Basketball data check - Sun, Dec 27
-Ratings updated December 27, 2026 at 02:50 AM
+Boys Basketball data check - Mon, Dec 28
+Ratings updated December 28, 2026 at 02:50 AM
 
-== WAY OFF THE PROJECTION (2 new, 9 reported before)
-2026-11-23  Excelsior Springs 51-55 Marshall
-    ratings expected Marshall by 21; Marshall won by only 4
-    remove: {"date": "2026-11-23", "team1": "Excelsior Springs", "team2": "Marshall"}
+Nothing new to check today.
 
-2026-12-26  Greenwood 51-46 Reeds Spring
-    ratings expected Greenwood by 30; Greenwood won by only 5
-    remove: {"date": "2026-12-26", "team1": "Greenwood", "team2": "Reeds Spring"}
-
-== MISSING SCORES (1 new, 84 reported before)
-2026-12-24  Pleasant Hill vs East Newton
-
-
-99 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+96 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in boys_basketball_manual_name_overrides.json.
