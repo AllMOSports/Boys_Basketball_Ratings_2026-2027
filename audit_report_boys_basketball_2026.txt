@@ -1,7 +1,25 @@
-Boys Basketball data check - Mon, Dec 28
-Ratings updated December 28, 2026 at 02:50 AM
+Boys Basketball data check - Tue, Dec 29
+Ratings updated December 29, 2026 at 02:50 AM
 
-Nothing new to check today.
+== MISSING SCORES (9 new, 66 reported before)
+2026-12-26  Clever vs Ava
 
-96 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+2026-12-26  Confluence Prep Academy Charter vs Bayless
+
+2026-12-26  Collegiate School of Med-Bio Science with Central Visual and Performing Arts vs Bishop DuBourg
+
+2026-12-26  Branson vs Buffalo
+
+2026-12-26  Richland (Essex) vs Dexter
+
+2026-12-26  Marquette vs Hickman
+
+2026-12-26  West Plains vs Kickapoo
+
+2026-12-26  Miller vs Marshfield
+
+2026-12-26  Strafford vs Willard
+
+
+83 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in boys_basketball_manual_name_overrides.json.
