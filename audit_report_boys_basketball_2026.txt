@@ -1,20 +1,20 @@
 Boys Basketball data check - Wed, Dec 30
-Ratings updated December 29, 2026 at 02:50 AM
+Ratings updated December 30, 2026 at 08:32 AM
 
-== RECORD VS MSHSAA (3 new)
-Poplar Bluff: ours 3-3, MSHSAA 5-3 (2 game(s) on MSHSAA's record that aren't in our games)
+== TWO GAMES ONE DAY (2 new, 1 reported before)
+Koshkonong has 2 games on 2026-12-29:
+    2026-12-29  Lutie 28-66 Koshkonong
+    2026-12-29  Couch 56-83 Koshkonong
 
-Marshfield: ours 5-3, MSHSAA 6-4 (2 game(s) on MSHSAA's record that aren't in our games)
+Savannah has 2 games on 2026-12-29:
+    2026-12-29  West Nodaway with Nodaway-Holt 58-66 Savannah
+    2026-12-29  North Andrew 46-34 Savannah
 
-Advance: ours 4-3, MSHSAA 5-4 (2 game(s) on MSHSAA's record that aren't in our games)
-
-== MISSING SCORES (3 new, 75 reported before)
-2026-12-27  Winnetonka vs Center
-
-2026-12-27  Marquette vs Hickman
-
-2026-12-27  Barstow vs Raytown South
+== WAY OFF THE PROJECTION (1 new, 10 reported before)
+2026-12-29  North Andrew 46-34 Savannah
+    ratings expected Savannah by 21; Savannah lost
+    remove: {"date": "2026-12-29", "team1": "North Andrew", "team2": "Savannah"}
 
 
-92 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+84 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in boys_basketball_manual_name_overrides.json.
