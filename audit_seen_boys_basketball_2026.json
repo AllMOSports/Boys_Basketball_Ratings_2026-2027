@@ -163,6 +163,9 @@
 "miss_score|2026-12-26|Richland (Essex)|Dexter",
 "miss_score|2026-12-26|Strafford|Willard",
 "miss_score|2026-12-26|West Plains|Kickapoo",
+"miss_score|2026-12-27|Barstow|Raytown South",
+"miss_score|2026-12-27|Marquette|Hickman",
+"miss_score|2026-12-27|Winnetonka|Center",
 "miss|2026-11-20|Believe Acad Charter|Soldan International Studies",
 "miss|2026-11-23|Excelsior Springs|Marshall",
 "miss|2026-11-24|St. Charles|St. Charles West",
@@ -182,5 +185,8 @@
 "odd|2026-12-04|Mercer|Penney",
 "odd|2026-12-05|Stoutland|Crocker",
 "odd|2026-12-10|Naylor|Cooter",
-"odd|2026-12-17|Gloria Deo Academy|Greenwood"
+"odd|2026-12-17|Gloria Deo Academy|Greenwood",
+"rec|Advance|4-3|5-4",
+"rec|Marshfield|5-3|6-4",
+"rec|Poplar Bluff|3-3|5-3"
 ]

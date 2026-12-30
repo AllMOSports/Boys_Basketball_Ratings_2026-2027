@@ -1,25 +1,20 @@
-Boys Basketball data check - Tue, Dec 29
+Boys Basketball data check - Wed, Dec 30
 Ratings updated December 29, 2026 at 02:50 AM
 
-== MISSING SCORES (9 new, 66 reported before)
-2026-12-26  Clever vs Ava
+== RECORD VS MSHSAA (3 new)
+Poplar Bluff: ours 3-3, MSHSAA 5-3 (2 game(s) on MSHSAA's record that aren't in our games)
 
-2026-12-26  Confluence Prep Academy Charter vs Bayless
+Marshfield: ours 5-3, MSHSAA 6-4 (2 game(s) on MSHSAA's record that aren't in our games)
 
-2026-12-26  Collegiate School of Med-Bio Science with Central Visual and Performing Arts vs Bishop DuBourg
+Advance: ours 4-3, MSHSAA 5-4 (2 game(s) on MSHSAA's record that aren't in our games)
 
-2026-12-26  Branson vs Buffalo
+== MISSING SCORES (3 new, 75 reported before)
+2026-12-27  Winnetonka vs Center
 
-2026-12-26  Richland (Essex) vs Dexter
+2026-12-27  Marquette vs Hickman
 
-2026-12-26  Marquette vs Hickman
-
-2026-12-26  West Plains vs Kickapoo
-
-2026-12-26  Miller vs Marshfield
-
-2026-12-26  Strafford vs Willard
+2026-12-27  Barstow vs Raytown South
 
 
-83 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+92 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in boys_basketball_manual_name_overrides.json.
