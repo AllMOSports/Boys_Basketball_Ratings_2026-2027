@@ -15,7 +15,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-08,no score,Duchesne,,Maplewood-Richmond Hts.,,True
 2026-12-08,no score,Liberty Christian Sr.,,Missouri Military Academy,,False
 2026-12-08,no score,Cainsville with Ridgeway,,Osborn,,False
-2026-12-10,no score,Wellsville-Middletown,,Missouri Military Academy,,True
 2026-12-10,no score,Clayton,,Parkway South,,True
 2026-12-11,no score,DeLaSalle Charter (KC),,Hogan Prep Academy Charter,,True
 2026-12-11,no score,Maplewood-Richmond Hts.,,McKinley Classical Leadership,,True
@@ -35,7 +34,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-15,no score,Pembroke Hill,,"Blue Valley Southwest(Overland Park, KS)",,False
 2026-12-15,no score,DeSoto,,Central (Park Hills),,True
 2026-12-15,no score,Missouri Warriors Basketball HSA,,Chadwick,,False
-2026-12-15,no score,Meadow Heights,,Delta,,True
 2026-12-15,no score,Lesterville,,East Carter,,True
 2026-12-15,no score,St. Charles,,Ft. Zumwalt East,,True
 2026-12-15,no score,University City,,Jennings,,True
@@ -54,7 +52,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-17,no score,Bronaugh,,Hume,,True
 2026-12-17,no score,Ft. Zumwalt East,,Parkway South,,True
 2026-12-18,no score,Atlanta,,Brashear,,True
-2026-12-18,no score,Hogan Prep Academy Charter,,Cassville,,True
 2026-12-18,no score,St. Paul Lutheran (Farmington),,Central (Park Hills),,True
 2026-12-18,no score,Maryville,,Central (St. Joseph),,True
 2026-12-18,no score,Woodland,,Dexter,,True
@@ -63,8 +60,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-18,no score,Winston with North Daviess,,"Lamoni(Lamoni, IA)",,False
 2026-12-18,no score,Penney,,Lathrop,,True
 2026-12-18,no score,Lutheran North,,Lutheran St. Charles,,True
-2026-12-18,no score,Bismarck,,Meadow Heights,,True
-2026-12-18,no score,North MO Knights HSA,,Scotland County,,False
 2026-12-18,no score,Osceola,,Sherwood,,True
 2026-12-18,no score,Milan,,South Harrison,,True
 2026-12-18,no score,Crystal City,,Valley,,True
@@ -73,11 +68,9 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-19,no score,Northwestern (Mendon) with Bosworth,,Kingsville,,True
 2026-12-19,no score,Couch,,"Mammoyh Spring(Mammoth Spring, AR)",,False
 2026-12-19,no score,Confluence Prep Academy Charter,,"Nashville(Nashville, IL)",,False
-2026-12-19,no score,Faith Christian Academy,,North Platte,,True
 2026-12-19,no score,Pembroke Hill,,"Shawnee Mission East(Prairie Village, KS)",,False
 2026-12-19,no score,Staley,,"Southmore, Oklahoma(Southmore, OK)",,False
 2026-12-19,no score,Confluence Prep Academy Charter,,Washington,,True
-2026-12-21,no score,"Berryville(Berryville, AR)",,Blue Eye,,False
 2026-12-21,no score,South Shelby,,Clopton,,True
 2026-12-21,no score,New Heights Christian,,Lincoln College Prep,,True
 2026-12-21,no score,Logan-Rogersville,,"Little Rock Catholic(Little Rock, AR)",,False
@@ -92,21 +85,16 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-22,no score,Normandy Collaborative,,"Lovejoy(Lovejoy, IL)",,False
 2026-12-22,no score,"Althoff Catholic(Belleville, IL)",,Oakville,,False
 2026-12-22,no score,"Anna-Jonesboro HS(Anna, IL)",,Saxony Lutheran,,False
-2026-12-22,no score,Tina-Avalon with Hale,,Scotland County,,True
 2026-12-22,no score,University Academy Charter,,"St. Thomas Aquinas(Overland Park, KS)",,False
-2026-12-22,no score,Hardin-Central,,Wellsville-Middletown,,True
 2026-12-23,no score,Pleasant Hill,,East Newton,,True
 2026-12-26,no score,Clever,,Ava,,True
 2026-12-26,no score,Confluence Prep Academy Charter,,Bayless,,True
 2026-12-26,no score,Collegiate School of Med-Bio Science with Central Visual and Performing Arts,,Bishop DuBourg,,True
 2026-12-26,no score,Branson,,Buffalo,,True
 2026-12-26,no score,Richland (Essex),,Dexter,,True
-2026-12-26,no score,Ladue Horton Watkins,,"Edwardsville(Edwardsville , IL)",,False
 2026-12-26,no score,St. Louis Patriots Sr.,,Hazelwood Central,,False
 2026-12-26,no score,Marquette,,Hickman,,True
-2026-12-26,no score,Strafford,,Willard,,True
 2026-12-27,no score,Marquette,,Hickman,,True
-2026-12-28,no score,Gateway Science Charter,,Affton,,True
 2026-12-28,no score,Fox,,Central (St. Joseph),,True
 2026-12-28,no score,Caruthersville,,"East Ponisett County(Lepanto , AR)",,False
 2026-12-28,no score,Miller Career Academy,,"Harding(Memphis, TN)",,False
@@ -114,6 +102,20 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-28,no score,De Smet Jesuit,,Hickman,,True
 2026-12-28,no score,Cardinal Ritter,,Jennings,,True
 2026-12-28,no score,Monett,,"Miami(Miami, OK)",,False
-2026-12-28,no score,Southern Boone,,"North Little Rock(Little Rock, AR)",,False
 2026-12-28,no score,Soldan International Studies,,Roosevelt,,True
-2026-12-28,no score,Capital City,,"Tupelo(Tupelo , MS)",,False
+2026-12-29,no score,Delta,,Advance,,True
+2026-12-29,no score,Roosevelt,,Affton,,True
+2026-12-29,no score,Brunswick,,Blair Oaks,,True
+2026-12-29,no score,Neelyville,,Bloomfield,,True
+2026-12-29,no score,Plattsburg,,Cameron,,True
+2026-12-29,no score,Salisbury,,Centralia,,True
+2026-12-29,no score,Duchesne,,Ft. Zumwalt North,,True
+2026-12-29,no score,Collegiate School of Med-Bio Science with Central Visual and Performing Arts,,Hancock,,True
+2026-12-29,no score,Helias Catholic,,Jefferson City,,True
+2026-12-29,no score,Warrenton,,Kirksville,,True
+2026-12-29,no score,Fort Osage,,Lincoln College Prep,,True
+2026-12-29,no score,Winston with North Daviess,,Norborne,,True
+2026-12-29,no score,North MO Knights HSA,,Penney,,False
+2026-12-29,no score,Rock Port,,Princeton,,True
+2026-12-29,no score,Gateway Science Charter,,Soldan International Studies,,True
+2026-12-29,no score,Poplar Bluff,,"Urbana(Urbana, IL)",,False

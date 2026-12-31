@@ -1,20 +1,17 @@
-Boys Basketball data check - Wed, Dec 30
-Ratings updated December 30, 2026 at 08:32 AM
+Boys Basketball data check - Thu, Dec 31
+Ratings updated December 31, 2026 at 02:50 AM
 
-== TWO GAMES ONE DAY (2 new, 1 reported before)
-Koshkonong has 2 games on 2026-12-29:
-    2026-12-29  Lutie 28-66 Koshkonong
-    2026-12-29  Couch 56-83 Koshkonong
+== MISSING SCORES (5 new, 60 reported before)
+2026-12-28  Fox vs Central (St. Joseph)
 
-Savannah has 2 games on 2026-12-29:
-    2026-12-29  West Nodaway with Nodaway-Holt 58-66 Savannah
-    2026-12-29  North Andrew 46-34 Savannah
+2026-12-28  Timberland vs Hazelwood West
 
-== WAY OFF THE PROJECTION (1 new, 10 reported before)
-2026-12-29  North Andrew 46-34 Savannah
-    ratings expected Savannah by 21; Savannah lost
-    remove: {"date": "2026-12-29", "team1": "North Andrew", "team2": "Savannah"}
+2026-12-28  De Smet Jesuit vs Hickman
+
+2026-12-28  Cardinal Ritter vs Jennings
+
+2026-12-28  Soldan International Studies vs Roosevelt
 
 
-84 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+79 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in boys_basketball_manual_name_overrides.json.
