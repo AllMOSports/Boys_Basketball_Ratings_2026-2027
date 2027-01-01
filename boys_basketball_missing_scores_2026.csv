@@ -27,7 +27,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-14,no score,Parkway West,,Lindbergh,,True
 2026-12-14,no score,Newburg,,Macks Creek,,True
 2026-12-14,no score,Parkway South,,McCluer,,True
-2026-12-14,no score,Brentwood,,McKinley Classical Leadership,,True
 2026-12-14,no score,Lutie,,Niangua,,True
 2026-12-14,no score,Dexter,,Richland (Essex),,True
 2026-12-14,no score,Greenfield,,Verona,,True
@@ -81,7 +80,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-22,no score,Worth County,,Crest Ridge,,True
 2026-12-22,no score,Lighthouse Sr. High,,Galena,,False
 2026-12-22,no score,King City,,Grundy County with Newtown-Harris,,True
-2026-12-22,no score,Knox County,,Highland,,True
 2026-12-22,no score,Normandy Collaborative,,"Lovejoy(Lovejoy, IL)",,False
 2026-12-22,no score,"Althoff Catholic(Belleville, IL)",,Oakville,,False
 2026-12-22,no score,"Anna-Jonesboro HS(Anna, IL)",,Saxony Lutheran,,False
@@ -91,31 +89,33 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-26,no score,Confluence Prep Academy Charter,,Bayless,,True
 2026-12-26,no score,Collegiate School of Med-Bio Science with Central Visual and Performing Arts,,Bishop DuBourg,,True
 2026-12-26,no score,Branson,,Buffalo,,True
-2026-12-26,no score,Richland (Essex),,Dexter,,True
 2026-12-26,no score,St. Louis Patriots Sr.,,Hazelwood Central,,False
 2026-12-26,no score,Marquette,,Hickman,,True
-2026-12-27,no score,Marquette,,Hickman,,True
+2026-12-28,no score,Spokane,,Camdenton,,True
 2026-12-28,no score,Fox,,Central (St. Joseph),,True
 2026-12-28,no score,Caruthersville,,"East Ponisett County(Lepanto , AR)",,False
 2026-12-28,no score,Miller Career Academy,,"Harding(Memphis, TN)",,False
 2026-12-28,no score,Timberland,,Hazelwood West,,True
-2026-12-28,no score,De Smet Jesuit,,Hickman,,True
-2026-12-28,no score,Cardinal Ritter,,Jennings,,True
-2026-12-28,no score,Monett,,"Miami(Miami, OK)",,False
 2026-12-28,no score,Soldan International Studies,,Roosevelt,,True
-2026-12-29,no score,Delta,,Advance,,True
 2026-12-29,no score,Roosevelt,,Affton,,True
-2026-12-29,no score,Brunswick,,Blair Oaks,,True
 2026-12-29,no score,Neelyville,,Bloomfield,,True
 2026-12-29,no score,Plattsburg,,Cameron,,True
-2026-12-29,no score,Salisbury,,Centralia,,True
-2026-12-29,no score,Duchesne,,Ft. Zumwalt North,,True
 2026-12-29,no score,Collegiate School of Med-Bio Science with Central Visual and Performing Arts,,Hancock,,True
-2026-12-29,no score,Helias Catholic,,Jefferson City,,True
-2026-12-29,no score,Warrenton,,Kirksville,,True
 2026-12-29,no score,Fort Osage,,Lincoln College Prep,,True
 2026-12-29,no score,Winston with North Daviess,,Norborne,,True
 2026-12-29,no score,North MO Knights HSA,,Penney,,False
-2026-12-29,no score,Rock Port,,Princeton,,True
 2026-12-29,no score,Gateway Science Charter,,Soldan International Studies,,True
 2026-12-29,no score,Poplar Bluff,,"Urbana(Urbana, IL)",,False
+2026-12-30,no score,Soldan International Studies,,Affton,,True
+2026-12-30,no score,Southern Boone,,"Bishop Miege(Roeland Park, KS)",,False
+2026-12-30,no score,St. Charles West,,"Breese Central(Breese, IL)",,False
+2026-12-30,no score,Tarkio with Fairfax,,Cainsville with Ridgeway,,True
+2026-12-30,no score,Gateway Legacy Sr. H.,,Crossroads Prep Charter,,False
+2026-12-30,no score,Hillsboro,,DeSoto,,True
+2026-12-30,no score,Springfield Catholic,,Greenwood,,True
+2026-12-30,no score,Valley,,Kingston,,True
+2026-12-30,no score,Troy Buchanan,,Moberly,,True
+2026-12-30,no score,Forsyth,,"Morrilton(Morrilton, AR)",,False
+2026-12-30,no score,Gateway Science Charter,,Roosevelt,,True
+2026-12-30,no score,Plattsburg,,Savannah,,True
+2026-12-30,no score,St. Dominic,,Sikeston,,True

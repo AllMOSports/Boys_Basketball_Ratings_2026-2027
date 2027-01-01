@@ -1,17 +1,23 @@
-Boys Basketball data check - Thu, Dec 31
-Ratings updated December 31, 2026 at 02:50 AM
+Boys Basketball data check - Fri, Jan 1
+Ratings updated January 01, 2027 at 02:50 AM
 
-== MISSING SCORES (5 new, 60 reported before)
-2026-12-28  Fox vs Central (St. Joseph)
+== MISSING SCORES (8 new, 59 reported before)
+2026-12-28  Spokane vs Camdenton
 
-2026-12-28  Timberland vs Hazelwood West
+2026-12-29  Roosevelt vs Affton
 
-2026-12-28  De Smet Jesuit vs Hickman
+2026-12-29  Neelyville vs Bloomfield
 
-2026-12-28  Cardinal Ritter vs Jennings
+2026-12-29  Plattsburg vs Cameron
 
-2026-12-28  Soldan International Studies vs Roosevelt
+2026-12-29  Collegiate School of Med-Bio Science with Central Visual and Performing Arts vs Hancock
+
+2026-12-29  Fort Osage vs Lincoln College Prep
+
+2026-12-29  Winston with North Daviess vs Norborne
+
+2026-12-29  Gateway Science Charter vs Soldan International Studies
 
 
-79 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+78 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in boys_basketball_manual_name_overrides.json.

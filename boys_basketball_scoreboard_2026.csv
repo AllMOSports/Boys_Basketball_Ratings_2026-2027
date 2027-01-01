@@ -587,6 +587,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-03,Strafford,51,Mountain Grove,45
 2026-12-03,Bunceton,30,New Bloomfield,63
 2026-12-03,Concordia,64,Norborne,28
+2026-12-03,Webster Groves,95,Normandy Collaborative,30
 2026-12-03,Union Star,42,Northeast Nodaway,58
 2026-12-03,Eugene,51,Osage,55
 2026-12-03,Helias Catholic,81,Parkview,63
@@ -748,6 +749,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-04,School of the Ozarks,79,Verona,48
 2026-12-04,Belle,48,Vienna,50
 2026-12-04,Kennett,41,Waynesville,59
+2026-12-04,John Burroughs,70,Webster Groves,74
 2026-12-04,Kingsville,37,Wellington-Napoleon,67
 2026-12-04,Faith Christian Academy,46,West Nodaway with Nodaway-Holt,49
 2026-12-04,Willard,54,West Plains,60
@@ -1881,6 +1883,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-22,Mountain Grove,55,Eldon,46
 2026-12-22,Niangua,64,Fair Play,21
 2026-12-22,New Heights Christian,45,Grandview,68
+2026-12-22,Knox County,53,Highland,64
 2026-12-22,Kickapoo,64,Hillcrest,71
 2026-12-22,Verona,63,Hurley,51
 2026-12-22,Climax Springs,63,Iberia,90
@@ -1928,6 +1931,8 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-26,Scott County Central,48,Chaffee,87
 2026-12-26,Mountain Grove,71,Crane,61
 2026-12-26,Fredericktown,80,Crystal City,34
+2026-12-26,Notre Dame (Cape Girardeau),69,Delta,31
+2026-12-26,Richland (Essex),21,Dexter,108
 2026-12-26,Gainesville,62,Dixon,88
 2026-12-26,Kennett,56,Doniphan,46
 2026-12-26,Salem,84,Dora,45
@@ -1965,6 +1970,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-27,Blue Springs South,70,Belton,50
 2026-12-27,Winnetonka,60,Center,59
 2026-12-27,Jennings,60,Hazelwood Central,57
+2026-12-27,Marquette,62,Hickman,65
 2026-12-27,Liberty (Wentzville),54,Lafayette (Wildwood),56
 2026-12-27,Raytown,45,Lee's Summit West,63
 2026-12-27,Northeast (Kansas City),51,Liberty,102
@@ -1993,7 +1999,9 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-28,Humansville,24,Climax Springs,42
 2026-12-28,Stoutland,83,Crocker,109
 2026-12-28,West County,84,Crystal City,33
+2026-12-28,Oak Ridge,60,Delta,68
 2026-12-28,Potosi,73,DeSoto,38
+2026-12-28,Bloomfield,37,Dexter,71
 2026-12-28,Holcomb,47,Doniphan,69
 2026-12-28,Gainesville,58,Dora,55
 2026-12-28,Neelyville,57,East Carter,62
@@ -2006,13 +2014,16 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-28,Summit Christian Academy,70,Fort Osage,45
 2026-12-28,Whitfield,69,Francis Howell Central,79
 2026-12-28,Rockwood Summit,76,Ft. Zumwalt North,72
+2026-12-28,Webster Groves,68,Ft. Zumwalt South,60
 2026-12-28,Stanberry,46,Gilman City with Tri-County,34
 2026-12-28,Grain Valley,60,Grandview,54
 2026-12-28,Bishop DuBourg,26,Hancock,63
 2026-12-28,Duchesne,45,Hazelwood East,67
 2026-12-28,Jefferson (Festus),69,Herculaneum,33
+2026-12-28,De Smet Jesuit,90,Hickman,71
 2026-12-28,Ste. Genevieve,56,Hillsboro,49
 2026-12-28,Kelly,36,Jackson,75
+2026-12-28,Cardinal Ritter,67,Jennings,57
 2026-12-28,Willow Springs,24,Kickapoo,69
 2026-12-28,St. Vincent,101,Kingston,19
 2026-12-28,Westminster Christian Academy,59,Lafayette (Wildwood),65
@@ -2050,11 +2061,13 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-28,St. Pius X (Festus),45,Waynesville,56
 2026-12-28,Hardin-Central,58,Wellsville-Middletown,56
 2026-12-28,Greenwood,48,Willard,54
+2026-12-29,Delta,61,Advance,43
 2026-12-29,Salem,45,Alton,61
 2026-12-29,Bradleyville,45,Ash Grove,53
 2026-12-29,Hartville,46,Aurora,59
 2026-12-29,Seymour,34,Bakersfield,30
 2026-12-29,Chadwick,53,Billings,48
+2026-12-29,Brunswick,65,Blair Oaks,69
 2026-12-29,Grain Valley,54,Blue Springs,64
 2026-12-29,Battle,72,Blue Springs South,58
 2026-12-29,Palmyra,53,Bowling Green,49
@@ -2063,6 +2076,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-29,Gainesville,45,Cabool,51
 2026-12-29,Platte County,67,Central (Kansas City),50
 2026-12-29,Rolla,46,Central (St. Joseph),55
+2026-12-29,Salisbury,45,Centralia,71
 2026-12-29,Leopold,64,Chaffee,60
 2026-12-29,Scott City,69,Charleston,72
 2026-12-29,Bishop LeBlond,39,Chillicothe,36
@@ -2084,6 +2098,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-29,Montgomery County,48,Fayette,47
 2026-12-29,Sikeston,69,Francis Howell Central,60
 2026-12-29,North County,52,Fredericktown,59
+2026-12-29,Duchesne,57,Ft. Zumwalt North,71
 2026-12-29,Westminster Christian Academy,61,Ft. Zumwalt South,58
 2026-12-29,Riverview Gardens,38,Ft. Zumwalt West,70
 2026-12-29,St. Paul Lutheran (Farmington),77,Gateway,47
@@ -2092,18 +2107,22 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-29,North Harrison,71,Grundy County with Newtown-Harris,35
 2026-12-29,Rockwood Summit,51,Hazelwood East,64
 2026-12-29,South Callaway,31,Hermann,63
+2026-12-29,Vianney,70,Hickman,56
 2026-12-29,Chilhowee,68,Hogan Prep Academy Charter,59
 2026-12-29,Marion C. Early,64,Hollister,78
 2026-12-29,Whitfield,69,Holt,46
 2026-12-29,Central (Cape Girardeau),59,Jackson,56
+2026-12-29,Helias Catholic,56,Jefferson City,40
 2026-12-29,Ruskin,51,Joplin,62
 2026-12-29,Notre Dame (Cape Girardeau),71,Kelly,49
 2026-12-29,Willard,39,Kickapoo,70
+2026-12-29,Warrenton,51,Kirksville,68
 2026-12-29,Parkway South,47,Kirkwood,58
 2026-12-29,Lutie,28,Koshkonong,66
 2026-12-29,Couch,56,Koshkonong,83
 2026-12-29,South Shelby,69,La Plata,53
 2026-12-29,SLUH,49,Ladue Horton Watkins,48
+2026-12-29,Webster Groves,54,Lafayette (Wildwood),38
 2026-12-29,Silex,60,Lafayette County,51
 2026-12-29,Exeter,30,Lamar,68
 2026-12-29,Winnetonka,64,Lee's Summit West,66
@@ -2129,6 +2148,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-29,Liberty North,61,Raytown South,64
 2026-12-29,West Nodaway with Nodaway-Holt,58,Savannah,66
 2026-12-29,North Andrew,46,Savannah,34
+2026-12-29,Rock Port,78,Schuyler County,56
 2026-12-29,Woodland,68,Scott County Central,74
 2026-12-29,Ste. Genevieve,48,South Iron,56
 2026-12-29,Capital City,40,Southern Boone,50
@@ -2142,9 +2162,11 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-30,Bunker,54,Alton,51
 2026-12-30,Lincoln,35,Appleton City,40
 2026-12-30,West County,57,Arcadia Valley,39
+2026-12-30,Mt. Vernon,80,Aurora,48
 2026-12-30,Barstow,49,Belton,53
 2026-12-30,Summit Christian Academy,65,Blue Springs,61
 2026-12-30,Liberty North,71,Blue Springs South,49
+2026-12-30,Pattonsburg,66,Brashear,60
 2026-12-30,Eminence,64,Cabool,74
 2026-12-30,Centralia,61,California,65
 2026-12-30,North Andrew,43,Cameron,41
@@ -2157,6 +2179,10 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-30,West Nodaway with Nodaway-Holt,62,Chillicothe,27
 2026-12-30,MICDS,64,Christian Brothers College,57
 2026-12-30,Macks Creek,48,Climax Springs,36
+2026-12-30,Weaubleau,58,Crocker,81
+2026-12-30,Scott County Central,45,Delta,68
+2026-12-30,Bernie,29,Dexter,51
+2026-12-30,Licking,65,Dixon,72
 2026-12-30,Northland Christian,41,Drexel,49
 2026-12-30,Bloomfield,65,East Prairie,70
 2026-12-30,North County,53,Farmington,70
@@ -2175,12 +2201,30 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-30,Liberty,48,Lee's Summit West,64
 2026-12-30,Notre Dame (Cape Girardeau),64,Leopold,63
 2026-12-30,Mansfield,73,Liberty (Mountain View),69
+2026-12-30,Grandview,56,Lincoln College Prep,60
+2026-12-30,Republic,40,Logan-Rogersville,60
+2026-12-30,St. James,48,Macon,46
 2026-12-30,Lutheran South,62,Marquette,76
 2026-12-30,Princeton,35,Maysville,38
+2026-12-30,Monett,51,McDonald County,44
 2026-12-30,St. Paul Lutheran (Farmington),69,McKinley Classical Leadership,100
 2026-12-30,Rolla,62,Mexico,58
+2026-12-30,Bolivar,40,Ozark,50
+2026-12-30,Grain Valley,57,Park Hill South,50
 2026-12-30,Ste. Genevieve,46,Potosi,78
+2026-12-30,Battle,51,Raytown South,38
 2026-12-30,Van Buren,77,Risco,64
+2026-12-30,Bishop LeBlond,43,Savannah,53
 2026-12-30,Jefferson (Festus),59,South Iron,51
 2026-12-30,East Carter,69,Twin Rivers,63
+2026-12-30,Westminster Christian Academy,51,Vianney,34
+2026-12-30,St. Pius X (Festus),46,Warrensburg,56
+2026-12-30,De Smet Jesuit,44,Webster Groves,76
 2026-12-30,Branson,69,Willard,39
+2026-12-31,Dadeville,55,Ash Grove,53
+2026-12-31,Billings,63,Bakersfield,59
+2026-12-31,Seymour,60,Chadwick,50
+2026-12-31,Potosi,63,Farmington,70
+2026-12-31,Jefferson (Festus),55,Festus,53
+2026-12-31,South Iron,42,Fredericktown,44
+2026-12-31,Pierce City,59,Hollister,46
