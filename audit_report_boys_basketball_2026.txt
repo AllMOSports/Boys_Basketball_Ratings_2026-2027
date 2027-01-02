@@ -1,23 +1,31 @@
-Boys Basketball data check - Fri, Jan 1
-Ratings updated January 01, 2027 at 02:50 AM
+Boys Basketball data check - Sat, Jan 2
+Ratings updated January 02, 2027 at 02:51 AM
 
-== MISSING SCORES (8 new, 59 reported before)
-2026-12-28  Spokane vs Camdenton
+== TWO GAMES ONE DAY (1 new, 3 reported before)
+Miller Career Academy has 2 games on 2026-12-30:
+    2026-12-30  Miller Career Academy 67-66 Champaign Central(Champaign, IL)
+    2026-12-30  University City 60-79 Miller Career Academy
 
-2026-12-29  Roosevelt vs Affton
+== WAY OFF THE PROJECTION (1 new, 11 reported before)
+2026-12-11  Fox 56-49 Parkway North
+    ratings expected Parkway North by 20; Parkway North lost
+    remove: {"date": "2026-12-11", "team1": "Fox", "team2": "Parkway North"}
 
-2026-12-29  Neelyville vs Bloomfield
+== MISSING SCORES (7 new, 63 reported before)
+2026-12-30  Soldan International Studies vs Affton
 
-2026-12-29  Plattsburg vs Cameron
+2026-12-30  Hillsboro vs DeSoto
 
-2026-12-29  Collegiate School of Med-Bio Science with Central Visual and Performing Arts vs Hancock
+2026-12-30  Springfield Catholic vs Greenwood
 
-2026-12-29  Fort Osage vs Lincoln College Prep
+2026-12-30  Valley vs Kingston
 
-2026-12-29  Winston with North Daviess vs Norborne
+2026-12-30  Gateway Science Charter vs Roosevelt
 
-2026-12-29  Gateway Science Charter vs Soldan International Studies
+2026-12-30  Plattsburg vs Savannah
+
+2026-12-30  St. Dominic vs Sikeston
 
 
-78 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+82 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in boys_basketball_manual_name_overrides.json.
